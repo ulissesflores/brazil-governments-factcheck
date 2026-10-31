@@ -1,0 +1,17 @@
+{
+ "chave": "W4393047168",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4393047168",
+  "nivel": "1",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "municipal budget rates, spending on administrative, sports and leisure functions, employees with commissioned position",
+  "frase_literal": "This work uses the first three cutoffs of the transfer rules of the Municipal Participation Fund (FPM) and applies a regression discontinuity designs (RDD) to capture the effects that have impacted municipal budget rates from 2013–2016.",
+  "episodios": {
+   "25": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W4393047168\", \"nivel\": \"1\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"municipal budget rates, spending on administrative, sports and leisure functions, employees with commissioned position\", \"frase_literal\": \"This work uses the first three cutoffs of the transfer rules of the Municipal Participation Fund (FPM) and applies a regression discontinuity designs (RDD) to capture the effects that have impacted municipal budget rates from 2013–2016.\", \"episodios\": {\"25\": \"nao\"}}\n"
+}

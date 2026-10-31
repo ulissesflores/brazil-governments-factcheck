@@ -1,0 +1,17 @@
+{
+ "chave": "W4283456444",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4283456444",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "ageing process, its determinants and impacts",
+  "frase_literal": "Recent reforms in social security and cuts in the publicly funded health system have unknown implications.",
+  "episodios": {
+   "15": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W4283456444\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"ageing process, its determinants and impacts\", \"frase_literal\": \"Recent reforms in social security and cuts in the publicly funded health system have unknown implications.\", \"episodios\": {\"15\": \"nao\"}}\n"
+}

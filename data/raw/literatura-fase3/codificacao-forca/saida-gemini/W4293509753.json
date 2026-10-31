@@ -1,0 +1,17 @@
+{
+ "chave": "W4293509753",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4293509753",
+  "nivel": "4",
+  "direcao": "piora",
+  "desfecho_medido": "excess tuberculosis cases and deaths",
+  "frase_literal": "We calculated excess cases and deaths between Jan 1, 2015, and Dec 31, 2019 (the recession period) as the difference between reported values and a counterfactual of continued pre-recession trends. We examined the relationship between excess cases and possible explanatory factors using ordinary least squares regression. We tested the robustness of our findings to alternative model specifications related to the pre-recession period and criteria for defining tuberculosis deaths. FINDINGS: We estimated 22 900 excess tuberculosis cases (95% uncertainty interval 18 100-27 500) during 2015-19.",
+  "episodios": {
+   "11": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W4293509753\", \"nivel\": \"4\", \"direcao\": \"piora\", \"desfecho_medido\": \"excess tuberculosis cases and deaths\", \"frase_literal\": \"We calculated excess cases and deaths between Jan 1, 2015, and Dec 31, 2019 (the recession period) as the difference between reported values and a counterfactual of continued pre-recession trends. We examined the relationship between excess cases and possible explanatory factors using ordinary least squares regression. We tested the robustness of our findings to alternative model specifications related to the pre-recession period and criteria for defining tuberculosis deaths. FINDINGS: We estimated 22 900 excess tuberculosis cases (95% uncertainty interval 18 100-27 500) during 2015-19.\", \"episodios\": {\"11\": \"parcial\"}}\n"
+}

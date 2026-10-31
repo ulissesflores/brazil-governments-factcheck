@@ -1,0 +1,17 @@
+{
+ "chave": "W3125717340",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3125717340",
+  "nivel": "4",
+  "direcao": "misto",
+  "desfecho_medido": "benefícios para interesses financeiros/rentistas e custos para interesses da manufatura e trabalhadores",
+  "frase_literal": "An alternative view that emphasizes the role of distributive conflict in establishing monetary policy regimes is developed and used to analyze the Brazilian inflation targeting regime implemented in 1999. The analysis suggests that financial or rentier’s interests benefit from the current monetary regime, while manufacturing and worker’s interests bear the costs.",
+  "episodios": {
+   "24": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W3125717340\", \"nivel\": \"4\", \"direcao\": \"misto\", \"desfecho_medido\": \"benefícios para interesses financeiros/rentistas e custos para interesses da manufatura e trabalhadores\", \"frase_literal\": \"An alternative view that emphasizes the role of distributive conflict in establishing monetary policy regimes is developed and used to analyze the Brazilian inflation targeting regime implemented in 1999. The analysis suggests that financial or rentier’s interests benefit from the current monetary regime, while manufacturing and worker’s interests bear the costs.\", \"episodios\": {\"24\": \"parcial\"}}\n"
+}

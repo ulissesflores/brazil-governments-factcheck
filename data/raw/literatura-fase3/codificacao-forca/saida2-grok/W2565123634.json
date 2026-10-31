@@ -1,0 +1,17 @@
+{
+ "chave": "W2565123634",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2565123634",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "Inflation off-target in advanced and emerging economies",
+  "frase_literal": "This chapter reviews the recent experience of EMEs, drawing heavily on the BIS background notes and central bank contributions prepared for a meeting of EME Deputy Governors held in Basel on 28–29 January 2016 and collected in this volume.",
+  "episodios": {
+   "02": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W2565123634\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"Inflation off-target in advanced and emerging economies\", \"frase_literal\": \"This chapter reviews the recent experience of EMEs, drawing heavily on the BIS background notes and central bank contributions prepared for a meeting of EME Deputy Governors held in Basel on 28–29 January 2016 and collected in this volume.\", \"episodios\": {\"02\": \"nao\"}}\n"
+}

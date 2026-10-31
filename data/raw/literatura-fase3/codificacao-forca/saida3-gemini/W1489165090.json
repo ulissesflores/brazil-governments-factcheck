@@ -1,0 +1,17 @@
+{
+ "chave": "W1489165090",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W1489165090",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "solving the inflationary pressures in developing countries",
+  "frase_literal": "By presenting the theoretical arguments that support the independence, as well as some empirical studies regarding this topic, we introduce the main critical concerns about the argument of ICB.",
+  "episodios": {
+   "24": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W1489165090\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"solving the inflationary pressures in developing countries\", \"frase_literal\": \"By presenting the theoretical arguments that support the independence, as well as some empirical studies regarding this topic, we introduce the main critical concerns about the argument of ICB.\", \"episodios\": {\"24\": \"parcial\"}}\n"
+}

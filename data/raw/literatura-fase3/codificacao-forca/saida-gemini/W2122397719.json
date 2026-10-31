@@ -1,0 +1,17 @@
+{
+ "chave": "W2122397719",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2122397719",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "oral health-related quality of life (OHRQoL)",
+  "frase_literal": "A cross-sectional study was carried out with a population-based sample of 1204 8- to 10-year-old children attending elementary schools in Belo Horizonte, Brazil. Dental examinations were carried out by two calibrated examiners.",
+  "episodios": {
+   "05": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W2122397719\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"oral health-related quality of life (OHRQoL)\", \"frase_literal\": \"A cross-sectional study was carried out with a population-based sample of 1204 8- to 10-year-old children attending elementary schools in Belo Horizonte, Brazil. Dental examinations were carried out by two calibrated examiners.\", \"episodios\": {\"05\": \"nao\"}}\n"
+}

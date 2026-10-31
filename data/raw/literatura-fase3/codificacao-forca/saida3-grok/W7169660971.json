@@ -1,0 +1,17 @@
+{
+ "chave": "W7169660971",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W7169660971",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "unsafe compliance, over-refusal, and safe redirection to legitimate support",
+  "frase_literal": "It presents a Brazilian Portuguese benchmark for evaluating whether large language models refuse requests involving Pix fraud, impersonation, and social engineering while continuing to answer legitimate anti-fraud requests.",
+  "episodios": {
+   "18": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W7169660971\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"unsafe compliance, over-refusal, and safe redirection to legitimate support\", \"frase_literal\": \"It presents a Brazilian Portuguese benchmark for evaluating whether large language models refuse requests involving Pix fraud, impersonation, and social engineering while continuing to answer legitimate anti-fraud requests.\", \"episodios\": {\"18\": \"nao\"}}\n"
+}

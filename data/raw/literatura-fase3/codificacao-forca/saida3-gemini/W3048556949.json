@@ -1,0 +1,17 @@
+{
+ "chave": "W3048556949",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3048556949",
+  "nivel": "1",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "credit card spending (individual consumption) during the subsequent recession",
+  "frase_literal": "To study the effect of this credit supply shock on individual consumption, we exploit variation in the sector of employment of each borrower. Individuals employed by the public sector were disproportionately targeted by payroll loans offered by government banks and experienced larger decline in credit card spending during the subsequent recession.",
+  "episodios": {
+   "28": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W3048556949\", \"nivel\": \"1\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"credit card spending (individual consumption) during the subsequent recession\", \"frase_literal\": \"To study the effect of this credit supply shock on individual consumption, we exploit variation in the sector of employment of each borrower. Individuals employed by the public sector were disproportionately targeted by payroll loans offered by government banks and experienced larger decline in credit card spending during the subsequent recession.\", \"episodios\": {\"28\": \"nao\"}}\n"
+}

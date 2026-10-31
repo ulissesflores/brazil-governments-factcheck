@@ -1,10 +1,10 @@
 {
   "algorithm": "sha256-chain",
-  "chain_hash": "5daf4d48b045fd8d547e1aba66eadee000036d53983c29006071dacf2f1456bc",
+  "chain_hash": "1eaaff92a26361323d8d40f07500c0335fbb0db303f985a715b41556a05005b4",
   "files": [
     {
       "path": "REPRODUCIBILITY.md",
-      "sha256": "3828e6b99e9acc38f920a1d113dbf6df0e25905877b11840688285a66b950355"
+      "sha256": "af77094e262b3c76d0eb4e1cd4ef0bde1fedfba2aea34f0fcb12eeb97aa9c289"
     },
     {
       "path": "code/govfc/__init__.py",
@@ -17,6 +17,10 @@
     {
       "path": "code/govfc/build_results.py",
       "sha256": "bb0a59d7dd26c7e56bdc685f5c75e9e619bd4b853b9dbb3a3a2447a6546b443d"
+    },
+    {
+      "path": "code/govfc/causal.py",
+      "sha256": "e913426ca5c89188e61d64518e1c78c411def4af0db8e18da4d89b99a5fa9c57"
     },
     {
       "path": "code/govfc/chain.py",
@@ -317,6 +321,70 @@
     {
       "path": "data/raw/bcb-fase2/series/reservas_internacionais_liquidez_fim_de_mes_usd_mi_sgs13982.csv",
       "sha256": "19d5f3b049bef248dde2e8e0c6f809b00b064fe978cf996212b2a9cd3cd07aee"
+    },
+    {
+      "path": "data/raw/custeio-fase3/baixar.py",
+      "sha256": "539f79336eb905a9a5a193f19d7a7d7fc3e5d0bec49a5fc4ae1bbbcc96eda9e8"
+    },
+    {
+      "path": "data/raw/custeio-fase3/baixar_ate_completar.sh",
+      "sha256": "885f53277eef7010b5bb3cd5b7379d2716ee0ba6c577bdda3c0e2a30366bb86b"
+    },
+    {
+      "path": "data/raw/custeio-fase3/calcular.py",
+      "sha256": "4510eaf86242a9bce615e5bea2a3507ec896f5dccdeb1365d997ba634bfeb7d4"
+    },
+    {
+      "path": "data/raw/custeio-fase3/calcular_real.py",
+      "sha256": "ee8071d8af941576eea0b46795020ea585f7d3ef79dc4f4a4873dfc8347b50ab"
+    },
+    {
+      "path": "data/raw/custeio-fase3/despesa_por_mandato.py",
+      "sha256": "741115b3cff1af1778d009ad6190ee6b5d1a81485c4fc2b78e36020d7f160c99"
+    },
+    {
+      "path": "data/raw/custeio-fase3/manifest.jsonl",
+      "sha256": "6d7999b482c796873b7fc2b4b4e79f56cd22bf1bc35f99722bf319330a1d199a"
+    },
+    {
+      "path": "data/raw/custeio-fase3/por_mandato.py",
+      "sha256": "192096efa341f367a3e3efc54272f50303fb0c542b224396950ca5371e9e6b23"
+    },
+    {
+      "path": "data/raw/custeio-fase3/resultado/DESPESA-POR-MANDATO.md",
+      "sha256": "e80ead789e3b25570ffc0c4d00b392d63a2f947102b9d217711dae903638b81e"
+    },
+    {
+      "path": "data/raw/custeio-fase3/resultado/POR-MANDATO.md",
+      "sha256": "8054310d5244b397e1dcf51bed6692e44fd003801f03cb44f7351776e83c6984"
+    },
+    {
+      "path": "data/raw/custeio-fase3/resultado/RESULTADO-REAL.md",
+      "sha256": "902b9a638320751df1eadce6dc51ace937b1a98d49cc90e52ca787e0d8c44993"
+    },
+    {
+      "path": "data/raw/custeio-fase3/resultado/RESULTADO.md",
+      "sha256": "bfd8d45c285f1236052227c70e97c3459341379289e240badb5067b958a812e4"
+    },
+    {
+      "path": "data/raw/custeio-fase3/resultado/calcular.log",
+      "sha256": "bfd8d45c285f1236052227c70e97c3459341379289e240badb5067b958a812e4"
+    },
+    {
+      "path": "data/raw/custeio-fase3/resultado/despesa-por-mandato.csv",
+      "sha256": "4f1ac8819728eba653dfe71c3f2e0bc8fde6556ed518f235e3175e761334bb0e"
+    },
+    {
+      "path": "data/raw/custeio-fase3/resultado/peso-por-ano.csv",
+      "sha256": "95682b6b57fea121de8bee81dc7d5eefc45500e13159260f9f6971dbb6c52cff"
+    },
+    {
+      "path": "data/raw/custeio-fase3/resultado/por-mandato.csv",
+      "sha256": "6ffc377e37e9b5b7f9ff0c0c719945ed831682ba2307e19a4823c313a6a1a1a8"
+    },
+    {
+      "path": "data/raw/custeio-fase3/resultado/real-por-ano.csv",
+      "sha256": "9a95a172d57b5706585ce3176b57224a7750503fb634610f14128e27fad81e09"
     },
     {
       "path": "data/raw/dominios-1/RESULTADO.md",
@@ -1563,6 +1631,982 @@
       "sha256": "aeb9722f10c063152031863a20089e7a8e0ad0ee318c3e1d9e40931b4a64f38a"
     },
     {
+      "path": "data/raw/literatura-fase3/alavancas/BRIEFING.md",
+      "sha256": "b835b3fabadcb94486c6b6a14d7c7ce5a1d44a27365673e8e9441385a6d09d2c"
+    },
+    {
+      "path": "data/raw/literatura-fase3/alavancas/EPISODIOS.txt",
+      "sha256": "900f87dc8425995c3ddc8bf38964162cfa766ed11c21df4d1b0bf9d152e103df"
+    },
+    {
+      "path": "data/raw/literatura-fase3/alavancas/alavancas-gate.csv",
+      "sha256": "4010fdcc1a057a6c463c3037487546f58da9bd94cbde630d2a73259483bbd29a"
+    },
+    {
+      "path": "data/raw/literatura-fase3/alavancas/alavancas.csv",
+      "sha256": "89a76c40315b84ae98733e2c30d4ea741675de15fa4e9ea5550c2bc3306ca90e"
+    },
+    {
+      "path": "data/raw/literatura-fase3/alavancas/gate.py",
+      "sha256": "61e77e7f688541d610e14e7a0841704071332bc33e1e8aba92ce518bb7b2a791"
+    },
+    {
+      "path": "data/raw/literatura-fase3/alavancas/manifest.jsonl",
+      "sha256": "95071cefdd882c847d7e770a634bb012e7412d31826217f7130191168dba9ddb"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto-expl/q-18-0.json",
+      "sha256": "29933f56f54085053405ab60e0a637e0f545544cb36b84cf4c7fd5014269c042"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto-expl/q-18-1.json",
+      "sha256": "b496483adfac85d32df02ae68f22cdc45b25c0702cfd3bd26c8cc082acecb36b"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto-expl/q-24-0.json",
+      "sha256": "ac447735c454332cd75a5616230df49e3a648b6e3545d858732188e220085925"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto-expl/q-24-1.json",
+      "sha256": "6555c12778b9f7b5380ed74888df17dd2338605f1bb213418948b6ff4c5c32d2"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto-expl/q-28-0.json",
+      "sha256": "40f62c70bc44e56e8676aefca5035e20b2416942843d661f9758e381a936f60d"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto-expl/q-28-1.json",
+      "sha256": "4ec82d09c42b16d7832f5a3192a2788b164d4568273d251ef5cbccede7c4612e"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto-expl/q-28-2.json",
+      "sha256": "b4ae2c4d53fac4ce7e8f0b3ebfb4d7748873d63090b2ad36e423736d0420edbe"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto-expl/q-28-3.json",
+      "sha256": "5b2feabedcbc5df1b17f1a695859659c6faf24851909a0c710ce27238b1d9ea9"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-01-0.json",
+      "sha256": "4fe6d3e9ca43e17fce9a60adee554734e7294d72241840f0c53e07b2daa4e9c2"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-02-0.json",
+      "sha256": "a6ccd20e6ac5bbfb84469c8f74e9c963e9081e28e08800c53e5002782e97fd81"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-02-1.json",
+      "sha256": "b9c720cad5775d140470a5c5bfbd1042f8bf3dd042af70439ea0bc86424382a0"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-03-0.json",
+      "sha256": "77c83d07c4be2eef9140cc5c4f873e4f5a3ca8f1083f260fe4c9b3f4eb7d9dc0"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-03-1.json",
+      "sha256": "70dd1c34cbb5a26d2279c4a7c867618fc2a1f99c7af244fbbe32fbaf0fe70fc6"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-04-0.json",
+      "sha256": "2df36879cae685484e4adfd66477427832f00686e2e11f26cf0cc509feff25fe"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-04-1.json",
+      "sha256": "e28195887c57e0d1323f9a29c1a12ffe8f14016f5d465fc4793b35d2399850ef"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-05-0.json",
+      "sha256": "85268783b6f589df4b1d29510132f0ed24eacc519ab8edaa78b3881735910dfb"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-05-1.json",
+      "sha256": "29a8f7c6dbd160d0f2e0dab7983e98010cb134f67181cfdbcdd6cefbb8b6de8e"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-06-0.json",
+      "sha256": "1ad485f3740dd76a94cfc2722226a94e9405360c15d53f0a303d595f94acab3b"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-06-1.json",
+      "sha256": "282218a5d002edd4a55ee5aede48b1d4e38c57f9d5c70a6eefd1d8e31f3518f5"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-07-0.json",
+      "sha256": "4328cbd3222f881168b4a90cab72d1977cc55038df3ea8b8d81230e6dc967517"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-07-1.json",
+      "sha256": "06a16f99b3617da3810a368c82214f71156cb3cbe78c34d686c32f217a051464"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-08-0.json",
+      "sha256": "7d125e544a2e9ded62e87e0e41143babd8eb0b6a5aab2c00e7caa31067ae0c54"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-09-0.json",
+      "sha256": "abd12014ea29283ff71f6164cce375cfc7a28c62536d92ee4de3d029fb81153c"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-10-0.json",
+      "sha256": "48ed5a9285cf2d140cbdcf193d5f21b9d566b26423644f53ca0486086c5441be"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-10-1.json",
+      "sha256": "cff8ed8992cb480e890220a5a653bf8f2bfb8f365b66ff20bc02ee39ebd56d34"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-11-0.json",
+      "sha256": "2d6593b5f11659fa486450cb26a09a2ec2102a14034c7542a940224b986d4e52"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-11-1.json",
+      "sha256": "cd6106f08d8b21b16283689ea12d51b7cc4ae6fb18599cf29b98b1c2ef5716e1"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-12-0.json",
+      "sha256": "49eecfe36cd71c91d5318dfbc957c821840a600240dac99a1e3fde5dd0b7f547"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-13-0.json",
+      "sha256": "e08fb35e4efc9facba213fbbe61aa5ab37ae028e18c9ab18a44f4c45e1742664"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-13-1.json",
+      "sha256": "631cee0e7ac4317d21c51199bafb83ef8de084836de391121d4f82240954c08c"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-14-0.json",
+      "sha256": "441c6e7d0e8205bb3337b2cbc1861aaf4f21544643b1aec1940266409c871674"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-14-1.json",
+      "sha256": "4ba48640df15732e3fa2baf79f5aec1e5956556ebbcacc2f72d1bd8b69058b34"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-15-0.json",
+      "sha256": "eea2a1b11f5d1da16a482b543eaffc6e81e59bd7d87f243ab14af9206731dec8"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-15-1.json",
+      "sha256": "f0b0ca409f95703cf07bab630171a344924c6b96fa5f0e6fa0fc779ed175f8ce"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-16-0.json",
+      "sha256": "a6db8ba9ec55eb661c0fffc921cd07c7ed986f9dc1fa2991a1ef9e3e00fb9a41"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-16-1.json",
+      "sha256": "057ad7430562754189db1b129f0c6c6ffffdce515cbfa5df49c46d8f6da903cc"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-17-0.json",
+      "sha256": "ef0b9c495458c39afdd638f84f893a6ba7971b2c3786d0721bce27215a9073e1"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-17-1.json",
+      "sha256": "7255cfd2d5878abb6cd7eb0336616c355097f4e48117f6831a99dcca37258bfd"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-18-0.json",
+      "sha256": "79e0616c46c9293cfd6cd90d1d55013a2d9a7453f5b729d2ddb03538a1218fb0"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-18-1.json",
+      "sha256": "24615a330e6935b73b161b4213705fe210ccc24aa97110cb9c4aba61e5518b67"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-19-0.json",
+      "sha256": "711cfe01f4425439306664424e23c05bb6a9c4f9bd706fd1fcaba59e024a3086"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-19-1.json",
+      "sha256": "6d51441091c946caf836fcda7420813f967a99c710a246e1fb2f2e75e8659786"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-20-0.json",
+      "sha256": "370f6fbf4afd0ec3de6ac3d66232a57456ecb3e51a68b29c71c3843c742c24ec"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-20-1.json",
+      "sha256": "0325c120b8eb62edd85b5b39f3b471d14b019bd1b34dcc751f10b8e3e9eb0017"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-21-0.json",
+      "sha256": "6c35f10d56bd1d9ec0b5b0da8802a8f8809d6f8dcb231af5b00ddcc221b64f85"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-21-1.json",
+      "sha256": "2d144a0060a3d98fd90df77a08435606f6afc22fcf9ed25ab7b2f433c761a081"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-22-0.json",
+      "sha256": "8d2845ffc57b68451c5f0fd3dc40c0502cc4d6abc3f9d2ce7473750d2e18f516"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-22-1.json",
+      "sha256": "4e68afea09f7e493ac601c2e53357d9aa469579aeab1857efc6b0c1ebb38efbf"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-23-0.json",
+      "sha256": "3d9eed2a652c0e230f5e606798916a510fad84466104d71947a10293168e5d17"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-23-1.json",
+      "sha256": "f551d6b334bce843de93c91515a854010714a8fa0628fc7db30676acd0a96cce"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-24-0.json",
+      "sha256": "c649d9961ff2d8b9ce2a30ef0351403177d1ed93988c475b6fb8dedec8afb947"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-24-1.json",
+      "sha256": "aa7ad24399c32d7df34beb2c7e016f2a0e3d018f70e5e736e5de26012a4faf7e"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-25-0.json",
+      "sha256": "6a449c5f59fa42120403e75813c7e42a2d459c8bc6a7553134ef137160f08e21"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-25-1.json",
+      "sha256": "8b6024718ef159c189af3bb440b8cc1579ba80ffa6266a169e9adadcc1750613"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-26-0.json",
+      "sha256": "51e725b921460bb2024a6c8d0e0514ae0ec1f7282b4154ed813d0fe6f26b2845"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-26-1.json",
+      "sha256": "6d9b7e87a05fbf0929e2206956998d09f2bcf72d8afbae902693a71e40556747"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-27-0.json",
+      "sha256": "58a85a6e354e5eabdc4258a9240ccb398193469dcbaffe05a370c825a173c8ac"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-27-1.json",
+      "sha256": "ae812c59d60e4ca4065d26291047cf8225b83a5c0bab417e813a44e3c05b5895"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-28-0.json",
+      "sha256": "4348a100cedac3b34d4f2fa185a58a44814cd9186606c787b04fc441af2d2d03"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-28-1.json",
+      "sha256": "06432d9898f49dca5a947dc7007ad34db789ad0bf50f7bebc8c27f9817a261f7"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-28-2.json",
+      "sha256": "ce5f82dbc0a94adc5a317cc2f9e81dfd199dc49aa3aee6121a839937adac08e4"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/bruto/q-28-3.json",
+      "sha256": "3858c1bb470aab1d1b2ce6cc9a56d7cf2e032e4e5ba54c0340ec739f84b1fd91"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/coletar2.py",
+      "sha256": "ba7c0b65e6b19472f125d157eeb5ac50c5cd42428f35c65be5c5ed4acdd5165d"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/exploratoria.py",
+      "sha256": "5fbf606957507e6c2c11202cc4678e95f334ab2581702dc565fdd854ea2026b0"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/manifest.jsonl",
+      "sha256": "4d6546f4485e56a904ec35dde52ae63ed1b9e0c41188de5e9a7712c8fc63f7b6"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/series/camada2_incluidos.csv",
+      "sha256": "cbb178b092cc1e7959e912fc33002b7007eccf79390daffbfbb375562a41fa9b"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/series/episodios-camada2.csv",
+      "sha256": "576bb94b45447aedc562f95e75df68d6eb728d07a459513b4b26578916fa6bf9"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/series/episodios-exploratoria.csv",
+      "sha256": "7bd419f14613cf2f1c56748ccf617ca4d578cee7aa8f69e2bfbb9d22b7d642b0"
+    },
+    {
+      "path": "data/raw/literatura-fase3/camada2/series/exploratoria_incluidos.csv",
+      "sha256": "63aaea5550b52d1bb23cf546fa01842d75c7b6f926cebc3045ac1137aaeaf735"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/codificado-camada2.csv",
+      "sha256": "0254cbaa0b9eecaf4a2af9fc03b468a6a252a6dac8242fbe08a1740656412774"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/codificado-camada3.csv",
+      "sha256": "21d5198fd4a7c43d46240fd80b0446a02780739d460f1ee0a11aeb8bbc7529cc"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/codificado.csv",
+      "sha256": "12e756e23c8bcfa5333d9a3ef467fdaacf208c3fb3463f933d5b7b6a5886d51f"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/concordancia-camada2.md",
+      "sha256": "5675277affc751322aa8549a158b641690e097738ff4e96324142a8440710511"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/concordancia-camada3.md",
+      "sha256": "14fae15f0b62e0ca4427a3d7d4c26f04b9a0a2390516ebc85af5c8748eed2fa9"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/concordancia.md",
+      "sha256": "6c957a1b66de41b28b4583395e28b96a51f1195566f5e19250181c9a7d936ef9"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/concordancia.py",
+      "sha256": "4fd0ebc8cb0e27795392a16f7da6888a42fcd110149eb98362796e2d3489a26c"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/concordancia_camada.py",
+      "sha256": "82af777d396b78851640e49834ad949976d8767061f8eb4d2e6ea1cbbf5c77ff"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/extrair_entrada.py",
+      "sha256": "45d727c211d37ec85e025b7d4b63ba8e8db1ae552ce1dd734b1532afbfc8ea93"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/ler.py",
+      "sha256": "b26eeda0e9575b1e8ac40081c3906c9eb4d805a8a989450a06f7d5d668b9c75c"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/ler2.py",
+      "sha256": "49dd6490070949361ad4c2894be484b2d0686798119468a8aedc4d541219070e"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/ler3.py",
+      "sha256": "d0ed9fd7379b34c22aff44077286bc9788c4e9c7fc505757e012faa9d76e008e"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/manifest.jsonl",
+      "sha256": "d916062067172dcc53af6969a4d5798add22ef391947273cdbda9ba2a24f8a14"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W1538788024.json",
+      "sha256": "a188dadda78ce7e71f51aef9a37e4c6fe7d57cec7eb3cdd5d825113e16b2590d"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W1905486142.json",
+      "sha256": "cefdaf4323e9978039f478c85cbb806adb4972e543959c1515a9f4008d5a26ec"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W196356937.json",
+      "sha256": "562da62efbda61c628cceb6f51dcac1060fc00a96b992f4b284c940f897ce2e1"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W2027147657.json",
+      "sha256": "78e5cab425bf3ed66a1efcb0913af6f08369c095c68c8b78798890ac32c38c65"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W2043810965.json",
+      "sha256": "75c6eb37225c4240f488f112980b2c58ed9e5b0cba6534b0b8e99574fbe4c7cb"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W2070063230.json",
+      "sha256": "fa890bab259eb4c946220792da191cbc7ec61a0098ca46c3eb8515b5f1b8cb91"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W2122397719.json",
+      "sha256": "62a43666415e97ca1df6dbea70c2b29a38f87c139dc3ee19a8af24e692c456a9"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W2156125548.json",
+      "sha256": "f46e011e287a45053b9d08880974aafcbed3a504ed3a86139ee8c62ce38c42c5"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W2510940817.json",
+      "sha256": "eedd766189590f1cb0af23eee17a370224f95f65a324ed504af41b247381c6fb"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W2783801084.json",
+      "sha256": "987c315f8dd12879f8acc4727cbfa6cbde442bdee193c72fef00c12b5b21eaf2"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W2904234999.json",
+      "sha256": "75a84bf0571777fbbd537d7b90f49789963edf1383745b0438f463421c93d30a"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W2906525128.json",
+      "sha256": "7881e79c1e99bfe6a4103d289001d9cedd2a2f2fb6d38db5d88f1567ff0612c2"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W2916610944.json",
+      "sha256": "2579d68dd96bd75cd28671463a69e2af4d459b5952d19c15846f1d4a28e81701"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W2945500607.json",
+      "sha256": "b75fd3a02be52db2867ef4f2463c4d7d21c8a0797fb55a6ded9ff9c5aaabe3dd"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W2989787287.json",
+      "sha256": "72b172ede88256b561036bef7f2dd4ebce5dbcc40845fe0b20e453324e3f2a1e"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W3030272842.json",
+      "sha256": "3694469833ccf094b204f306af17af2a2cf08ce930ffafa1a2b5f65d80894296"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W3103475591.json",
+      "sha256": "a2210c93a0bd5815e3022fdadf0346e87d4b5c9651721e5070f40f2408e4b99d"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W3104335643.json",
+      "sha256": "f1c15d06862ab6d049d640c60457564b3e1d63476ef328952762b156b9970945"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W3121370006.json",
+      "sha256": "c0e6c516070a4011eed9df1b1a6a9b12b2fa4fdf2894a46a3949d8ee052d1a48"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W3121470419.json",
+      "sha256": "1d333bed776442e3990b982cc8fbda4502e97a5146d4d797043370cc4fb76a98"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W3121802073.json",
+      "sha256": "8e9d6e2e4c70cdcb31a59a968a4fe015575000d77724ae7310735f014b4c6fd2"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W3125481657.json",
+      "sha256": "0b7c3f2b7b069d6cf12dd3564eaa348462ee21e3ed08bc62a9119e1e7867cb99"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W4250205385.json",
+      "sha256": "2dd782f13467121d075b005d08612558268a6d7de7edee2a61b35375061b2efc"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W4281286476.json",
+      "sha256": "f6df3d9dec8d26e89ab9eeef8e396855f1eee49fc831bc9593519b39eb62eb34"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W4283456444.json",
+      "sha256": "30634473fd5d025134001f2685e9f6fede4725f539bc0a06c39d996890522613"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W4293509753.json",
+      "sha256": "ba0c031a3d16ff9d890e4b1fc39735e3b08ab3b4f2cbfd59f2174b9b9b6fdb58"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W4293509786.json",
+      "sha256": "ab9cefcc758ce598907a4c7ab255fd7172748fb1c623ac7b3589f8a8e85a9f95"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W4322109793.json",
+      "sha256": "eadb8e851c0956e5acc538cacae5270de62286b5ffc2930370522d07f0ad9399"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W4388923226.json",
+      "sha256": "bf2e74cfdb86f173b4816302077454e3907006d075d5a2ace252aa5b0a428f5a"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W4393047168.json",
+      "sha256": "a2bc181aa8e4260293299b03e92447b1a903b9ed3204275db42becece1a3e120"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W4399280821.json",
+      "sha256": "4defe5cacff437d64ac6a32f1d0131e248a1a9d27d908f19baa1acd8d2df2e39"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W4400513118.json",
+      "sha256": "9fb534a5f9d380a483b81b4edcb1c7a8c801e4752b49fe2764d03e18e951737b"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W4402564259.json",
+      "sha256": "3591e80d1565e31016fa550440590c5048e927552b68cad4afccbd9161422182"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W4407111850.json",
+      "sha256": "992dbaa41d6044b170f33a964f0407111f363de365938388c2b4639b58f500f2"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W4407946936.json",
+      "sha256": "52fdc4e64d14d70d44c8a2c3033eb92afab9a768c30a22b007b1d752711dbd3a"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W4408476323.json",
+      "sha256": "85dfdcde67f4f366c882660aad6de02d80702f3e97f77b87f0d211f2cbe7e462"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W4416543487.json",
+      "sha256": "0da3ef941ef3af00aebb9b74fba30689703286e7cd97b5fef01f08536d51fb9d"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W4417152896.json",
+      "sha256": "9f1492a30807ff466825bae017e4f217490ccbfebbe8116b73c543f817b777f0"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W4417405353.json",
+      "sha256": "bacf6828acbf26348826cf46df5e82700837f8aa7a8a73e3d3783ca77d59d947"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W7150839658.json",
+      "sha256": "551fa26bd0d36880a474be2f301d6f79375ab8b9086a9d0e7f1ce387ea6d9bbb"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W7156015511.json",
+      "sha256": "21d26f818230bc370d0d794dbaffcaa12221ad0cf2d7daf42a82b9298395f2d3"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W7162314781.json",
+      "sha256": "83f40954fb51318dc6acf7c27db5d9ea08868b5d7347b8bc66c336599c14943e"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-gemini/W7163059887.json",
+      "sha256": "a92b56447f0a6ec2c15ac7032de554c7352b6f10bf1393da66cb4e0e3999fc30"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W1538788024.json",
+      "sha256": "d458d0e95d77948d6eb9994dcadaaf63e9b1c37bcf8f4ccbcff73f48c46ed1d3"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W1905486142.json",
+      "sha256": "a627df84c867aca2e8c24fcf033ea9b2c90e558bcbdeab1645caa95ddfc52ea4"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W196356937.json",
+      "sha256": "9c8f5060d6ebff453a73ab076458e5035fe69ffa125578d1660150f6dd6c11a2"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W2027147657.json",
+      "sha256": "9227ea7ec0c64eded24cb342003a54be0530d7425441c8954551dd5bab3d5041"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W2043810965.json",
+      "sha256": "080f14e3777ae2a6a533b4732bbca210fea4847146476f9e0028d29257c827e8"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W2070063230.json",
+      "sha256": "3a61c24df7e249b64d2886449774d6510ea31e1241dd63f5843c94e05d6e65a0"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W2122397719.json",
+      "sha256": "97ab97175d30d98216c150a76d76da80e6d958dd591c7ca136341c286a69a4f0"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W2156125548.json",
+      "sha256": "686fff6b679073cd9c2bb0240012241f70f55286614db4ba7ba59e95ab2cf2e9"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W2510940817.json",
+      "sha256": "1782cb45262d4bb411afd2812e468b56290018025e6a0b6a6446e9fd6dc5e8ff"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W2783801084.json",
+      "sha256": "21f1b35967f4577f18a42ec62042f9ea915c897155b44b8ac9d2d3414d5b9063"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W2904234999.json",
+      "sha256": "8ecb4f57b87d34e883023abda33c20149b6074b83d9fc6fe9b29ffb346e09625"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W2906525128.json",
+      "sha256": "2aabb95b1610dfef65620b52b5c27a983e0812194762b29379a621f9bc417f8e"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W2916610944.json",
+      "sha256": "c2f25cc485d03afcb9d27a8ae72e609cfddb5504c931d319e350c3a544aea508"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W2945500607.json",
+      "sha256": "8e959127f5e4aa27c8b42cab8ad3edcc873e2a7a083c3e18c4974cf7f7c8731e"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W2989787287.json",
+      "sha256": "51e9e5e6a280caf494b713acb67d9f4529217006fe8e7d88c0e0742a8d8b698f"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W3030272842.json",
+      "sha256": "e2b53af7294276b644a16a250c10323101bdce40395d9b9d995019cd0bd2368e"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W3103475591.json",
+      "sha256": "f70d3156329e74b5700012d92d406b2c0baed356cb03ff99b7324836a75045f1"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W3104335643.json",
+      "sha256": "b726037f0e9d2f51fc8e96211c3695999707011e6b51d251376c8a21729496dd"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W3121370006.json",
+      "sha256": "35ca4cc550cdb9d3732f04289118249a4c5293072cd207b086c90bcdc219027e"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W3121470419.json",
+      "sha256": "b5cdc288b8a26c82f1711ebc938e25817d4b167202071f94c9f8bece10a02f0a"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W3121802073.json",
+      "sha256": "c5075119bd320a32f781d1c68539c4a6521b9e7a4eacf30028c813cb5f65800a"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W3125481657.json",
+      "sha256": "8af07e112ceafb743683d9d5de579405be932216ff58029583a933cd0b2e56dc"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W4250205385.json",
+      "sha256": "8ed273bce8eee6f756066a3767b74d1b423d7a1e2349db71d9e41a09548c0e92"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W4281286476.json",
+      "sha256": "159e89aa6319d20ae8146bb6b4aaba8b1bf42e34138950ea9c940499977b19ad"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W4283456444.json",
+      "sha256": "248d2e7062dd2ec299d715e50234d47c85fed0096a51d5a2c7e0052f51667aff"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W4293509753.json",
+      "sha256": "0ad89797f757a83ca3400c587e4854aff1f768e9fd8f77acb38500c7208a4eb2"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W4293509786.json",
+      "sha256": "4368b6e82f93e6c6532148ba51374a551a457604b31f433d72c7dfb915a0d0b4"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W4322109793.json",
+      "sha256": "96abe53d52c01f033e57924bf69823e40b9cfc98d8a7efbce548e6ebcf208d9d"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W4388923226.json",
+      "sha256": "8e23be029cbdb1f87e1ac5f061fd781b0a5fdc3447d7a034af909ea21bc76f2d"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W4393047168.json",
+      "sha256": "d543943a12c719455816c6b39618b07fa1deede3777d2a6ae4a7d4d94d103204"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W4399280821.json",
+      "sha256": "64512ca274e5e4568d30a09c478b3070c576f5c624f215e540a533bb5c3149bf"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W4400513118.json",
+      "sha256": "53fb13bc67535d6c3008b1b77993fbc66f176fbedb1f1791c7031ace8cdd3c49"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W4402564259.json",
+      "sha256": "7c48993b634b021e1517f68f67ec009e04359d7345afb566f9442cef970c7fee"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W4407111850.json",
+      "sha256": "36ac577691c5089d8af9f05da53146056bd9ac06351b76a2e51de0de89111d75"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W4407946936.json",
+      "sha256": "d38e3456f7f67a7abf5f06c9bf118579edc448d9b82441b0819017600c417c37"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W4408476323.json",
+      "sha256": "3445744092ecae5c4c10d47942ce4245b18f4bda6b8b2d6406d6f0651b6f57dc"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W4416543487.json",
+      "sha256": "fcaeb031050838f68dfaaa9281988b3e7ad69a0aa7a09f840f3eee0f5127500f"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W4417152896.json",
+      "sha256": "ef3912935bdb5c2e68284a63d7049a537baf58ab02dc221447efafdf443671d6"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W4417405353.json",
+      "sha256": "a1fbc8654afdf1799db68b1400d0dcf5e6e1555881f2f4506d6472170c455483"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W7150839658.json",
+      "sha256": "0ee453ac65d50b0369eeed30159af6ed34d449f8d2cbc2863760e6e18759fd1e"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W7156015511.json",
+      "sha256": "a02a64c74dca60e10c29b75a8fab3cac4c62c32f286606c35595f4e6507e72e1"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W7162314781.json",
+      "sha256": "e1fbf8249e16162e4a49ad6f48dba8cf00abe770a81d227c9572339ec1189950"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida-grok/W7163059887.json",
+      "sha256": "c63a8973281b20795e89aa2353423f277bf96480c3bd12d7ea6eb4ab08030719"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W1555855151.json",
+      "sha256": "11fc0acd5860bbb53e07d110dd88bb31a9ce4a403a92786254d533a1972b079b"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W1684717917.json",
+      "sha256": "c4c883cba02e41b781e69c83c045740a002e666b2e6943e71697d8af300eac0f"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W1876856378.json",
+      "sha256": "82b880d984106435ed64b2fc6e12c64c8184ecd9004ff02df14ecc58c5b0564b"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W193022276.json",
+      "sha256": "7e82cfd28b88a44739971e4f93962a0794e14258f6c85ce4cd1d9da86d8a268e"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W2101274458.json",
+      "sha256": "a488c395ec9d6425d8aa56f3ca130e84598b3e7dc943dca9ff03a907e6c33db8"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W2134494376.json",
+      "sha256": "071faeff12c0a769b3ddc4a4b2148ecb0ac4ba40f15b96ddfb0f0e8788662faa"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W2222932307.json",
+      "sha256": "3e3702eb780c9b392d3299d770dda5ed6c9d09e5e1a6f6f903445b83c7164fe8"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W2243168207.json",
+      "sha256": "056c9178859ddaf1f848569632a292d4118ad403e72b558e0555265c4e9985f5"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W2254928717.json",
+      "sha256": "c03f948ca340640b1a0ada3d0213238ecb2e23399871358cfaf543d148d85328"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W2260213072.json",
+      "sha256": "b1ac95cf5686961134c24d73caccfb0ab76b87874407696e0f7da7b8f14c71e6"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W2262301430.json",
+      "sha256": "d285054fdcd7aa3fc0db9d9b0bade614274911551611a433134393c2d6732246"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W2262687371.json",
+      "sha256": "25036627a44d82b2770c80847f008bcbbe176fd54b723753c828e791c76bf6e2"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W2264427040.json",
+      "sha256": "05f096ce7f0d80d41ae0ee54610afa46f08c2c4dfbb8a304cda645f322ac90db"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W2565123634.json",
+      "sha256": "c36d19ba59fd14ac012a6c3f5d5bde9539775863e5bd07cbeb5b80f65716bdc6"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W2781751809.json",
+      "sha256": "4d366162a36ea915406be887600bcb305ffd107d9125490dacb157387f0d96ef"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W2952113123.json",
+      "sha256": "2b2e8af731e3a8c5a05bdff31a9e58f73eeb392a5bc6a8e72d57eab4bdf1551e"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W3022127317.json",
+      "sha256": "605987f54541a50b57a9c8240f1e2b0cb40a6c434dad6b2ce96fa2be30d8cabe"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W3122406877.json",
+      "sha256": "79c67382b92db4411741f77fd1cdc094f76df34178067056fc5d124f00ff8fb6"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W3123766080.json",
+      "sha256": "84e16d226385451ab5d695a358e484ef70d40189b38f4e52c4e1d4f205e55cb2"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W3124510064.json",
+      "sha256": "bb080cd66496fcac13c7aaa60fc53d1c1391d695a87469e7a2862d59ce74e5fe"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W3125186927.json",
+      "sha256": "ea10b2b1cd5a1d752c445d0508239207e44fc24d1d0f38ab8df462feb02b0c21"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W3208275008.json",
+      "sha256": "f6cdd83447d32c618a4e9269b549b4ee21dcc3bf243999c11c39647e5d88cf38"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W4387005140.json",
+      "sha256": "6eb16d89aba013061a8374ed5b3285f07a211c9ca269193e419ec4eb7e4bb820"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-gemini/W4412076875.json",
+      "sha256": "58b5fc9d76c367b2d3eb3c00863f0fc2c0a495827120d5d90fce2351c897ac8d"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W1555855151.json",
+      "sha256": "11b6c5e7406e1994a5a150d225e5d4b0c724a5398dedd461107ca9f6d09e83a7"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W1684717917.json",
+      "sha256": "504aef1bd2c6285252630f445944c0ff967968abebe76a516ce0e93c11d458fc"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W1876856378.json",
+      "sha256": "8c81b0e2efd4dfb8853575ae4bb34eff1f7e56c039ea0180a331ec471afd83ac"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W193022276.json",
+      "sha256": "8661753ea3759b38fae9f8c0b15603949875880689f14d7128208252fac29bd3"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W2101274458.json",
+      "sha256": "c0105f255717cd33f1f7a5d05c99ca82281d69569df6585aa6444e6a7e5a0619"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W2134494376.json",
+      "sha256": "5783c19b159ae67ec35b9e623cd0141856e151373456b44ba0d384d6ed3cf9d4"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W2222932307.json",
+      "sha256": "e543aedec5704f7b2e969fa6e10e6e7d14d4319e89df26e244a9ce20a1a610d6"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W2243168207.json",
+      "sha256": "a222a40d0caf073aa0a7f393d50e83d062e293fee2c874b8a56351aff3bcdb36"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W2254928717.json",
+      "sha256": "9b8e5986ec3e93c77365e234664f150fe8c25244af90acbb20fdb2484c7a7259"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W2260213072.json",
+      "sha256": "4c1be83ced855db8140b84428ecfa1de0e3aee1987817dde869a41a58f7e8aef"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W2262301430.json",
+      "sha256": "1ab7c43e2038fc7c06f4027e3e7d847e1661cb33ce4a606ae170f051c6c7390c"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W2262687371.json",
+      "sha256": "424e89a5c90f15a249cd235c1e3a5aa9abc36edb334fda7454a98a536e1e9820"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W2264427040.json",
+      "sha256": "dad3abe705da87df5ab816e5d0d40c3408b311d316f189718695fede5c0b1f19"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W2565123634.json",
+      "sha256": "c849236d802ef18028b44ce6f092bca81b2fe4214156358170bd6ade756a7f18"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W2781751809.json",
+      "sha256": "33626a495e2f28c07bf9e32efa55ed37c90f669064f257854ae50b07d9e44006"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W2952113123.json",
+      "sha256": "3671a62ba2316ba72495e7fb11eaf574bf5730a6f09ddc5829fccd6eb800be7f"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W3022127317.json",
+      "sha256": "94909e6070ddd56f93208a79edb770880c69a256aa389626c4b62c57e8d98b22"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W3122406877.json",
+      "sha256": "f391465e16683eede3105ffc4ae8005074a511a93853c0839413f5436fc9c6ef"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W3123766080.json",
+      "sha256": "57b3643cd4c55270212b1a9ddb56738748e5704e2e4ead73418e7f956879a4a6"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W3124510064.json",
+      "sha256": "3b88ad405d1cc4a247c83de9491121a8f00a1cbfa07539183975ad230d523813"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W3125186927.json",
+      "sha256": "1213295c412c2ea982ef8af822114218f5b6f9cb71825cd6e95289776fe040ee"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W3208275008.json",
+      "sha256": "a514c0e0ed3c57a84ff1a925279e60b53f9583bd473af2febcace8650524ef4c"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W4387005140.json",
+      "sha256": "3268725adae57076e56926ceca3ca1918386a7fc2d6fea31e141da2da4a59da7"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida2-grok/W4412076875.json",
+      "sha256": "426ced4bafa61283e2dfd0fef224cffa5e225faaf889abe89d6354bf608e32d0"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-gemini/W1489165090.json",
+      "sha256": "a505d220331e95b943d3ebb06704a36cbe80323b68b818f9d8f501219c39feb2"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-gemini/W1927261011.json",
+      "sha256": "fd1be68306f1346c919b6f7afd9716e20e30170a34b19696adcf5ca49151612f"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-gemini/W3048556949.json",
+      "sha256": "2e396301f48216e5306a5dc17a9196b44b85377a43c36a8a6009165f7621d3a2"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-gemini/W3122457211.json",
+      "sha256": "2c1c9284a30e2d860eee68f6c2ec74478c8e9a8e14f3686276642020c94ce203"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-gemini/W3124113847.json",
+      "sha256": "03a72d5c8deb510eb7e81923b888f2c6d2e9373c6a3b0573ac8d05c9a85045cd"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-gemini/W3125717340.json",
+      "sha256": "b08037af8c5d098e46b7f5b22909faf58665c728d1850070907c8631b1a033fe"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-gemini/W4252052038.json",
+      "sha256": "6d1ddf44649d7d6598e42ebdf8c7ea9f4c4ef710564b29890e889ca29b3b1349"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-gemini/W4393145217.json",
+      "sha256": "1245c19629215ef22af2279a48692db0427d1ed666281716f38a9a6f7e3d1eaf"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-gemini/W4416779123.json",
+      "sha256": "4e036ee7cdf9982e77c7d2c56575b3dd23a110852d89924a9f9f2ae2ce82c228"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-gemini/W7113245829.json",
+      "sha256": "9f1210d82e60c7ca8642f7ad0f96b9bd29fae4fca650adc1b81b757ab5a5e5bf"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-gemini/W7169660971.json",
+      "sha256": "6c103eb7ecb80ab9053426944df5bb741d660bea4f42ecf9d84986ac65486f7e"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-grok/W1489165090.json",
+      "sha256": "2c19df5a5c747cb51ee1f6fa06c2b046274e21cf50037b7474460e635680de89"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-grok/W1927261011.json",
+      "sha256": "41f37370e02ab420d2374e060ac0b6701e11e24e0ee89b686b9810fa8bdab561"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-grok/W3048556949.json",
+      "sha256": "1ce67a154e3cfae29681aaf1fd4fc366997774e68d691f14c55bd5ad5ce90b23"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-grok/W3122457211.json",
+      "sha256": "27d1b486febf105d0f33dafb6b9b09be78b178030062d95333ddfe37734e143e"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-grok/W3124113847.json",
+      "sha256": "d489ef83f4d023b3a3085906be30a2832d6300ca8af9c02a407aeb915ac85743"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-grok/W3125717340.json",
+      "sha256": "02a24d4a4c9137b351d5199c10460803cdab8a1518475bfcad6198c8ee788b29"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-grok/W4252052038.json",
+      "sha256": "ce8b2a8ef9792f704b068131b9f9e7f5dcf1e847a458b0e7b6c544d3ea0d0dd7"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-grok/W4393145217.json",
+      "sha256": "0220de03da38131ddac3fb5ce154c4a257d0b5913a2eb9cae42d55fdd83763f9"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-grok/W4416779123.json",
+      "sha256": "86e19afb01edf5181857449a7eb34849bc0fadb5648afaba4822dcb6eff1f41e"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-grok/W7113245829.json",
+      "sha256": "2b513bde1dfca18e583291ad9fa6ec24984482326da0af1166e4904b5896ecd5"
+    },
+    {
+      "path": "data/raw/literatura-fase3/codificacao-forca/saida3-grok/W7169660971.json",
+      "sha256": "88ae274d1a23274f21d58937f9ae751c4ba3e9137cd3c61073c424ca4599431a"
+    },
+    {
       "path": "data/raw/literatura-fase3/coletar.py",
       "sha256": "bfd403fb75f886d12e16ce5f76b0f7081e933e30aba208372c024d8f168c8da1"
     },
@@ -1657,6 +2701,18 @@
     {
       "path": "data/raw/literatura-fase3/series/literatura_todos.csv",
       "sha256": "1606137457302891189776f1f4d915db9eeff7f6633216bac42eeb4e643cf747"
+    },
+    {
+      "path": "data/raw/literatura-fase3/tabela-final/manifest.jsonl",
+      "sha256": "dc400c2f47c51a160e7b6cac7f4a672f04abab1dc9767e7487d3cf79a6325321"
+    },
+    {
+      "path": "data/raw/literatura-fase3/tabela-final/montar_tabela.py",
+      "sha256": "34b09eaded99cffa4911427aed15655ea4510143e5dab4021c52015dd3d80fc6"
+    },
+    {
+      "path": "data/raw/literatura-fase3/tabela-final/tabela-por-episodio.md",
+      "sha256": "67a47507a52a116d26b349fa4a14297d93a44a67d08a0be98b9397a1a326becf"
     },
     {
       "path": "data/raw/mecanismos-contabil/RESULTADO.md",
@@ -6215,6 +7271,38 @@
       "sha256": "62c2d6322ab92aa109bfad600d8ec5f1f365fe6ca9dabcc4fdba6eb38819f768"
     },
     {
+      "path": "data/raw/preregistro/PREREGISTRATION-EMENDA-14.md",
+      "sha256": "b2788e02940bf2b02c6f5c087e48247fddb69f522eb69d9d01047b049ff37e71"
+    },
+    {
+      "path": "data/raw/preregistro/PREREGISTRATION-EMENDA-15-ANEXO-A.md",
+      "sha256": "4a073e1253ed0edc07e67de307c6f18e906734a19e073e93580f74816f2d3e74"
+    },
+    {
+      "path": "data/raw/preregistro/PREREGISTRATION-EMENDA-15-ANEXO-A2.md",
+      "sha256": "3ea3e6158091c0ca755d8a5e7850e946d800efe89c08c881478612df2620e657"
+    },
+    {
+      "path": "data/raw/preregistro/PREREGISTRATION-EMENDA-15-ANEXO-A3.md",
+      "sha256": "be75b9217428e3bf69cee058046767f2b086236d6f3746bfc9a5e73e6f0603ec"
+    },
+    {
+      "path": "data/raw/preregistro/PREREGISTRATION-EMENDA-15-ANEXO-A4.md",
+      "sha256": "0ac8a509190976cc00b5437817f7285388d13a76c73bebf93e0d83baf697a0ed"
+    },
+    {
+      "path": "data/raw/preregistro/PREREGISTRATION-EMENDA-15-ANEXO-B.md",
+      "sha256": "effc3b758b9d3c84c5ee9d2b7bcbafbeae391da73ec267a066ac5e42cb1ec957"
+    },
+    {
+      "path": "data/raw/preregistro/PREREGISTRATION-EMENDA-15-ANEXO-C.md",
+      "sha256": "cf3326e3fcf7788a43311f34a133d2fa56c65e5385d09e80892fe82bf75de7f8"
+    },
+    {
+      "path": "data/raw/preregistro/PREREGISTRATION-EMENDA-15.md",
+      "sha256": "a7fb0cf3408d74800c47f98ced248fabdb40a890c1dc711bba0e908da2039a71"
+    },
+    {
       "path": "data/raw/preregistro/PREREGISTRATION-FASE-2.md",
       "sha256": "391697237c13f1fe7d0b2777c3704e0d17d1d58e4bf07df69349739a4dc56399"
     },
@@ -6223,8 +7311,12 @@
       "sha256": "f1545d13f2743f9fe8142241b1a7cb0c493564011c77907430ce08db3a9ba17b"
     },
     {
+      "path": "data/raw/preregistro/PROMPT-CODIFICADOR-EMENDA-14.md",
+      "sha256": "385f09aa2ed78312e11f99a4694390fff250e280662772633fa9bd9408f3221a"
+    },
+    {
       "path": "data/raw/preregistro/manifest.jsonl",
-      "sha256": "4e278cae1a971736f09c32e16a34a23e8176b7b6fe83cb9e57acbd4e3d4c6183"
+      "sha256": "8945b2ae6fbbffb35f101d14053a54b0e73980e0c5a8baab3d965e6e8668ae9c"
     },
     {
       "path": "data/raw/produtos/RESULTADO.md",
@@ -8936,23 +10028,23 @@
     },
     {
       "path": "docs/en/METHODOLOGY.md",
-      "sha256": "50e158e6059ba3d644792431c975e30b1b5e07d5e8c8901bd82fc334fa59e33a"
+      "sha256": "72a60fb7465515baf0ffee448ca4f2ff10cf621a2b226855960329f519279f32"
     },
     {
       "path": "docs/es/METHODOLOGY.md",
-      "sha256": "3f727817f9b448b73599a95eb41cb69bcc059dced6594c530588e7b0e7e6d87f"
+      "sha256": "300a84016112ed65ef2f4b29556e9d5b4367360d8c1a1228c63a802bfbeebf46"
     },
     {
       "path": "docs/he/METHODOLOGY.md",
-      "sha256": "bd1984d42f36a7c9c37d2455802eac2697d5e3620bd701806df21752487dfbfe"
+      "sha256": "58eafc18eafe0ca01c149ca8a156709eb3f4469959995e11a72933b90a508b54"
     },
     {
       "path": "docs/it/METHODOLOGY.md",
-      "sha256": "447cdcbe68bffffff2a53477a703cc842b8134a5a827e50345287bb024612c2d"
+      "sha256": "f2614f11926e763bdc6b88fe74edc9777c14b3f701c96b588dab085382b56627"
     },
     {
       "path": "docs/pt-BR/METHODOLOGY.md",
-      "sha256": "d68d6734afdc4dfc91987f0c4c028fdf464cf11fe55d3b1b28ba3d91d079399a"
+      "sha256": "a5b200a22b1f32f467e64445e16ab48ea8d03fe694f2d3341db1e2da472722fc"
     },
     {
       "path": "docs/references-q1.bib",
@@ -8964,7 +10056,7 @@
     },
     {
       "path": "make_provenance.py",
-      "sha256": "8df5cc21c2fd84c8e4b72b223c8eee4db225f6a061ad2a40cb63f25ab7bcb680"
+      "sha256": "7407e1d1c74a945dbaa5de93aa9af970652d5c44914bb99dc3d392207dc8b6f7"
     },
     {
       "path": "output/auditoria.json",
@@ -8987,6 +10079,10 @@
       "sha256": "1226ae53152f25a60c2e2f9dd966c792edaf008ff5c1932e8ea7cc300a8bcd00"
     },
     {
+      "path": "output/pesquisa-causal.json",
+      "sha256": "f50fa318d75387571dd913e97bd193853f8497296251b97442ef72848abf4044"
+    },
+    {
       "path": "output/results.json",
       "sha256": "3f2209756f340174245071077a476afc87e93f6de1d950798d4034bd8d586804"
     },
@@ -9000,7 +10096,7 @@
     },
     {
       "path": "run_all.py",
-      "sha256": "c519a1802837084ef76bd01171130798bd75ea6a978c62946343553b1542520d"
+      "sha256": "10e1340a94841236740d4a6bc0308240d1e8862c993e3f4a05b2db0886493326"
     },
     {
       "path": "scripts/build_page.py",
@@ -9008,15 +10104,19 @@
     },
     {
       "path": "scripts/make_docs.py",
-      "sha256": "b7fa55d620f33722e4b9813d1d6161e5ad080e1764840fa7f71e28b49261d38c"
+      "sha256": "4cfae9b1dc0496ef339fb677e9b62506570ba284b2ea58e99f8e89c2677511da"
     },
     {
       "path": "scripts/make_figures.py",
       "sha256": "ccb4eaac9943776ad1326e79815fcec3b0461cfbf33479ddd0fc7a03866874cb"
     },
     {
+      "path": "scripts/make_figures_pesquisa_causal.py",
+      "sha256": "dfde594a0f3f774786bbd07197b69b4e1504ee547cbba7568801b59524da5a43"
+    },
+    {
       "path": "scripts/prune_evidence.py",
-      "sha256": "74e3f1cdd205ca4fc8003c43dd70fbab247e3e1cf7aa00897eabab743f1fa870"
+      "sha256": "3bf2197b2cee7c8f85eab1c9814472204a68cdc9365caf58b00b6268660f3c15"
     },
     {
       "path": "tests/test_auditoria.py",
@@ -9069,6 +10169,14 @@
     {
       "path": "tests/test_numeros_publicados.py",
       "sha256": "fb51ab1a64da0b53b6d505a0fbfb8c89d0b0e28c4ece72900954f62ab8326de7"
+    },
+    {
+      "path": "tests/test_pesquisa_causal.py",
+      "sha256": "cb5e114841a68674b77d10d674cf7dbc6421eb898fc7b2a4bf129f5e36c509ce"
+    },
+    {
+      "path": "tests/test_pesquisa_causal_figuras.py",
+      "sha256": "7c36c142f5a235b0d7247705997c214d843c694ac5f6231e746dd1fec465561e"
     },
     {
       "path": "tests/test_references.py",

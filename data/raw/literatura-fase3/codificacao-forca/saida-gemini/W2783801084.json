@@ -1,0 +1,17 @@
+{
+ "chave": "W2783801084",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2783801084",
+  "nivel": "4",
+  "direcao": "misto",
+  "desfecho_medido": "deforestation rates in the Brazilian Amazon rainforest",
+  "frase_literal": "The random variable of interest is the number of deforested hectares in given private properties and the statistic of interest is the difference of the annual deforestation rate between the properties before and after the policy intervention. Since no formal statistical distribution properly fit the data, non-parametrical approaches such as Monte Carlo simulations and Bootstrap were used. Data from the Brazilian states of Mato Grosso and Pará were used, with different time periods and three rural property size classes. Results show that the properties inside the Rural Environmental Registry have reduced their deforestation rates in some property classes and time periods, but this effect has not been systematic across time and space indicating that the policy is only partially effective.",
+  "episodios": {
+   "17": "sim"
+  }
+ },
+ "bruto": "{\"chave\": \"W2783801084\", \"nivel\": \"4\", \"direcao\": \"misto\", \"desfecho_medido\": \"deforestation rates in the Brazilian Amazon rainforest\", \"frase_literal\": \"The random variable of interest is the number of deforested hectares in given private properties and the statistic of interest is the difference of the annual deforestation rate between the properties before and after the policy intervention. Since no formal statistical distribution properly fit the data, non-parametrical approaches such as Monte Carlo simulations and Bootstrap were used. Data from the Brazilian states of Mato Grosso and Pará were used, with different time periods and three rural property size classes. Results show that the properties inside the Rural Environmental Registry have reduced their deforestation rates in some property classes and time periods, but this effect has not been systematic across time and space indicating that the policy is only partially effective.\", \"episodios\": {\"17\": \"sim\"}}\n"
+}

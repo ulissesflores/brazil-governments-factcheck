@@ -1,0 +1,17 @@
+{
+ "chave": "W2043810965",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2043810965",
+  "nivel": "1",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "deforestation",
+  "frase_literal": "By making use of an instrumental variable, results show that there is statistical evidence to support the existence of a direct relationship between land inequality and deforestation.",
+  "episodios": {
+   "17": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W2043810965\", \"nivel\": \"1\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"deforestation\", \"frase_literal\": \"By making use of an instrumental variable, results show that there is statistical evidence to support the existence of a direct relationship between land inequality and deforestation.\", \"episodios\": {\"17\": \"nao\"}}\n"
+}

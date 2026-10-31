@@ -1,0 +1,17 @@
+{
+ "chave": "W2952113123",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2952113123",
+  "nivel": "3",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "quality of life of metropolitan citizens",
+  "frase_literal": "Methodologically, a validated agent-based spatial model is simulated.",
+  "episodios": {
+   "25": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W2952113123\", \"nivel\": \"3\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"quality of life of metropolitan citizens\", \"frase_literal\": \"Methodologically, a validated agent-based spatial model is simulated.\", \"episodios\": {\"25\": \"nao\"}}\n"
+}

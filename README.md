@@ -7,7 +7,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23604103.svg)](https://doi.org/10.5281/zenodo.23604103)
 ![license: Apache-2.0 + CC BY 4.0](https://img.shields.io/badge/license-Apache--2.0%20%2B%20CC%20BY%204.0-blue)
 ![python](https://img.shields.io/badge/python-3.11%20%7C%203.12-informational)
-![tests](https://img.shields.io/badge/tests-120_passing-success)
+![tests](https://img.shields.io/badge/tests-133_passing-success)
 ![reproducible](https://img.shields.io/badge/reproducible-SHA--256_chain-success)
 
 [English](README.md) · [Português](README.pt-BR.md) · [Español](README.es.md) · [Italiano](README.it.md) · [עברית](README.he.md)
@@ -36,7 +36,8 @@
 | Months of 1964-2026 the infographic omits | 257.6 of 750.1 (34.3%) |
 | Curated observations / indicators / method breaks | 26,490 / 279 / 229 |
 | Index items / terminal indicators / Q1 studies in the literature layer | 39 / 103 / 43 |
-| Dated amendments to the pre-registration | 13 |
+| Dated amendments to the pre-registration | 15 |
+| Policy episodes: no Q1 study / a study that does not measure the policy / at least one that does | 10 / 10 / 7 |
 | Runtime dependencies | none (Python standard library, 3.11+) |
 
 ## Quick start
@@ -64,12 +65,13 @@ Each cell shows the printed number above and the reproduced number below, with a
 
 ## Beyond the infographic: the layers added
 
-Everything below was pre-registered and sealed in the hash chain before being computed (13 dated amendments, never rewritten, in `data/raw/preregistro/`); the rules are in `docs/en/METHODOLOGY.md`, sections 11 to 16.
+Everything below was pre-registered and sealed in the hash chain before being computed (15 dated amendments, never rewritten, in `data/raw/preregistro/`); the rules are in `docs/en/METHODOLOGY.md`, sections 11 to 16.
 
 1. **A composite index of living conditions** (39 items in 13 areas, `output/indice.json`): every item enters only with a reading direction established in a quartile-1 article, scored against frozen goalposts 1995-2024, with equal declared weights, published scenarios and 10,000 weight draws. It describes conditions during each term; it does not rank merit.
 2. **A terminal of 103 indicators in 19 domains** (`output/terminal.json`, page `output/raio-x.html`), one homogeneous base per cell, two bases drawn as two lines and never spliced, and a reading by term in three separate layers: the index, Brazil minus Latin America on the same source, and the "start -> end" grid.
 3. **A literature layer** (27 episodes, 5 published rounds, 43 studies, `output/literatura.json`): what peer-reviewed quartile-1 studies with a named identification design measured about each episode, found by a search protocol sealed before searching, every returned work listed with its reason for exclusion, no score and no verdict.
 4. **External debt and the cost of public debt** (`data/raw/externo-fase3/`): the Central Bank's two concepts of gross external debt shown apart, its discontinued net-debt ratio shown as published and never extended, and the nominal interest and nominal result of the public sector; no 2026 net figure is computed because the official indicator no longer exists.
+5. **A causal-evidence layer** (`output/pesquisa-causal.json`, amendments 14 and 15): for each of 27 policy episodes, what the literature measured causally, how strong the identification is (four levels), whether the study measures the episode's policy and in which direction. Three layers, never summed: peer-reviewed Q1 journals (43 studies), working papers (24) and a post-hoc exploratory search (11). A map of who had the power to decide, by the norm (124 lines of act or norm, each with a primary source), and the weight of cards and travel in primary expenditure per term. In the journal layer 10 episodes have no study, 10 have a study that does not measure the policy and 7 have at least one that does (4 without caveat). Two readers (Grok and Gemini) coded each study and agreement is reported with Cohen's kappa. It measures no competence and ranks no government.
 
 ## What is and is not claimed
 
@@ -105,14 +107,14 @@ Carlos Ulisses Flores. ORCID [0000-0002-6034-7765](https://orcid.org/0000-0002-6
 
 ## Citation
 
-Cite the concept DOI 10.5281/zenodo.23604103 (it always resolves to the latest version); a specific run is cited by its version DOI, shown on the Zenodo record of each release. Versions: 1.0.1 (external-debt erratum, round 11, amendments 12 and 13) version DOI 10.5281/zenodo.23748065; 1.0.0 version DOI 10.5281/zenodo.23604137. Metadata: `CITATION.cff`, `codemeta.json`.
+Cite the concept DOI 10.5281/zenodo.23604103 (it always resolves to the latest version); a specific run is cited by its version DOI, shown on the Zenodo record of each release. Versions: 1.1.0 (causal-evidence layer, amendments 14 and 15) version DOI assigned by Zenodo at the release; 1.0.1 (external-debt erratum, round 11, amendments 12 and 13) version DOI 10.5281/zenodo.23748065; 1.0.0 version DOI 10.5281/zenodo.23604137. Metadata: `CITATION.cff`, `codemeta.json`.
 
 ```bibtex
 @misc{flores2026raiox,
   author  = {Flores, Carlos Ulisses},
   title   = {Brazil X-Ray by Government: hash-chained public data to check a viral infographic and compare what it omits},
   year    = {2026},
-  version = {1.0.1},
+  version = {1.1.0},
   url     = {https://github.com/ulissesflores/brazil-governments-factcheck},
   doi     = {10.5281/zenodo.23604103}
 }

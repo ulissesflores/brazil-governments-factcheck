@@ -1,0 +1,17 @@
+{
+ "chave": "W3121802073",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3121802073",
+  "nivel": "3",
+  "direcao": "melhora",
+  "desfecho_medido": "consumption-equivalent welfare gain of a commodity super-cycle",
+  "frase_literal": "We introduce a dynamic model with heterogeneous firms and workers to further quantify the mechanisms and evaluate welfare. A counterfactual economy in which commodity booms are purely endowment shocks experiences only 30% of the intersectoral labour reallocation between tradables and nontradables, and 40% of the within-tradable labour reallocation between domestic and exported production. Finally, the consumption-equivalent welfare gain of a commodity super-cycle is twice as large in the counterfactual economy.",
+  "episodios": {
+   "06": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W3121802073\", \"nivel\": \"3\", \"direcao\": \"melhora\", \"desfecho_medido\": \"consumption-equivalent welfare gain of a commodity super-cycle\", \"frase_literal\": \"We introduce a dynamic model with heterogeneous firms and workers to further quantify the mechanisms and evaluate welfare. A counterfactual economy in which commodity booms are purely endowment shocks experiences only 30% of the intersectoral labour reallocation between tradables and nontradables, and 40% of the within-tradable labour reallocation between domestic and exported production. Finally, the consumption-equivalent welfare gain of a commodity super-cycle is twice as large in the counterfactual economy.\", \"episodios\": {\"06\": \"parcial\"}}\n"
+}

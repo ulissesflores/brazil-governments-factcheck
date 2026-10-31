@@ -1,0 +1,18 @@
+{
+ "chave": "W1684717917",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W1684717917",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "main legal aspects and normative framework of the Local Currency Payment System (SML)",
+  "frase_literal": "I analyse the normative texts concerning the creation and the regulation of the SML, in light of the pertaining literature on Law and on Economics, as well as the information existing in documents archived in the Central Bank of Brazil.",
+  "episodios": {
+   "07": "nao",
+   "22": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W1684717917\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"main legal aspects and normative framework of the Local Currency Payment System (SML)\", \"frase_literal\": \"I analyse the normative texts concerning the creation and the regulation of the SML, in light of the pertaining literature on Law and on Economics, as well as the information existing in documents archived in the Central Bank of Brazil.\", \"episodios\": {\"07\": \"nao\", \"22\": \"nao\"}}\n"
+}

@@ -1,0 +1,17 @@
+{
+ "chave": "W3104335643",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3104335643",
+  "nivel": "1",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "premature cardiovascular and all-cause mortality",
+  "frase_literal": "For individuals applying from 2011, when we have better recorded income data, we shall compare premature (age 30-69) cardiovascular and all-cause mortality among BFP recipients and non-recipients using regression discontinuity design (RDD) with household monthly per capita income as the forcing variable.",
+  "episodios": {
+   "04": "sim"
+  }
+ },
+ "bruto": "{\"chave\": \"W3104335643\", \"nivel\": \"1\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"premature cardiovascular and all-cause mortality\", \"frase_literal\": \"For individuals applying from 2011, when we have better recorded income data, we shall compare premature (age 30-69) cardiovascular and all-cause mortality among BFP recipients and non-recipients using regression discontinuity design (RDD) with household monthly per capita income as the forcing variable.\", \"episodios\": {\"04\": \"sim\"}}\n"
+}

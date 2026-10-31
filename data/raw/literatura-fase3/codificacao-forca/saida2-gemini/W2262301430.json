@@ -1,0 +1,17 @@
+{
+ "chave": "W2262301430",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2262301430",
+  "nivel": "3",
+  "direcao": "misto",
+  "desfecho_medido": "poverty level in Brazil",
+  "frase_literal": "Using a computable general equilibrium model we simulate the poverty level in Brazil if only minimum wage have changed. Our results shows that an increase on minimum wage increases, although slightly, the poverty level, when the social security benefits are not adjusted. However the poverty level tend to decrease when these benefits are adjusted.",
+  "episodios": {
+   "05": "sim"
+  }
+ },
+ "bruto": "{\"chave\": \"W2262301430\", \"nivel\": \"3\", \"direcao\": \"misto\", \"desfecho_medido\": \"poverty level in Brazil\", \"frase_literal\": \"Using a computable general equilibrium model we simulate the poverty level in Brazil if only minimum wage have changed. Our results shows that an increase on minimum wage increases, although slightly, the poverty level, when the social security benefits are not adjusted. However the poverty level tend to decrease when these benefits are adjusted.\", \"episodios\": {\"05\": \"sim\"}}\n"
+}

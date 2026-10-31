@@ -3,8 +3,8 @@
 
 Sealed files, in lexicographic order: ``run_all.py``, ``code/**/*.py``, ``tests/*.py``,
 ``scripts/*.py``, ``data/**`` (raw files, manifests, transcription, references),
-``docs/**/*.md``, ``REPRODUCIBILITY.md``, this script, and the eight ``output/*.json``
-(results, series, dinamica, mundo, terminal, indice, auditoria, literatura).
+``docs/**/*.md``, ``REPRODUCIBILITY.md``, this script, and the nine ``output/*.json``
+(results, series, dinamica, mundo, terminal, indice, auditoria, literatura, pesquisa-causal).
 Chain: ``h_i = sha256(h_{i-1} + path + sha256(file))`` with ``h_0 = sha256(b"")``.
 Outside the seal (informational): Python version, platform, rendered figures.
 ``--verify`` also recomputes every internal acquisition chain (``manifest.jsonl``).
@@ -48,6 +48,7 @@ def arquivos():
         "indice.json",
         "auditoria.json",
         "literatura.json",
+        "pesquisa-causal.json",
     ):
         if (SAIDA / nome).exists():
             achados.add(Path("output") / nome)

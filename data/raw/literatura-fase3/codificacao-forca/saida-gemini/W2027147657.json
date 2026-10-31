@@ -1,0 +1,17 @@
+{
+ "chave": "W2027147657",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2027147657",
+  "nivel": "2",
+  "direcao": "melhora",
+  "desfecho_medido": "reduction in Amazon deforestation and curbing of forest clearings",
+  "frase_literal": "Based on a panel of Amazon municipalities from 2002 through 2009, we first show that deforestation responded to agricultural output prices. After controlling for price effects, we find that conservation policies implemented beginning in 2004 and 2008 significantly contributed to the curbing of deforestation.",
+  "episodios": {
+   "17": "sim"
+  }
+ },
+ "bruto": "{\"chave\": \"W2027147657\", \"nivel\": \"2\", \"direcao\": \"melhora\", \"desfecho_medido\": \"reduction in Amazon deforestation and curbing of forest clearings\", \"frase_literal\": \"Based on a panel of Amazon municipalities from 2002 through 2009, we first show that deforestation responded to agricultural output prices. After controlling for price effects, we find that conservation policies implemented beginning in 2004 and 2008 significantly contributed to the curbing of deforestation.\", \"episodios\": {\"17\": \"sim\"}}\n"
+}

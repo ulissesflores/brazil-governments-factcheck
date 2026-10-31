@@ -1,0 +1,17 @@
+{
+ "chave": "W4402564259",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4402564259",
+  "nivel": "2",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "deforestation in the Brazilian Amazon and Atlantic Forests",
+  "frase_literal": "We then run a VAR model to test the implications of fiscal policies on Brazilian deforestation, using data from June 1998 to May 2022.",
+  "episodios": {
+   "17": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W4402564259\", \"nivel\": \"2\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"deforestation in the Brazilian Amazon and Atlantic Forests\", \"frase_literal\": \"We then run a VAR model to test the implications of fiscal policies on Brazilian deforestation, using data from June 1998 to May 2022.\", \"episodios\": {\"17\": \"nao\"}}\n"
+}

@@ -1,0 +1,17 @@
+{
+ "chave": "W2254928717",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2254928717",
+  "nivel": "3",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "assets returns and securities risk premia",
+  "frase_literal": "In this paper we apply a model to analyze the effects that changes in the debt's average maturity might have on assets returns.",
+  "episodios": {
+   "23": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W2254928717\", \"nivel\": \"3\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"assets returns and securities risk premia\", \"frase_literal\": \"In this paper we apply a model to analyze the effects that changes in the debt's average maturity might have on assets returns.\", \"episodios\": {\"23\": \"nao\"}}\n"
+}

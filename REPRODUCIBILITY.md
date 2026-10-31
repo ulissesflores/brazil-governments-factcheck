@@ -18,7 +18,14 @@ python3 run_all.py
 The same seal covers phases 2 and 3: `python -m govfc.indice` (composite index), `govfc.terminal`
 (terminal bundle), `govfc.mundo` (world comparison), `govfc.auditoria`, `govfc.literatura`
 (literature layer, reshaped from the hashed tables of the collection `literatura-fase3`, never from a
-new query) and the external-debt series of `externo-fase3`. `run_all.py` runs them in order; the page
+new query), the external-debt series of `externo-fase3` and `govfc.causal` (causal-evidence layer,
+reshaped from the codings in `literatura-fase3/codificacao-forca`, the lever map in
+`literatura-fase3/alavancas` and the spending-discipline results in `custeio-fase3/resultado`; every number the article
+quotes is a test assertion in `tests/test_pesquisa_causal.py`). The six figures of the article are redrawn
+by `scripts/make_figures_pesquisa_causal.py` in five languages and checked by
+`tests/test_pesquisa_causal_figuras.py` (the committed PNGs were drawn with Pillow built with libraqm;
+a wheel without it lays text out slightly differently, so the test tolerates a small difference and
+skips Hebrew there). `run_all.py` runs them in order; the page
 `output/raio-x.html` is rendered by `scripts/build_page.py` from the sealed JSON and is informational
 (not hashed).
 
@@ -40,6 +47,9 @@ A live URL may serve a newer version. A mismatch means "the source changed or th
 
 * The original infographic image and the capture of the X post (frozen evidence).
 * The pre-registration timestamp: it is the file modification time recorded in the hash chain, not a third-party date. The Zenodo deposit at the first release adds an external date.
+* The sealed derivation and collection scripts of `custeio-fase3` and `literatura-fase3/codificacao-forca` keep the absolute paths and command locations of the machine that ran them (they are hashed in their chains and stay byte-identical); the numbers they produced are re-derived from the sealed result files by `govfc.causal` and the tests, not by re-running them here.
+* The two readers of the causal-evidence layer (Grok and Gemini, one study per call): their raw outputs are frozen evidence, kept in `literatura-fase3/codificacao-forca/saida*`. Calling the models again would not return the same text; `concordancia*.py` and `montar_tabela.py` re-derive agreement, tie-breaks and the table from those frozen outputs.
+* The cards (CPGF) and travel files of the Portal da Transparência (180 monthly ZIPs, hash and URL only): the portal blocked automated bursts (HTTP 405) during collection, recorded in `custeio-fase3/baixar*.log`; `baixar.py` pauses between requests and stops after three failures.
 * Any value a source revised after collection: the sealed snapshot keeps the value as collected; a later download is a new vintage, added as new rows.
 
 ## Known limitations

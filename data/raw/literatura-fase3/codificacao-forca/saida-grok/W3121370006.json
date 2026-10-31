@@ -1,0 +1,17 @@
+{
+ "chave": "W3121370006",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3121370006",
+  "nivel": "1",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "employment effect of the minimum working age ban",
+  "frase_literal": "According to regression discontinuity and difference-in-discontinuity designs, the null hypothesis of no overall effect of the ban cannot be rejected.",
+  "episodios": {
+   "14": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W3121370006\", \"nivel\": \"1\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"employment effect of the minimum working age ban\", \"frase_literal\": \"According to regression discontinuity and difference-in-discontinuity designs, the null hypothesis of no overall effect of the ban cannot be rejected.\", \"episodios\": {\"14\": \"nao\"}}\n"
+}

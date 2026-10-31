@@ -38,9 +38,14 @@ def candidatos():
     for f in sorted(RAW.rglob("*")):
         if not f.is_file() or f.name == "manifest.jsonl" or f.name in PROPRIOS:
             continue
-        derivado = f.parent.name in {"saida", "series", "derivado"} or f.name.startswith(
-            ("saida-", "recalcula")
-        )
+        if f.name.startswith(("PREREGISTRATION", "PROMPT-")):
+            continue  # the dated amendments and the reader prompts are our own text, redistributed
+        derivado = f.parent.name in {
+            "saida",
+            "series",
+            "derivado",
+            "resultado",
+        } or f.name.startswith(("saida-", "recalcula"))
         if derivado and f.suffix in GUARDA | {".md"}:
             continue  # derived series and reports stay whatever their size (Seal 1 reads them)
         if f.suffix not in GUARDA or f.stat().st_size > LIMITE:

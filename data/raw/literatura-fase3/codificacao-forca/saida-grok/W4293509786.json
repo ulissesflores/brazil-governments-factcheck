@@ -1,0 +1,18 @@
+{
+ "chave": "W4293509786",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4293509786",
+  "nivel": "4",
+  "direcao": "piora",
+  "desfecho_medido": "increase in tuberculosis incidence",
+  "frase_literal": "To our knowledge, the multi-level regression modelling study by Yunfei Li and colleagues published in The Lancet Global Health,4Li Y de Macedo Couto R Pelissari DM et al.Excess tuberculosis cases and deaths following an economic recession in Brazil: an analysis of nationally representative disease registry data.Lancet Glob Health. 2022; (published online Aug 29.)https://doi.org/10.1016/S2214-109X(22)00320-5Summary Full Text Full Text PDF Google Scholar is the first to estimate, with nationally representative data and a robust statistical methodology, the impact of the Brazilian economic crisis on the increase in tuberculosis incidence.",
+  "episodios": {
+   "11": "parcial",
+   "20": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W4293509786\", \"nivel\": \"4\", \"direcao\": \"piora\", \"desfecho_medido\": \"increase in tuberculosis incidence\", \"frase_literal\": \"To our knowledge, the multi-level regression modelling study by Yunfei Li and colleagues published in The Lancet Global Health,4Li Y de Macedo Couto R Pelissari DM et al.Excess tuberculosis cases and deaths following an economic recession in Brazil: an analysis of nationally representative disease registry data.Lancet Glob Health. 2022; (published online Aug 29.)https://doi.org/10.1016/S2214-109X(22)00320-5Summary Full Text Full Text PDF Google Scholar is the first to estimate, with nationally representative data and a robust statistical methodology, the impact of the Brazilian economic crisis on the increase in tuberculosis incidence.\", \"episodios\": {\"11\": \"parcial\", \"20\": \"nao\"}}\n"
+}

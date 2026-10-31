@@ -1,0 +1,17 @@
+{
+ "chave": "W4281286476",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4281286476",
+  "nivel": "2",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "Birth weight, preterm birth, maternal mortality, and child growth",
+  "frase_literal": "The effects of BFP on maternal and child outcomes will be estimated by a combination of propensity score-based methods and weighted logistic regressions.",
+  "episodios": {
+   "04": "sim"
+  }
+ },
+ "bruto": "{\"chave\": \"W4281286476\", \"nivel\": \"2\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"Birth weight, preterm birth, maternal mortality, and child growth\", \"frase_literal\": \"The effects of BFP on maternal and child outcomes will be estimated by a combination of propensity score-based methods and weighted logistic regressions.\", \"episodios\": {\"04\": \"sim\"}}\n"
+}

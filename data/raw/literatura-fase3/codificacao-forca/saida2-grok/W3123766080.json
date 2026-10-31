@@ -1,0 +1,18 @@
+{
+ "chave": "W3123766080",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3123766080",
+  "nivel": "I",
+  "direcao": "melhora",
+  "desfecho_medido": "dispersion of inflation expectations",
+  "frase_literal": "",
+  "episodios": {
+   "02": "parcial",
+   "19": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W3123766080\", \"nivel\": \"I\", \"direcao\": \"melhora\", \"desfecho_medido\": \"dispersion of inflation expectations\", \"frase_literal\": \"\", \"episodios\": {\"02\": \"parcial\", \"19\": \"nao\"}}\n"
+}

@@ -1,0 +1,17 @@
+{
+ "chave": "W3125481657",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3125481657",
+  "nivel": "1",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "revenues per capita, cost of capital and risk premia",
+  "frase_literal": "We also run instrumental variable estimates using indices of export prices for each state. These estimates confirm our findings that states with commodities that had higher price increases had lower risk premia.",
+  "episodios": {
+   "06": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W3125481657\", \"nivel\": \"1\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"revenues per capita, cost of capital and risk premia\", \"frase_literal\": \"We also run instrumental variable estimates using indices of export prices for each state. These estimates confirm our findings that states with commodities that had higher price increases had lower risk premia.\", \"episodios\": {\"06\": \"nao\"}}\n"
+}

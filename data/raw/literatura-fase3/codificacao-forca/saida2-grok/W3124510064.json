@@ -1,0 +1,18 @@
+{
+ "chave": "W3124510064",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3124510064",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "external finance premium (EFP) of firms in Brazil",
+  "frase_literal": "Our objective in this paper is to estimate the external finance premium (EFP), which is a non observable variable, of firms in Brazil using state space models.",
+  "episodios": {
+   "21": "nao",
+   "23": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W3124510064\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"external finance premium (EFP) of firms in Brazil\", \"frase_literal\": \"Our objective in this paper is to estimate the external finance premium (EFP), which is a non observable variable, of firms in Brazil using state space models.\", \"episodios\": {\"21\": \"nao\", \"23\": \"nao\"}}\n"
+}

@@ -1,0 +1,17 @@
+{
+ "chave": "W4393145217",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4393145217",
+  "nivel": "4",
+  "direcao": "melhora",
+  "desfecho_medido": "positive impact on financial inclusion",
+  "frase_literal": "The impact of Pix has been transformative for the financial system and the payments landscape in Brazil, and it has gained praise from the IMF for its positive impact on financial inclusion.",
+  "episodios": {
+   "18": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W4393145217\", \"nivel\": \"4\", \"direcao\": \"melhora\", \"desfecho_medido\": \"positive impact on financial inclusion\", \"frase_literal\": \"The impact of Pix has been transformative for the financial system and the payments landscape in Brazil, and it has gained praise from the IMF for its positive impact on financial inclusion.\", \"episodios\": {\"18\": \"parcial\"}}\n"
+}

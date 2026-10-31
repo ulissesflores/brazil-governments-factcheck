@@ -1,0 +1,17 @@
+{
+ "chave": "W2262301430",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2262301430",
+  "nivel": "3",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "poverty level",
+  "frase_literal": "Using a computable general equilibrium model we simulate the poverty level in Brazil if only minimum wage have changed.",
+  "episodios": {
+   "05": "nao"
+  }
+ },
+ "bruto": "Vou codificar só com o resumo fornecido e conferir no material do projeto o que o episódio 05 exige, para não misturar política com período.{\"chave\": \"W2262301430\", \"nivel\": \"3\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"poverty level\", \"frase_literal\": \"Using a computable general equilibrium model we simulate the poverty level in Brazil if only minimum wage have changed.\", \"episodios\": {\"05\": \"nao\"}}\n"
+}

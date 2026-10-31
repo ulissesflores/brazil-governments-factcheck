@@ -1,0 +1,17 @@
+{
+ "chave": "W2904234999",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2904234999",
+  "nivel": "3",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "cost effectiveness of alternative policies",
+  "frase_literal": "I then use the estimated demand to infer farmers’ willingness to deforest under different counterfactual policies, such as payments to avoid deforestation and taxes on land use, along with the corresponding potential farmers’ lost surpluses.",
+  "episodios": {
+   "17": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W2904234999\", \"nivel\": \"3\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"cost effectiveness of alternative policies\", \"frase_literal\": \"I then use the estimated demand to infer farmers’ willingness to deforest under different counterfactual policies, such as payments to avoid deforestation and taxes on land use, along with the corresponding potential farmers’ lost surpluses.\", \"episodios\": {\"17\": \"nao\"}}\n"
+}

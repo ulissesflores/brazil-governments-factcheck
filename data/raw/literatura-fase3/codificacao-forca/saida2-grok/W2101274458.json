@@ -1,0 +1,17 @@
+{
+ "chave": "W2101274458",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2101274458",
+  "nivel": "I",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "short and long run costs and benefits of alternative land uses",
+  "frase_literal": "",
+  "episodios": {
+   "17": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W2101274458\", \"nivel\": \"I\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"short and long run costs and benefits of alternative land uses\", \"frase_literal\": \"\", \"episodios\": {\"17\": \"nao\"}}\n"
+}

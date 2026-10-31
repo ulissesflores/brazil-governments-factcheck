@@ -1,0 +1,17 @@
+{
+ "chave": "W4407946936",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4407946936",
+  "nivel": "2",
+  "direcao": "melhora",
+  "desfecho_medido": "SUD hospitalisations (admission to and treatment within hospital)",
+  "frase_literal": "We used Poisson regression models with inverse probability of treatment weighting, using the propensity score, to evaluate the association of the BFP with SUD hospitalisations. FINDINGS: The study included 35 926 326 individuals registered at baseline from 2008 to 2015. BFP benefit was associated with a lower risk of SUD hospitalisations overall (incidence rate ratios [IRR] 0·83, 95% CI 0·81-0·85).",
+  "episodios": {
+   "04": "parcial"
+  }
+ },
+ "bruto": "O resumo descreve escore de propensão, não um desenho de identificação externo. Vou conferir no material do projeto o que o episódio 04 trata como desfecho, para não misturar a política com um efeito ligado.{\"chave\": \"W4407946936\", \"nivel\": \"2\", \"direcao\": \"melhora\", \"desfecho_medido\": \"SUD hospitalisations (admission to and treatment within hospital)\", \"frase_literal\": \"We used Poisson regression models with inverse probability of treatment weighting, using the propensity score, to evaluate the association of the BFP with SUD hospitalisations. FINDINGS: The study included 35 926 326 individuals registered at baseline from 2008 to 2015. BFP benefit was associated with a lower risk of SUD hospitalisations overall (incidence rate ratios [IRR] 0·83, 95% CI 0·81-0·85).\", \"episodios\": {\"04\": \"parcial\"}}\n"
+}

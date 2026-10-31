@@ -1,0 +1,17 @@
+{
+ "chave": "W2781751809",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2781751809",
+  "nivel": "1",
+  "direcao": "misto",
+  "desfecho_medido": "credit supply",
+  "frase_literal": "We use a difference-in-difference strategy, first in a long panel, then in a cross-section. In the first case, we estimate the average effect on credit supply of several changes in RR from 2008 to 2015 using a macroprudential policy index. In the second, we use the bank-specific regulatory change to estimate credit supply responses from (1) a countercyclical easing policy implemented to alleviate a credit crunch in the aftermath of the 2008 global crisis; and (2) from its related tightening. We find evidence of a lending channel where more liquid banks mitigate RR policy. Exploring the two phases of countercyclical policy, we find that the easing impacted the lending channel on average two times more than the tightening. Foreign and small banks mitigate these effects. Finally, banks are prone to lend less to riskier firms.",
+  "episodios": {
+   "07": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W2781751809\", \"nivel\": \"1\", \"direcao\": \"misto\", \"desfecho_medido\": \"credit supply\", \"frase_literal\": \"We use a difference-in-difference strategy, first in a long panel, then in a cross-section. In the first case, we estimate the average effect on credit supply of several changes in RR from 2008 to 2015 using a macroprudential policy index. In the second, we use the bank-specific regulatory change to estimate credit supply responses from (1) a countercyclical easing policy implemented to alleviate a credit crunch in the aftermath of the 2008 global crisis; and (2) from its related tightening. We find evidence of a lending channel where more liquid banks mitigate RR policy. Exploring the two phases of countercyclical policy, we find that the easing impacted the lending channel on average two times more than the tightening. Foreign and small banks mitigate these effects. Finally, banks are prone to lend less to riskier firms.\", \"episodios\": {\"07\": \"parcial\"}}\n"
+}

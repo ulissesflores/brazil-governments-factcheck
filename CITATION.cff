@@ -11,7 +11,11 @@ abstract: >-
   published scenarios), a terminal of indicators with one homogeneous base per cell, a literature
   layer found by a sealed search protocol (quartile-1 studies with a named identification design)
   and the external-debt and public-debt-cost series, each as the Central Bank publishes them. No
-  estimate, no score of government merit. Português: checagem reprodutível de um infográfico viral que compara oito governos
+  estimate, no score of government merit. Version 1.1.0 adds a causal-evidence layer: for 27
+  policy episodes, what the literature measured causally, with the strength of identification, whether
+  the study measures the policy and in which direction (three layers, never summed), a map of who had
+  the power to decide by the norm, and the weight of cards and travel in primary expenditure per term.
+  Português: checagem reprodutível de um infográfico viral que compara oito governos
   brasileiros, mais uma camada curada de séries públicas com cadeia de hash, edição da fonte em
   cada linha e catálogo de quebras de método e de regra.
 authors:
@@ -21,7 +25,7 @@ authors:
     website: "https://ulissesflores.com"
     affiliation: "Codex Hash Research Laboratory"
 type: dataset
-version: 1.0.1
+version: 1.1.0
 doi: 10.5281/zenodo.23604103
 identifiers:
   - type: doi

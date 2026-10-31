@@ -1,0 +1,17 @@
+{
+ "chave": "W4416779123",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4416779123",
+  "nivel": "4",
+  "direcao": "piora",
+  "desfecho_medido": "evolução e sofisticação dos esquemas de fraude no Pix",
+  "frase_literal": "The methodology combines a structured literature review with exploratory interviews conducted with professionals from the banking sector. The results show that fraud schemes have evolved from purely social engineering approaches to hybrid strategies that integrate human manipulation with technical exploitation.",
+  "episodios": {
+   "18": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W4416779123\", \"nivel\": \"4\", \"direcao\": \"piora\", \"desfecho_medido\": \"evolução e sofisticação dos esquemas de fraude no Pix\", \"frase_literal\": \"The methodology combines a structured literature review with exploratory interviews conducted with professionals from the banking sector. The results show that fraud schemes have evolved from purely social engineering approaches to hybrid strategies that integrate human manipulation with technical exploitation.\", \"episodios\": {\"18\": \"parcial\"}}\n"
+}

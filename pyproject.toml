@@ -1,6 +1,6 @@
 [project]
 name = "brazil-governments-factcheck"
-version = "1.0.1"
+version = "1.1.0"
 description = "Reproducible fact-check of a viral infographic that compares Brazilian governments (1967-2026): hash-chained public data, sourced formulas, one verdict rule, and sealed results."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -42,6 +42,10 @@ convention = "numpy"
 "code/govfc/explica.py" = ["E501"]
 "code/govfc/auditoria.py" = ["E501"]  # indicator catalogue for the terminal: labels are data
 "code/govfc/literatura.py" = ["E501"]  # declared rule text is data
+"code/govfc/causal.py" = ["E501"]
+# figure generator of the causal-evidence article: drawing code, one sentence of text per line
+"scripts/make_figures_pesquisa_causal.py" = ["D", "E501", "E741", "E731", "B023", "UP037", "N", "B007", "B905"]
+"scripts/textos_pesquisa_causal/*" = ["D", "E501", "N"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -50,6 +54,6 @@ addopts = "-q"
 
 [tool.interrogate]
 fail-under = 100
-exclude = ["tests", "data"]
+exclude = ["tests", "data", "scripts/make_figures_pesquisa_causal.py", "scripts/textos_pesquisa_causal"]  # drawing code of the article figures
 ignore-init-module = true
 verbose = 1

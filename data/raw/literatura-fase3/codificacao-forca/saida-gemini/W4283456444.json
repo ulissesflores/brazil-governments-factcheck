@@ -1,0 +1,17 @@
+{
+ "chave": "W4283456444",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4283456444",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "physical and mental health measures, and use of health services and medications",
+  "frase_literal": "The Brazilian Longitudinal Study of Ageing (ELSI-Brazil) is a nationally representative cohort study of the population aged ≥50 years.",
+  "episodios": {
+   "15": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W4283456444\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"physical and mental health measures, and use of health services and medications\", \"frase_literal\": \"The Brazilian Longitudinal Study of Ageing (ELSI-Brazil) is a nationally representative cohort study of the population aged ≥50 years.\", \"episodios\": {\"15\": \"nao\"}}\n"
+}

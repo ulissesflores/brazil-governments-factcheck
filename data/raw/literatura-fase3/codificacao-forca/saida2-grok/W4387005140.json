@@ -1,0 +1,17 @@
+{
+ "chave": "W4387005140",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4387005140",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "elevados níveis de mortes violentas na Amazônia Legal",
+  "frase_literal": "Para tanto, utilizou-se uma abordagem metodológica que combina entrevistas com atores de organizações estatais (agentes das Secretarias de Segurança Pública, membros do Poder Judiciário e Ministério Público), acadêmicos e movimentos sociais, além de pesquisa documental, revisão bibliográfica e consulta a fontes estatísticas.",
+  "episodios": {
+   "17": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W4387005140\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"elevados níveis de mortes violentas na Amazônia Legal\", \"frase_literal\": \"Para tanto, utilizou-se uma abordagem metodológica que combina entrevistas com atores de organizações estatais (agentes das Secretarias de Segurança Pública, membros do Poder Judiciário e Ministério Público), acadêmicos e movimentos sociais, além de pesquisa documental, revisão bibliográfica e consulta a fontes estatísticas.\", \"episodios\": {\"17\": \"nao\"}}\n"
+}

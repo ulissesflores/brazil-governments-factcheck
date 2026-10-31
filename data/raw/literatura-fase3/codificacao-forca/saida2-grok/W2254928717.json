@@ -1,0 +1,17 @@
+{
+ "chave": "W2254928717",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2254928717",
+  "nivel": "3",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "movements in securities risk premia",
+  "frase_literal": "The model elucidates the reasons for the higher risk premia in long securities as compared to shorter ones and shows that in order to increase the proportion of long-term securities in total debt government must raise interest differentials even further.",
+  "episodios": {
+   "23": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W2254928717\", \"nivel\": \"3\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"movements in securities risk premia\", \"frase_literal\": \"The model elucidates the reasons for the higher risk premia in long securities as compared to shorter ones and shows that in order to increase the proportion of long-term securities in total debt government must raise interest differentials even further.\", \"episodios\": {\"23\": \"nao\"}}\n"
+}

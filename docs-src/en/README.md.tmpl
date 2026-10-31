@@ -37,6 +37,7 @@
 | Curated observations / indicators / method breaks | {{n_obs}} / {{n_ind}} / {{n_quebras}} |
 | Index items / terminal indicators / Q1 studies in the literature layer | {{n_itens}} / {{n_term_ind}} / {{n_estudos}} |
 | Dated amendments to the pre-registration | {{n_emendas}} |
+| Policy episodes: no Q1 study / a study that does not measure the policy / at least one that does | {{n_pc_sem_estudo}} / {{n_pc_sem_medir}} / {{n_pc_medem}} |
 | Runtime dependencies | none (Python standard library, 3.11+) |
 
 ## Quick start
@@ -70,6 +71,7 @@ Everything below was pre-registered and sealed in the hash chain before being co
 2. **A terminal of {{n_term_ind}} indicators in {{n_dominios}} domains** (`output/terminal.json`, page `output/raio-x.html`), one homogeneous base per cell, two bases drawn as two lines and never spliced, and a reading by term in three separate layers: the index, Brazil minus Latin America on the same source, and the "start -> end" grid.
 3. **A literature layer** ({{n_episodios}} episodes, {{n_lit_rodadas}} published rounds, {{n_estudos}} studies, `output/literatura.json`): what peer-reviewed quartile-1 studies with a named identification design measured about each episode, found by a search protocol sealed before searching, every returned work listed with its reason for exclusion, no score and no verdict.
 4. **External debt and the cost of public debt** (`data/raw/externo-fase3/`): the Central Bank's two concepts of gross external debt shown apart, its discontinued net-debt ratio shown as published and never extended, and the nominal interest and nominal result of the public sector; no 2026 net figure is computed because the official indicator no longer exists.
+5. **A causal-evidence layer** (`output/pesquisa-causal.json`, amendments 14 and 15): for each of {{n_pc_ep}} policy episodes, what the literature measured causally, how strong the identification is (four levels), whether the study measures the episode's policy and in which direction. Three layers, never summed: peer-reviewed Q1 journals ({{n_pc_q1}} studies), working papers ({{n_pc_c2}}) and a post-hoc exploratory search ({{n_pc_expl}}). A map of who had the power to decide, by the norm ({{n_pc_alav}} lines of act or norm, each with a primary source), and the weight of cards and travel in primary expenditure per term. In the journal layer {{n_pc_sem_estudo}} episodes have no study, {{n_pc_sem_medir}} have a study that does not measure the policy and {{n_pc_medem}} have at least one that does ({{n_pc_sem_ressalva}} without caveat). Two readers (Grok and Gemini) coded each study and agreement is reported with Cohen's kappa. It measures no competence and ranks no government.
 
 ## What is and is not claimed
 
@@ -105,14 +107,14 @@ Carlos Ulisses Flores. ORCID [0000-0002-6034-7765](https://orcid.org/0000-0002-6
 
 ## Citation
 
-Cite the concept DOI 10.5281/zenodo.23604103 (it always resolves to the latest version); a specific run is cited by its version DOI, shown on the Zenodo record of each release. Versions: 1.0.1 (external-debt erratum, round 11, amendments 12 and 13) version DOI 10.5281/zenodo.23748065; 1.0.0 version DOI 10.5281/zenodo.23604137. Metadata: `CITATION.cff`, `codemeta.json`.
+Cite the concept DOI 10.5281/zenodo.23604103 (it always resolves to the latest version); a specific run is cited by its version DOI, shown on the Zenodo record of each release. Versions: 1.1.0 (causal-evidence layer, amendments 14 and 15) version DOI assigned by Zenodo at the release; 1.0.1 (external-debt erratum, round 11, amendments 12 and 13) version DOI 10.5281/zenodo.23748065; 1.0.0 version DOI 10.5281/zenodo.23604137. Metadata: `CITATION.cff`, `codemeta.json`.
 
 ```bibtex
 @misc{flores2026raiox,
   author  = {Flores, Carlos Ulisses},
   title   = {Brazil X-Ray by Government: hash-chained public data to check a viral infographic and compare what it omits},
   year    = {2026},
-  version = {1.0.1},
+  version = {1.1.0},
   url     = {https://github.com/ulissesflores/brazil-governments-factcheck},
   doi     = {10.5281/zenodo.23604103}
 }

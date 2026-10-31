@@ -1,0 +1,17 @@
+{
+ "chave": "W4416779123",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4416779123",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "main types of fraud affecting users and financial institutions",
+  "frase_literal": "This work presents a review of attack methodologies targeting Pix, the instant payment system launched by the Central Bank of Brazil in 2020.",
+  "episodios": {
+   "18": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W4416779123\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"main types of fraud affecting users and financial institutions\", \"frase_literal\": \"This work presents a review of attack methodologies targeting Pix, the instant payment system launched by the Central Bank of Brazil in 2020.\", \"episodios\": {\"18\": \"nao\"}}\n"
+}

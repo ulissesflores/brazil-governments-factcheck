@@ -1,0 +1,17 @@
+{
+ "chave": "W2043810965",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2043810965",
+  "nivel": "1",
+  "direcao": "piora",
+  "desfecho_medido": "deforestation in the Brazilian Amazon",
+  "frase_literal": "By making use of an instrumental variable, results show that there is statistical evidence to support the existence of a direct relationship between land inequality and deforestation.",
+  "episodios": {
+   "17": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W2043810965\", \"nivel\": \"1\", \"direcao\": \"piora\", \"desfecho_medido\": \"deforestation in the Brazilian Amazon\", \"frase_literal\": \"By making use of an instrumental variable, results show that there is statistical evidence to support the existence of a direct relationship between land inequality and deforestation.\", \"episodios\": {\"17\": \"parcial\"}}\n"
+}

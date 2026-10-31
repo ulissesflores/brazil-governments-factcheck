@@ -1,0 +1,17 @@
+{
+ "chave": "W4416543487",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4416543487",
+  "nivel": "3",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "production, investment, and fiscal balances",
+  "frase_literal": "The model is calibrated with data from Argentina, Brazil, and Chile, and is used to simulate the effects of a 10% lithium price shock on production, investment, and fiscal balances.",
+  "episodios": {
+   "25": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W4416543487\", \"nivel\": \"3\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"production, investment, and fiscal balances\", \"frase_literal\": \"The model is calibrated with data from Argentina, Brazil, and Chile, and is used to simulate the effects of a 10% lithium price shock on production, investment, and fiscal balances.\", \"episodios\": {\"25\": \"nao\"}}\n"
+}

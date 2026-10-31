@@ -1,0 +1,17 @@
+{
+ "chave": "W4402564259",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4402564259",
+  "nivel": "2",
+  "direcao": "melhora",
+  "desfecho_medido": "deforestation in the Brazilian Amazon and Atlantic Forests",
+  "frase_literal": "We then run a VAR model to test the implications of fiscal policies on Brazilian deforestation, using data from June 1998 to May 2022. Our results suggest that government expenditures reduce deforestation in both forests.",
+  "episodios": {
+   "17": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W4402564259\", \"nivel\": \"2\", \"direcao\": \"melhora\", \"desfecho_medido\": \"deforestation in the Brazilian Amazon and Atlantic Forests\", \"frase_literal\": \"We then run a VAR model to test the implications of fiscal policies on Brazilian deforestation, using data from June 1998 to May 2022. Our results suggest that government expenditures reduce deforestation in both forests.\", \"episodios\": {\"17\": \"parcial\"}}\n"
+}

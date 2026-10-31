@@ -1,15 +1,22 @@
 # Roadmap
 
-## Done in this version: raw truth, the index, the terminal, the literature, external debt
+## Done in this version: raw truth, the index, the terminal, the literature, external debt, causal evidence
 
 Raw data with hash chain, curated layer, method-break and mechanism catalogues, the infographic check,
 documentation in five languages (phase 1). Composite index of living conditions under a sealed
 pre-registration with eleven dated amendments, a terminal of indicators with one homogeneous base per
 cell and a reading by term in three descriptive layers, a literature layer found by a sealed search
 protocol (four published rounds), and the external-debt and public-debt-cost series as the Central Bank
-publishes them (phases 2 and 3). No estimates, no score of government merit.
+publishes them (phases 2 and 3). Version 1.1.0 adds the causal-evidence layer (amendments 14 and 15):
+what each study measured by policy episode, who had the power to decide, and the weight of cards and
+travel in primary expenditure per term. No estimates, no score of government merit.
 
 ## Next
+
+* **Spending discipline before 2013**: cards start in 2013 and travel in 2014 on the Portal da Transparência;
+  the Lula 1-2 and FHC terms need another source before they can enter the per-term table.
+* **Pix and central-bank autonomy**: the journal filter finds no study that measures them; a directed
+  curation of working papers would need a new sealed protocol.
 
 * **Hosting**: the page (`output/raio-x.html`) is a static file; the domain and the host are the
   operator's decision. In-browser verification of the seal is a candidate once hosted.

@@ -1,0 +1,17 @@
+{
+ "chave": "W7163059887",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W7163059887",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "more reliant on transfers and larger share of spending to institutional operations",
+  "frase_literal": "Using multiple data sources, counterfactual simulations, and econometric analysis, we demonstrate that post‐1988 municipalities are typically smaller, more reliant on transfers, and allocate a larger share of spending to institutional operations rather than service delivery.",
+  "episodios": {
+   "25": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W7163059887\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"more reliant on transfers and larger share of spending to institutional operations\", \"frase_literal\": \"Using multiple data sources, counterfactual simulations, and econometric analysis, we demonstrate that post‐1988 municipalities are typically smaller, more reliant on transfers, and allocate a larger share of spending to institutional operations rather than service delivery.\", \"episodios\": {\"25\": \"nao\"}}\n"
+}

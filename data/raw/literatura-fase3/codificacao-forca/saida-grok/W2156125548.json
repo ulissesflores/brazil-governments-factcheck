@@ -1,0 +1,17 @@
+{
+ "chave": "W2156125548",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2156125548",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "changes in maternal and child health status and their determinants",
+  "frase_literal": "the research team decided to start a new cohort in 2004 to assess the magnitude of changes in maternal and child health status and their determinants",
+  "episodios": {
+   "05": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W2156125548\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"changes in maternal and child health status and their determinants\", \"frase_literal\": \"the research team decided to start a new cohort in 2004 to assess the magnitude of changes in maternal and child health status and their determinants\", \"episodios\": {\"05\": \"nao\"}}\n"
+}

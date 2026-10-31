@@ -1,9 +1,9 @@
 {
   "title": "Brazil governments fact-check and X-ray: hash-chained public data to check a viral infographic and compare what it omits",
   "upload_type": "dataset",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "access_right": "open",
-  "notes": "Concept DOI 10.5281/zenodo.23604103; version DOI of 1.0.1 10.5281/zenodo.23748065. Reproduce with python3 run_all.py (ends in provenance verified); the repository seal (chain_hash) is printed by make_provenance.py.",
+  "notes": "Concept DOI 10.5281/zenodo.23604103; version DOI of 1.0.1 10.5281/zenodo.23748065; the version DOI of 1.1.0 is assigned by Zenodo at its release. Reproduce with python3 run_all.py (ends in provenance verified); the repository seal (chain_hash) is printed by make_provenance.py.",
   "license": "cc-by-4.0",
   "creators": [
     {

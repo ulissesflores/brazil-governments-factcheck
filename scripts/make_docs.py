@@ -162,6 +162,20 @@ def _tokens_fases_2_e_3(inteiro, dec1):
         "div_liq_pos_data": f"{pos[0]}-{pos[1]:02d}",
         "div_liq_dez25_bi": dec1(serie_liq[(2025, 12)] / 1000),
     }
+    pc = json.loads((out_dir / "pesquisa-causal.json").read_text(encoding="utf-8"))
+    por = pc["camadas"]["q1"]["por_episodio"]
+    politicas = [e for e in por if e <= "27"]
+    out["n_pc_ep"] = inteiro(len(politicas))
+    out["n_pc_q1"] = inteiro(pc["camadas"]["q1"]["estudos"])
+    out["n_pc_c2"] = inteiro(pc["camadas"]["camada2"]["estudos"])
+    out["n_pc_expl"] = inteiro(pc["camadas"]["exploratoria"]["estudos"])
+    out["n_pc_sem_estudo"] = inteiro(sum(1 for e in politicas if por[e][0] == 0))
+    out["n_pc_sem_medir"] = inteiro(
+        sum(1 for e in politicas if por[e][0] > 0 and por[e][1] + por[e][2] == 0)
+    )
+    out["n_pc_medem"] = inteiro(sum(1 for e in politicas if por[e][1] + por[e][2] > 0))
+    out["n_pc_sem_ressalva"] = inteiro(sum(1 for e in politicas if por[e][1] > 0))
+    out["n_pc_alav"] = inteiro(pc["alavancas"]["linhas"])
     for r in lit["rodadas"]:
         out[f"lit{r['emenda']}_trab"] = inteiro(r["trabalhos"])
         out[f"lit{r['emenda']}_inc"] = inteiro(r["incluidos"])

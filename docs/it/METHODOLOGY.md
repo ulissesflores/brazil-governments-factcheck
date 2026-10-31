@@ -210,7 +210,7 @@ propria in N+P; i rapporti sul PIL usano il denominatore a prezzi di mercato.
 ## 12. Emendamenti datati alla preregistrazione
 
 La preregistrazione originale non viene mai riscritta. Ogni modifica è un emendamento datato, sigillato
-nella stessa catena di hash prima che il dato che governa sia scaricato o calcolato (13 finora, in
+nella stessa catena di hash prima che il dato che governa sia scaricato o calcolato (15 finora, in
 `data/raw/preregistro/`): 01, i gruppi di confronto ("il mondo": mondo, America Latina e Caraibi, reddito
 medio-alto e sette paesi latinoamericani, una fonte per indicatore), la dinamica descrittiva dentro ogni
 mandato e i semafori di affidabilità del dato; 02, la vista a candele, la finestra pre-Real e la regola

@@ -1,0 +1,17 @@
+{
+ "chave": "W2101274458",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2101274458",
+  "nivel": "2",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "short and long run costs and benefits of alternative land uses and deforestation",
+  "frase_literal": "We use modern econometric methods to model a dynamic system of land use and urbanization to estimate both the short and long run costs and benefits of alternative land uses.",
+  "episodios": {
+   "17": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W2101274458\", \"nivel\": \"2\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"short and long run costs and benefits of alternative land uses and deforestation\", \"frase_literal\": \"We use modern econometric methods to model a dynamic system of land use and urbanization to estimate both the short and long run costs and benefits of alternative land uses.\", \"episodios\": {\"17\": \"nao\"}}\n"
+}

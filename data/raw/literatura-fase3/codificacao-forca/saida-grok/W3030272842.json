@@ -1,0 +1,17 @@
+{
+ "chave": "W3030272842",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3030272842",
+  "nivel": "2",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "sustainability of public debt among BRICS",
+  "frase_literal": "Bohn's sustainability framework is used to examine the sustainability of public debt in BRICS nations and verify the influence of political economic variables such as election year, coalition dummy, ideology of the government and unemployment on public debt sustainability.",
+  "episodios": {
+   "23": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W3030272842\", \"nivel\": \"2\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"sustainability of public debt among BRICS\", \"frase_literal\": \"Bohn's sustainability framework is used to examine the sustainability of public debt in BRICS nations and verify the influence of political economic variables such as election year, coalition dummy, ideology of the government and unemployment on public debt sustainability.\", \"episodios\": {\"23\": \"nao\"}}\n"
+}

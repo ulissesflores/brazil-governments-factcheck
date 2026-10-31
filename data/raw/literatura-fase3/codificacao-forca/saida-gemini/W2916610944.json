@@ -1,0 +1,17 @@
+{
+ "chave": "W2916610944",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2916610944",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "time trends in maternal and child health, behaviours, nutrition, development and related factors",
+  "frase_literal": "Continuing with the regular 11-year intervals, the 2015 cohort was launched to provide detailed information on time trends in maternal and child health, behaviours, nutrition, development and related factors.",
+  "episodios": {
+   "05": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W2916610944\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"time trends in maternal and child health, behaviours, nutrition, development and related factors\", \"frase_literal\": \"Continuing with the regular 11-year intervals, the 2015 cohort was launched to provide detailed information on time trends in maternal and child health, behaviours, nutrition, development and related factors.\", \"episodios\": {\"05\": \"nao\"}}\n"
+}

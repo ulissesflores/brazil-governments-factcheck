@@ -1,0 +1,18 @@
+{
+ "chave": "W3123766080",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3123766080",
+  "nivel": "4",
+  "direcao": "melhora",
+  "desfecho_medido": "ancoragem e dispersão das expectativas de inflação (survey inflation expectations)",
+  "frase_literal": "This study examines the macroeconomic determinants of survey inflation expectations in Brazil since the adoption of inflation targeting in 1999. The results suggest that the inflation targeting framework has helped anchor expectations, with the dispersion of inflation expectations declining considerably, particularly during periods of high uncertainty.",
+  "episodios": {
+   "02": "sim",
+   "19": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W3123766080\", \"nivel\": \"4\", \"direcao\": \"melhora\", \"desfecho_medido\": \"ancoragem e dispersão das expectativas de inflação (survey inflation expectations)\", \"frase_literal\": \"This study examines the macroeconomic determinants of survey inflation expectations in Brazil since the adoption of inflation targeting in 1999. The results suggest that the inflation targeting framework has helped anchor expectations, with the dispersion of inflation expectations declining considerably, particularly during periods of high uncertainty.\", \"episodios\": {\"02\": \"sim\", \"19\": \"nao\"}}\n"
+}

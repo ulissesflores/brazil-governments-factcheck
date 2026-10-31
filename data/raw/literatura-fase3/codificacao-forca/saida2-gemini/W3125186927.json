@@ -1,0 +1,17 @@
+{
+ "chave": "W3125186927",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3125186927",
+  "nivel": "3",
+  "direcao": "misto",
+  "desfecho_medido": "gains from implementing a cyclical fiscal policy",
+  "frase_literal": "We use a DSGE model with heterogeneous financial frictions and foreign capital flows estimated with Bayesian techniques for Brazil to investigate optimal combinations of simple macroprudential, fiscal and monetary policy rules that can react to the business and/or the financial cycle. We find that the gains from implementing a cyclical fiscal policy are only significant if macroprudential policy countercyclically reacts to the financial cycle.",
+  "episodios": {
+   "25": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W3125186927\", \"nivel\": \"3\", \"direcao\": \"misto\", \"desfecho_medido\": \"gains from implementing a cyclical fiscal policy\", \"frase_literal\": \"We use a DSGE model with heterogeneous financial frictions and foreign capital flows estimated with Bayesian techniques for Brazil to investigate optimal combinations of simple macroprudential, fiscal and monetary policy rules that can react to the business and/or the financial cycle. We find that the gains from implementing a cyclical fiscal policy are only significant if macroprudential policy countercyclically reacts to the financial cycle.\", \"episodios\": {\"25\": \"parcial\"}}\n"
+}

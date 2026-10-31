@@ -1,0 +1,17 @@
+{
+ "chave": "W2264427040",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2264427040",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "evolution of the INSS expenditures",
+  "frase_literal": "The paper presents a diagnosis of the social security imbalances in Brazil; suggests a set of proposals to attack the problem; and estimates the evolution of the INSS expenditures under different circumstances.",
+  "episodios": {
+   "05": "nao"
+  }
+ },
+ "bruto": "Vou codificar só com o resumo fornecido e conferir no material do projeto o que o episódio 05 trata como política e desfecho.{\"chave\": \"W2264427040\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"evolution of the INSS expenditures\", \"frase_literal\": \"The paper presents a diagnosis of the social security imbalances in Brazil; suggests a set of proposals to attack the problem; and estimates the evolution of the INSS expenditures under different circumstances.\", \"episodios\": {\"05\": \"nao\"}}\n"
+}

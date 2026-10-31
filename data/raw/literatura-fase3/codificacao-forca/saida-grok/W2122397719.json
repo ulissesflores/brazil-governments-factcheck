@@ -1,0 +1,17 @@
+{
+ "chave": "W2122397719",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2122397719",
+  "nivel": "2",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "negative impact on OHRQoL",
+  "frase_literal": "Dental caries and socioeconomic factors were used as controlling variables. Bivariate analysis involved the chi-square test and the Fisher exact test. A Poisson regression model was employed for the multivariate analysis (P < .05).",
+  "episodios": {
+   "05": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W2122397719\", \"nivel\": \"2\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"negative impact on OHRQoL\", \"frase_literal\": \"Dental caries and socioeconomic factors were used as controlling variables. Bivariate analysis involved the chi-square test and the Fisher exact test. A Poisson regression model was employed for the multivariate analysis (P < .05).\", \"episodios\": {\"05\": \"nao\"}}\n"
+}

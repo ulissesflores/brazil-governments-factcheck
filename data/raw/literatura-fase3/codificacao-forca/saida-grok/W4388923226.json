@@ -1,0 +1,17 @@
+{
+ "chave": "W4388923226",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4388923226",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "disability status and access to disability-related services",
+  "frase_literal": "This evidence will undoubtedly have a pivotal role in guiding future evaluations of disability-related benefits in LMICs and worldwide.",
+  "episodios": {
+   "20": "nao"
+  }
+ },
+ "bruto": "Vou codificar só com o resumo fornecido e conferir no material do projeto a regra de frase quando o episódio não é o da política medida.{\"chave\": \"W4388923226\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"disability status and access to disability-related services\", \"frase_literal\": \"This evidence will undoubtedly have a pivotal role in guiding future evaluations of disability-related benefits in LMICs and worldwide.\", \"episodios\": {\"20\": \"nao\"}}\n"
+}

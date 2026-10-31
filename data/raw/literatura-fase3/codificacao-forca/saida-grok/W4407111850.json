@@ -1,0 +1,18 @@
+{
+ "chave": "W4407111850",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4407111850",
+  "nivel": "3",
+  "direcao": "melhora",
+  "desfecho_medido": "pension deficit, output, capital accumulation, and welfare",
+  "frase_literal": "Calibrated to Brazil, the model shows that unifying pension systems and raising the minimum retirement age reduce the pension deficit by nearly 40 percent, while increasing output, capital accumulation, and welfare, despite redistributive effects across age groups, sectors, and along the transition path.",
+  "episodios": {
+   "14": "nao",
+   "15": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W4407111850\", \"nivel\": \"3\", \"direcao\": \"melhora\", \"desfecho_medido\": \"pension deficit, output, capital accumulation, and welfare\", \"frase_literal\": \"Calibrated to Brazil, the model shows that unifying pension systems and raising the minimum retirement age reduce the pension deficit by nearly 40 percent, while increasing output, capital accumulation, and welfare, despite redistributive effects across age groups, sectors, and along the transition path.\", \"episodios\": {\"14\": \"nao\", \"15\": \"parcial\"}}\n"
+}

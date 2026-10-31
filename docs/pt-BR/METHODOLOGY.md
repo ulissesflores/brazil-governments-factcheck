@@ -209,7 +209,7 @@ sobre o PIB usam o denominador a preços de mercado.
 ## 12. Emendas datadas ao pré-registro
 
 O pré-registro original nunca é reescrito. Cada mudança é uma emenda datada, selada na mesma cadeia de
-hash antes de o dado que ela rege ser baixado ou calculado (13 até agora, em
+hash antes de o dado que ela rege ser baixado ou calculado (15 até agora, em
 `data/raw/preregistro/`): 01, os grupos de comparação ("o mundo": mundo, América Latina e Caribe,
 renda média-alta e sete países latino-americanos, uma fonte por indicador), a dinâmica descritiva dentro
 de cada mandato e os semáforos de confiança do dado; 02, a visão em candle, a janela pré-Real e a regra

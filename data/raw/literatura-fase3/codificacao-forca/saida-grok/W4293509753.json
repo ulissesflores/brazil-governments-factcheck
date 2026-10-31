@@ -1,0 +1,17 @@
+{
+ "chave": "W4293509753",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4293509753",
+  "nivel": "2",
+  "direcao": "misto",
+  "desfecho_medido": "excess tuberculosis cases and deaths",
+  "frase_literal": "We fitted mixed-effects regression models estimating trends in these outcomes-stratified by sex, age group, and state-during the pre-recession period (Jan 1, 2010-Dec 31, 2014). We calculated excess cases and deaths between Jan 1, 2015, and Dec 31, 2019 (the recession period) as the difference between reported values and a counterfactual of continued pre-recession trends. We examined the relationship between excess cases and possible explanatory factors using ordinary least squares regression. We tested the robustness of our findings to alternative model specifications related to the pre-recession period and criteria for defining tuberculosis deaths. FINDINGS: We estimated 22 900 excess tuberculosis cases (95% uncertainty interval 18 100-27 500) during 2015-19. By 2019, reported cases were 12% (10-13) higher than predicted by historical trends. 54% (44-66) of excess cases occurred among 20-29-year-old men. In this group, reported cases in 2019 were 30% (25-36) higher than predicted. Excess cases were positively associated with an increasing fraction of cases among incarcerated individuals (p=0·001) and higher unemployment (p=0·04) at the state level. Estimated excess deaths for 2015-19 were not statistically significant from 0 (-600 [-2100 to 1000]).",
+  "episodios": {
+   "11": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W4293509753\", \"nivel\": \"2\", \"direcao\": \"misto\", \"desfecho_medido\": \"excess tuberculosis cases and deaths\", \"frase_literal\": \"We fitted mixed-effects regression models estimating trends in these outcomes-stratified by sex, age group, and state-during the pre-recession period (Jan 1, 2010-Dec 31, 2014). We calculated excess cases and deaths between Jan 1, 2015, and Dec 31, 2019 (the recession period) as the difference between reported values and a counterfactual of continued pre-recession trends. We examined the relationship between excess cases and possible explanatory factors using ordinary least squares regression. We tested the robustness of our findings to alternative model specifications related to the pre-recession period and criteria for defining tuberculosis deaths. FINDINGS: We estimated 22 900 excess tuberculosis cases (95% uncertainty interval 18 100-27 500) during 2015-19. By 2019, reported cases were 12% (10-13) higher than predicted by historical trends. 54% (44-66) of excess cases occurred among 20-29-year-old men. In this group, reported cases in 2019 were 30% (25-36) higher than predicted. Excess cases were positively associated with an increasing fraction of cases among incarcerated individuals (p=0·001) and higher unemployment (p=0·04) at the state level. Estimated excess deaths for 2015-19 were not statistically significant from 0 (-600 [-2100 to 1000]).\", \"episodios\": {\"11\": \"parcial\"}}\n"
+}

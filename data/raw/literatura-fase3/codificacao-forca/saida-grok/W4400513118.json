@@ -1,0 +1,17 @@
+{
+ "chave": "W4400513118",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4400513118",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "annual sports and leisure public financial support",
+  "frase_literal": "As all data were drawn directly from a true population rather than a scientific sample, we performed a descriptive analysis to present the Brazilian sports and leisure public financial support based on the -function‖ and -subfunction‖ codes for each presidential term from 2003 to 2022.",
+  "episodios": {
+   "20": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W4400513118\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"annual sports and leisure public financial support\", \"frase_literal\": \"As all data were drawn directly from a true population rather than a scientific sample, we performed a descriptive analysis to present the Brazilian sports and leisure public financial support based on the -function‖ and -subfunction‖ codes for each presidential term from 2003 to 2022.\", \"episodios\": {\"20\": \"nao\"}}\n"
+}

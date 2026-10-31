@@ -1,0 +1,17 @@
+{
+ "chave": "W4412076875",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4412076875",
+  "nivel": "1",
+  "direcao": "piora",
+  "desfecho_medido": "employment and wage bills for investigated firms, alongside access to credit",
+  "frase_literal": "Using a difference-in-differences analysis of unique, matched firm-bank data, we find sizable declines in employment and wage bills for investigated firms, alongside reduced access to credit.",
+  "episodios": {
+   "12": "sim"
+  }
+ },
+ "bruto": "{\"chave\": \"W4412076875\", \"nivel\": \"1\", \"direcao\": \"piora\", \"desfecho_medido\": \"employment and wage bills for investigated firms, alongside access to credit\", \"frase_literal\": \"Using a difference-in-differences analysis of unique, matched firm-bank data, we find sizable declines in employment and wage bills for investigated firms, alongside reduced access to credit.\", \"episodios\": {\"12\": \"sim\"}}\n"
+}

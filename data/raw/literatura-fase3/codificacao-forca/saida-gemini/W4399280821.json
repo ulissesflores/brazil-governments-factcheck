@@ -1,0 +1,17 @@
+{
+ "chave": "W4399280821",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4399280821",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "child health outcomes, height development trends, and prevalence of overweight and obesity",
+  "frase_literal": "This comparative analysis not only places Brazil's progress in context but also charts a course for a joint South American effort to improve child health outcomes.",
+  "episodios": {
+   "20": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W4399280821\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"child health outcomes, height development trends, and prevalence of overweight and obesity\", \"frase_literal\": \"This comparative analysis not only places Brazil's progress in context but also charts a course for a joint South American effort to improve child health outcomes.\", \"episodios\": {\"20\": \"nao\"}}\n"
+}

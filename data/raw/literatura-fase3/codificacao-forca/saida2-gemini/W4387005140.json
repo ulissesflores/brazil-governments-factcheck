@@ -1,0 +1,17 @@
+{
+ "chave": "W4387005140",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4387005140",
+  "nivel": "4",
+  "direcao": "piora",
+  "desfecho_medido": "disputas fundiárias, mortes violentas e dinâmicas de violência na Amazônia Legal",
+  "frase_literal": "utilizou-se uma abordagem metodológica que combina entrevistas com atores de organizações estatais (agentes das Secretarias de Segurança Pública, membros do Poder Judiciário e Ministério Público), acadêmicos e movimentos sociais, além de pesquisa documental, revisão bibliográfica e consulta a fontes estatísticas. As análises realizadas identificaram redes de mecanismos que podem estar no cerne dos elevados níveis de mortes violentas na Amazônia Legal. O âmago dessa violência reside nos conflitos fundiários, relacionados ao modelo de colonização, à falta de ordenamento fundiário, à ausência de fiscalização e à atuação executiva e legislativa em prol de sua flexibilização.",
+  "episodios": {
+   "17": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W4387005140\", \"nivel\": \"4\", \"direcao\": \"piora\", \"desfecho_medido\": \"disputas fundiárias, mortes violentas e dinâmicas de violência na Amazônia Legal\", \"frase_literal\": \"utilizou-se uma abordagem metodológica que combina entrevistas com atores de organizações estatais (agentes das Secretarias de Segurança Pública, membros do Poder Judiciário e Ministério Público), acadêmicos e movimentos sociais, além de pesquisa documental, revisão bibliográfica e consulta a fontes estatísticas. As análises realizadas identificaram redes de mecanismos que podem estar no cerne dos elevados níveis de mortes violentas na Amazônia Legal. O âmago dessa violência reside nos conflitos fundiários, relacionados ao modelo de colonização, à falta de ordenamento fundiário, à ausência de fiscalização e à atuação executiva e legislativa em prol de sua flexibilização.\", \"episodios\": {\"17\": \"parcial\"}}\n"
+}

@@ -1,0 +1,17 @@
+{
+ "chave": "W3022127317",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3022127317",
+  "nivel": "2",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "properties of the STR model with endogenous variables; inflation rate targeting in Brazil",
+  "frase_literal": "The paper analyzes the properties of the STR model with endogenous variables by providing a di-agnostic test of linearity of the underlying process under endogeneity, developing an estimation procedure and a misspecification test for the STR model, presenting the results of Monte Carlo simulations to show the usefulness of the model and estimation method, and providing an empirical application for inflation rate targeting in Brazil.",
+  "episodios": {
+   "02": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W3022127317\", \"nivel\": \"2\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"properties of the STR model with endogenous variables; inflation rate targeting in Brazil\", \"frase_literal\": \"The paper analyzes the properties of the STR model with endogenous variables by providing a di-agnostic test of linearity of the underlying process under endogeneity, developing an estimation procedure and a misspecification test for the STR model, presenting the results of Monte Carlo simulations to show the usefulness of the model and estimation method, and providing an empirical application for inflation rate targeting in Brazil.\", \"episodios\": {\"02\": \"parcial\"}}\n"
+}

@@ -1,0 +1,17 @@
+{
+ "chave": "W7150839658",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W7150839658",
+  "nivel": "1",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "per capita current expenditure and own-source revenue",
+  "frase_literal": "Using a panel dataset covering all municipalities in São Paulo state from 2013 to 2021, we estimate instrumental variable regressions to address potential endogeneity between transfers and fiscal outcomes. The number of FPM quotas assigned to each municipality, determined by population thresholds established in federal legislation, is used as an exogenous instrument for per capita transfers. The results reveal a positive and statistically significant association between FPM transfers and per capita current expenditure, confirming the ‘flypaper effect’. However, FPM transfers are negatively associated with own-source revenue, suggesting that greater reliance on intergovernmental transfers may undermine local tax effort.",
+  "episodios": {
+   "25": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W7150839658\", \"nivel\": \"1\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"per capita current expenditure and own-source revenue\", \"frase_literal\": \"Using a panel dataset covering all municipalities in São Paulo state from 2013 to 2021, we estimate instrumental variable regressions to address potential endogeneity between transfers and fiscal outcomes. The number of FPM quotas assigned to each municipality, determined by population thresholds established in federal legislation, is used as an exogenous instrument for per capita transfers. The results reveal a positive and statistically significant association between FPM transfers and per capita current expenditure, confirming the ‘flypaper effect’. However, FPM transfers are negatively associated with own-source revenue, suggesting that greater reliance on intergovernmental transfers may undermine local tax effort.\", \"episodios\": {\"25\": \"nao\"}}\n"
+}

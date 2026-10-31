@@ -1,0 +1,17 @@
+{
+ "chave": "W3121470419",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3121470419",
+  "nivel": "3",
+  "direcao": "melhora",
+  "desfecho_medido": "aggregate output, allocation effects, productivity losses, factors accumulation, TFP and welfare",
+  "frase_literal": "We develop a life-cycle model with endogenous occupational choice and heterogeneous agents to study the implications of an overpaid public sector. The model is estimated to be consistent with micro and macro evidence for Brazil, a country with a high public sector earnings premium. Our counterfactual exercises demonstrate that public–private earnings premium can generate important allocation effects and sizeable productivity losses. For instance, a reform that would decrease the public–private wage premium from its benchmark value of $19\\%$ to $15\\%$ and would align the pension of public sector workers with the one in place for private sector workers could increase aggregate output by nearly $11.2\\%$ in the long run without any decrease in the supply of public infrastructure.",
+  "episodios": {
+   "15": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W3121470419\", \"nivel\": \"3\", \"direcao\": \"melhora\", \"desfecho_medido\": \"aggregate output, allocation effects, productivity losses, factors accumulation, TFP and welfare\", \"frase_literal\": \"We develop a life-cycle model with endogenous occupational choice and heterogeneous agents to study the implications of an overpaid public sector. The model is estimated to be consistent with micro and macro evidence for Brazil, a country with a high public sector earnings premium. Our counterfactual exercises demonstrate that public–private earnings premium can generate important allocation effects and sizeable productivity losses. For instance, a reform that would decrease the public–private wage premium from its benchmark value of $19\\\\%$ to $15\\\\%$ and would align the pension of public sector workers with the one in place for private sector workers could increase aggregate output by nearly $11.2\\\\%$ in the long run without any decrease in the supply of public infrastructure.\", \"episodios\": {\"15\": \"parcial\"}}\n"
+}

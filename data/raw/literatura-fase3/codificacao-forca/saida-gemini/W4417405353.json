@@ -1,0 +1,17 @@
+{
+ "chave": "W4417405353",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4417405353",
+  "nivel": "1",
+  "direcao": "melhora",
+  "desfecho_medido": "health behaviours (alcohol consumption, smoking, physical activity, sleep medication use, and diet)",
+  "frase_literal": "Retirement status was defined as receiving a pension and not working, with Brazil's minimum retirement age used as an instrumental variable to address endogeneity. Probit and IV probit models for binary outcomes and OLS and IV OLS models for continuous outcomes were estimated, with statistical tests supporting instrument strength and endogeneity. RESULTS: The findings reveal a positive relationship between retirement and improvements in health behaviours.",
+  "episodios": {
+   "15": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W4417405353\", \"nivel\": \"1\", \"direcao\": \"melhora\", \"desfecho_medido\": \"health behaviours (alcohol consumption, smoking, physical activity, sleep medication use, and diet)\", \"frase_literal\": \"Retirement status was defined as receiving a pension and not working, with Brazil's minimum retirement age used as an instrumental variable to address endogeneity. Probit and IV probit models for binary outcomes and OLS and IV OLS models for continuous outcomes were estimated, with statistical tests supporting instrument strength and endogeneity. RESULTS: The findings reveal a positive relationship between retirement and improvements in health behaviours.\", \"episodios\": {\"15\": \"parcial\"}}\n"
+}

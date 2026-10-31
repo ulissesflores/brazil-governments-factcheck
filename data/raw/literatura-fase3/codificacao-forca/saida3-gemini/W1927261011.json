@@ -1,0 +1,17 @@
+{
+ "chave": "W1927261011",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W1927261011",
+  "nivel": "4",
+  "direcao": "piora",
+  "desfecho_medido": "observância de limites legais, prestação de contas e processo democrático brasileiro",
+  "frase_literal": "No exercício dessa autonomia, o BCB muitas vezes ultrapassa os limites legais que deveria observar, sem prestar contas de sua atividade, como ocorreu em diversos episódios recentes.",
+  "episodios": {
+   "24": "sim"
+  }
+ },
+ "bruto": "{\"chave\": \"W1927261011\", \"nivel\": \"4\", \"direcao\": \"piora\", \"desfecho_medido\": \"observância de limites legais, prestação de contas e processo democrático brasileiro\", \"frase_literal\": \"No exercício dessa autonomia, o BCB muitas vezes ultrapassa os limites legais que deveria observar, sem prestar contas de sua atividade, como ocorreu em diversos episódios recentes.\", \"episodios\": {\"24\": \"sim\"}}\n"
+}

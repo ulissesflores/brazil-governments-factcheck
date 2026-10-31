@@ -1,0 +1,18 @@
+{
+ "chave": "W196356937",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W196356937",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "industrial development in developing countries",
+  "frase_literal": "What subject did you develop in your PhD thesis? I looked at how a labour market forms in a developing country.",
+  "episodios": {
+   "06": "nao",
+   "24": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W196356937\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"industrial development in developing countries\", \"frase_literal\": \"What subject did you develop in your PhD thesis? I looked at how a labour market forms in a developing country.\", \"episodios\": {\"06\": \"nao\", \"24\": \"nao\"}}\n"
+}

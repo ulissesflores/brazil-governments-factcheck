@@ -1,0 +1,17 @@
+{
+ "chave": "W2134494376",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2134494376",
+  "nivel": "2",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "extent of deforestation",
+  "frase_literal": "The latter is tested on data from a panel of Brazilian Amazon municipalities. The negative effect of land tenure insecurity proxied by the number of squatters on deforestation is not rejected when estimations are controlled for the possible endogeneity of squatters.",
+  "episodios": {
+   "17": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W2134494376\", \"nivel\": \"2\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"extent of deforestation\", \"frase_literal\": \"The latter is tested on data from a panel of Brazilian Amazon municipalities. The negative effect of land tenure insecurity proxied by the number of squatters on deforestation is not rejected when estimations are controlled for the possible endogeneity of squatters.\", \"episodios\": {\"17\": \"nao\"}}\n"
+}

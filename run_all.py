@@ -73,16 +73,17 @@ def main(argv):
             )
     modo = "Track 2 (full)" if cheio else "Track 1 (sealed series, no network)"
     codigos += [
-        rodar(f"1/10 curated layer [{modo}]", [sys.executable, "-m", "govfc.curate"]),
-        rodar("2/10 results", [sys.executable, "-m", "govfc.build_results"]),
-        rodar("3/10 dynamics", [sys.executable, "-m", "govfc.dinamica"]),
-        rodar("4/10 world", [sys.executable, "-m", "govfc.mundo"]),
-        rodar("5/10 terminal", [sys.executable, "-m", "govfc.terminal"]),
-        rodar("6/10 indice", [sys.executable, "-m", "govfc.indice"]),
-        rodar("7/10 auditoria", [sys.executable, "-m", "govfc.auditoria"]),
-        rodar("8/10 literatura", [sys.executable, "-m", "govfc.literatura"]),
-        rodar("9/10 pytest", [sys.executable, "-m", "pytest"]),
-        rodar("10/10 provenance", [sys.executable, "make_provenance.py", "--verify"]),
+        rodar(f"1/11 curated layer [{modo}]", [sys.executable, "-m", "govfc.curate"]),
+        rodar("2/11 results", [sys.executable, "-m", "govfc.build_results"]),
+        rodar("3/11 dynamics", [sys.executable, "-m", "govfc.dinamica"]),
+        rodar("4/11 world", [sys.executable, "-m", "govfc.mundo"]),
+        rodar("5/11 terminal", [sys.executable, "-m", "govfc.terminal"]),
+        rodar("6/11 indice", [sys.executable, "-m", "govfc.indice"]),
+        rodar("7/11 auditoria", [sys.executable, "-m", "govfc.auditoria"]),
+        rodar("8/11 literatura", [sys.executable, "-m", "govfc.literatura"]),
+        rodar("9/11 causal evidence", [sys.executable, "-m", "govfc.causal"]),
+        rodar("10/11 pytest", [sys.executable, "-m", "pytest"]),
+        rodar("11/11 provenance", [sys.executable, "make_provenance.py", "--verify"]),
     ]
     ok = not any(codigos)
     print("\nrun_all: " + ("OK" if ok else f"FAILED (codes {codigos})") + f" [{modo}]")

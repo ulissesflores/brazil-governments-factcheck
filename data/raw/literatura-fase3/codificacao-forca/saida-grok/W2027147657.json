@@ -1,0 +1,17 @@
+{
+ "chave": "W2027147657",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2027147657",
+  "nivel": "2",
+  "direcao": "melhora",
+  "desfecho_medido": "Amazon deforestation",
+  "frase_literal": "After controlling for price effects, we find that conservation policies implemented beginning in 2004 and 2008 significantly contributed to the curbing of deforestation.",
+  "episodios": {
+   "17": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W2027147657\", \"nivel\": \"2\", \"direcao\": \"melhora\", \"desfecho_medido\": \"Amazon deforestation\", \"frase_literal\": \"After controlling for price effects, we find that conservation policies implemented beginning in 2004 and 2008 significantly contributed to the curbing of deforestation.\", \"episodios\": {\"17\": \"parcial\"}}\n"
+}

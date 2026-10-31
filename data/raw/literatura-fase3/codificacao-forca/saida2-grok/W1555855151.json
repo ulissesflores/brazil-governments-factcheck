@@ -1,0 +1,18 @@
+{
+ "chave": "W1555855151",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W1555855151",
+  "nivel": "3",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "implications for inflation of implementing a fiscal retrenchment policy",
+  "frase_literal": "By using models simulated with Brazilian data, we show that the implications for inflation of implementing a fiscal retrenchment policy crucially depend on which instrument is being used and on the behaviour of monetary policy.",
+  "episodios": {
+   "19": "nao",
+   "23": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W1555855151\", \"nivel\": \"3\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"implications for inflation of implementing a fiscal retrenchment policy\", \"frase_literal\": \"By using models simulated with Brazilian data, we show that the implications for inflation of implementing a fiscal retrenchment policy crucially depend on which instrument is being used and on the behaviour of monetary policy.\", \"episodios\": {\"19\": \"nao\", \"23\": \"nao\"}}\n"
+}

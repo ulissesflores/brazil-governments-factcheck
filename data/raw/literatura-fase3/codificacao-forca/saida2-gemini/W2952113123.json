@@ -1,0 +1,17 @@
+{
+ "chave": "W2952113123",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2952113123",
+  "nivel": "3",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "quality of life of metropolitan citizens",
+  "frase_literal": "In order to provide evidences for the argument of metropolitan union, this paper quantifies the quality of life of metropolitan citizens in the face of four alternative rules of distribution of municipal tax collection. Methodologically, a validated agent-based spatial model is simulated.",
+  "episodios": {
+   "25": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W2952113123\", \"nivel\": \"3\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"quality of life of metropolitan citizens\", \"frase_literal\": \"In order to provide evidences for the argument of metropolitan union, this paper quantifies the quality of life of metropolitan citizens in the face of four alternative rules of distribution of municipal tax collection. Methodologically, a validated agent-based spatial model is simulated.\", \"episodios\": {\"25\": \"nao\"}}\n"
+}

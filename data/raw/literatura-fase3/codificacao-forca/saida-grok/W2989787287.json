@@ -1,0 +1,17 @@
+{
+ "chave": "W2989787287",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2989787287",
+  "nivel": "1",
+  "direcao": "melhora",
+  "desfecho_medido": "deforestation",
+  "frase_literal": "Difference-in-differences estimations based on a panel of municipalities show that the policy change led to a substantial reduction in deforestation, mostly in municipalities where cattle ranching is the leading economic activity.",
+  "episodios": {
+   "17": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W2989787287\", \"nivel\": \"1\", \"direcao\": \"melhora\", \"desfecho_medido\": \"deforestation\", \"frase_literal\": \"Difference-in-differences estimations based on a panel of municipalities show that the policy change led to a substantial reduction in deforestation, mostly in municipalities where cattle ranching is the leading economic activity.\", \"episodios\": {\"17\": \"parcial\"}}\n"
+}

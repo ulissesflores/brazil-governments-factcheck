@@ -1,0 +1,17 @@
+{
+ "chave": "W3022127317",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3022127317",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "STR models with endogenous variables can be specified and estimated",
+  "frase_literal": "We show that STR models with endogenous variables can be specified and estimated by a straightforward application of existing results in the literature.",
+  "episodios": {
+   "02": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W3022127317\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"STR models with endogenous variables can be specified and estimated\", \"frase_literal\": \"We show that STR models with endogenous variables can be specified and estimated by a straightforward application of existing results in the literature.\", \"episodios\": {\"02\": \"nao\"}}\n"
+}

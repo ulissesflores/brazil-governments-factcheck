@@ -7,7 +7,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23604103.svg)](https://doi.org/10.5281/zenodo.23604103)
 ![license: Apache-2.0 + CC BY 4.0](https://img.shields.io/badge/license-Apache--2.0%20%2B%20CC%20BY%204.0-blue)
 ![python](https://img.shields.io/badge/python-3.11%20%7C%203.12-informational)
-![tests](https://img.shields.io/badge/tests-120_passing-success)
+![tests](https://img.shields.io/badge/tests-133_passing-success)
 ![reproducible](https://img.shields.io/badge/reproducible-SHA--256_chain-success)
 
 [English](README.md) · [Português](README.pt-BR.md) · [Español](README.es.md) · [Italiano](README.it.md) · [עברית](README.he.md)
@@ -36,7 +36,8 @@
 | Meses de 1964-2026 que el infográfico omite | 257,6 de 750,1 (34,3%) |
 | Observaciones curadas / indicadores / quiebres de método | 26.490 / 279 / 229 |
 | Ítems del índice / indicadores del terminal / estudios Q1 en la capa de literatura | 39 / 103 / 43 |
-| Enmiendas fechadas al prerregistro | 13 |
+| Enmiendas fechadas al prerregistro | 15 |
+| Episodios de política: sin estudio Q1 / con estudio que no mide la política / con alguno que la mide | 10 / 10 / 7 |
 | Dependencias en tiempo de ejecución | ninguna (biblioteca estándar de Python, 3.11+) |
 
 ## Inicio rápido
@@ -64,12 +65,13 @@ Cada celda muestra arriba el número impreso y abajo el número reproducido, con
 
 ## Más allá de la infografía: las capas añadidas
 
-Todo lo que sigue fue prerregistrado y sellado en la cadena de hash antes de calcularse (13 enmiendas fechadas, nunca reescritas, en `data/raw/preregistro/`); las reglas están en `docs/es/METHODOLOGY.md`, secciones 11 a 16.
+Todo lo que sigue fue prerregistrado y sellado en la cadena de hash antes de calcularse (15 enmiendas fechadas, nunca reescritas, en `data/raw/preregistro/`); las reglas están en `docs/es/METHODOLOGY.md`, secciones 11 a 16.
 
 1. **Un índice compuesto de condiciones de vida** (39 ítems en 13 áreas, `output/indice.json`): cada ítem entra solo con una dirección de lectura establecida en un artículo de cuartil 1, puntuado contra metas congeladas 1995-2024, con pesos iguales declarados, escenarios publicados y 10.000 sorteos de pesos. Describe las condiciones durante cada mandato; no clasifica méritos.
 2. **Un terminal de 103 indicadores en 19 dominios** (`output/terminal.json`, página `output/raio-x.html`), una base homogénea por celda, dos bases dibujadas como dos líneas y nunca empalmadas, y una lectura por mandato en tres capas separadas: el índice, Brasil menos América Latina en la misma fuente y la cuadrícula "inicio -> fin".
 3. **Una capa de literatura** (27 episodios, 5 rondas publicadas, 43 estudios, `output/literatura.json`): lo que estudios revisados por pares de cuartil 1 con diseño de identificación nombrado midieron sobre cada episodio, hallados por un protocolo de búsqueda sellado antes de buscar, toda obra devuelta listada con su motivo de exclusión, sin nota y sin veredicto.
 4. **Deuda externa y el costo de la deuda pública** (`data/raw/externo-fase3/`): los dos conceptos de deuda externa bruta del Banco Central mostrados por separado, su razón de deuda neta discontinuada mostrada tal como se publicó y nunca prolongada, y los intereses nominales y el resultado nominal del sector público; no se calcula ningún valor neto de 2026 porque el indicador oficial dejó de existir.
+5. **Una capa de evidencia causal** (`output/pesquisa-causal.json`, enmiendas 14 y 15): para cada uno de los 27 episodios de política, qué midió la literatura de forma causal, con qué fuerza de identificación (cuatro niveles), si el estudio mide la política del episodio y en qué dirección. Tres capas, nunca sumadas: revistas Q1 revisadas por pares (43 estudios), documentos de trabajo (24) y una búsqueda exploratoria posterior (11). Un mapa de quién tenía el poder de decidir, según la norma (124 líneas de acto o norma, cada una con fuente primaria), y el peso de tarjetas y viajes en el gasto primario por mandato. En la capa de revistas, 10 episodios no tienen estudio, 10 tienen un estudio que no mide la política y 7 tienen al menos uno que la mide (4 sin reserva). Dos lectores (Grok y Gemini) codificaron cada estudio y la concordancia se informa con el kappa de Cohen. No mide competencia ni clasifica gobiernos.
 
 ## Qué se afirma y qué no
 
@@ -105,14 +107,14 @@ Carlos Ulisses Flores. ORCID [0000-0002-6034-7765](https://orcid.org/0000-0002-6
 
 ## Cita
 
-Cite el concept DOI 10.5281/zenodo.23604103 (resuelve siempre a la versión más reciente); una ejecución concreta se cita por su DOI de versión, mostrado en el registro de Zenodo de cada release. Versiones: 1.0.1 (fe de erratas de la deuda externa neta, ronda 11, enmiendas 12 y 13) DOI de versión 10.5281/zenodo.23748065; 1.0.0 DOI de versión 10.5281/zenodo.23604137. Metadatos: `CITATION.cff`, `codemeta.json`.
+Cite el concept DOI 10.5281/zenodo.23604103 (resuelve siempre a la versión más reciente); una ejecución concreta se cita por su DOI de versión, mostrado en el registro de Zenodo de cada release. Versiones: 1.1.0 (capa de evidencia causal, enmiendas 14 y 15) DOI de versión asignado por Zenodo en el release; 1.0.1 (fe de erratas de la deuda externa neta, ronda 11, enmiendas 12 y 13) DOI de versión 10.5281/zenodo.23748065; 1.0.0 DOI de versión 10.5281/zenodo.23604137. Metadatos: `CITATION.cff`, `codemeta.json`.
 
 ```bibtex
 @misc{flores2026raiox,
   author  = {Flores, Carlos Ulisses},
   title   = {Brazil X-Ray by Government: hash-chained public data to check a viral infographic and compare what it omits},
   year    = {2026},
-  version = {1.0.1},
+  version = {1.1.0},
   url     = {https://github.com/ulissesflores/brazil-governments-factcheck},
   doi     = {10.5281/zenodo.23604103}
 }

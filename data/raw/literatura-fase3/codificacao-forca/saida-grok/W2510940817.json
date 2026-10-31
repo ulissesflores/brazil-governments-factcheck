@@ -1,0 +1,17 @@
+{
+ "chave": "W2510940817",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2510940817",
+  "nivel": "2",
+  "direcao": "melhora",
+  "desfecho_medido": "food expenditure and total energy availability",
+  "frase_literal": "Blocks of households were created based on the propensity score of each household to have beneficiaries and were homogeneous regarding potential confounding variables. The food availability indicators were weekly per capita expenditure and daily energy consumption, both calculated considering all food items and four food groups based on the extent and purpose of the industrial food processing. The comparisons between the beneficiaries and non-beneficiaries blocks of households were conducted through paired 't' tests. RESULTS: Compared to non-beneficiaries, the beneficiaries households had 6 % higher food expenditure (p = 0.015) and 9.4 % higher total energy availability (p = 0.010).",
+  "episodios": {
+   "04": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W2510940817\", \"nivel\": \"2\", \"direcao\": \"melhora\", \"desfecho_medido\": \"food expenditure and total energy availability\", \"frase_literal\": \"Blocks of households were created based on the propensity score of each household to have beneficiaries and were homogeneous regarding potential confounding variables. The food availability indicators were weekly per capita expenditure and daily energy consumption, both calculated considering all food items and four food groups based on the extent and purpose of the industrial food processing. The comparisons between the beneficiaries and non-beneficiaries blocks of households were conducted through paired 't' tests. RESULTS: Compared to non-beneficiaries, the beneficiaries households had 6 % higher food expenditure (p = 0.015) and 9.4 % higher total energy availability (p = 0.010).\", \"episodios\": {\"04\": \"parcial\"}}\n"
+}

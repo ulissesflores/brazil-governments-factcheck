@@ -1,0 +1,17 @@
+{
+ "chave": "W2070063230",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2070063230",
+  "nivel": "2",
+  "direcao": "misto",
+  "desfecho_medido": "school participation and grade progression",
+  "frase_literal": "We use longitudinal household data and propensity score weighting methods to assess the impact of Brazil’s Bolsa Família conditional cash transfer program on schooling outcomes of children aged 6–17 years. Weak aggregate effects mask considerable heterogeneity. Among girls, the program significantly increases school participation (by 8 percentage points) and grade progression (by 10 percentage points), with large, significant effects across both younger and older girls in rural areas but concentrated among girls aged 15–17 years in urban areas. Few significant impacts are found among boys.",
+  "episodios": {
+   "04": "sim"
+  }
+ },
+ "bruto": "{\"chave\": \"W2070063230\", \"nivel\": \"2\", \"direcao\": \"misto\", \"desfecho_medido\": \"school participation and grade progression\", \"frase_literal\": \"We use longitudinal household data and propensity score weighting methods to assess the impact of Brazil’s Bolsa Família conditional cash transfer program on schooling outcomes of children aged 6–17 years. Weak aggregate effects mask considerable heterogeneity. Among girls, the program significantly increases school participation (by 8 percentage points) and grade progression (by 10 percentage points), with large, significant effects across both younger and older girls in rural areas but concentrated among girls aged 15–17 years in urban areas. Few significant impacts are found among boys.\", \"episodios\": {\"04\": \"sim\"}}\n"
+}

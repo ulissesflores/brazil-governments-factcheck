@@ -1,0 +1,17 @@
+{
+ "chave": "W3103475591",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3103475591",
+  "nivel": "2",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "actual news consumption on traditional, online and social media platforms",
+  "frase_literal": "Using a two-wave panel data set from 18 countries around the world, we study the so-far under researched relation between INE and news consumption across various platforms over time. In doing so, we control for key micro-level variables such as news use, political interest and trust in media as well as macro-level variables, including internet connectivity, GDP, press freedom and literacy rate.",
+  "episodios": {
+   "26": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W3103475591\", \"nivel\": \"2\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"actual news consumption on traditional, online and social media platforms\", \"frase_literal\": \"Using a two-wave panel data set from 18 countries around the world, we study the so-far under researched relation between INE and news consumption across various platforms over time. In doing so, we control for key micro-level variables such as news use, political interest and trust in media as well as macro-level variables, including internet connectivity, GDP, press freedom and literacy rate.\", \"episodios\": {\"26\": \"nao\"}}\n"
+}

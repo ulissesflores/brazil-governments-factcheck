@@ -1,0 +1,17 @@
+{
+ "chave": "W7162314781",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W7162314781",
+  "nivel": "1",
+  "direcao": "misto",
+  "desfecho_medido": "deforestation outcomes across land tenure regimes under weakened enforcement and regulatory rollback",
+  "frase_literal": "Using a difference-in-differences framework with spatial panel data and event-study specifications, the results reveal substantial heterogeneity across tenure regimes. Areas characterized by strong legal recognition—particularly homologated Indigenous territories and strictly protected conservation units—remain comparatively resilient, exhibiting stable or declining deforestation. In contrast, lands with weaker or incomplete property rights, including non-homologated Indigenous territories, agrarian settlements, and untitled public lands, experience significant increases in deforestation.",
+  "episodios": {
+   "17": "sim"
+  }
+ },
+ "bruto": "{\"chave\": \"W7162314781\", \"nivel\": \"1\", \"direcao\": \"misto\", \"desfecho_medido\": \"deforestation outcomes across land tenure regimes under weakened enforcement and regulatory rollback\", \"frase_literal\": \"Using a difference-in-differences framework with spatial panel data and event-study specifications, the results reveal substantial heterogeneity across tenure regimes. Areas characterized by strong legal recognition—particularly homologated Indigenous territories and strictly protected conservation units—remain comparatively resilient, exhibiting stable or declining deforestation. In contrast, lands with weaker or incomplete property rights, including non-homologated Indigenous territories, agrarian settlements, and untitled public lands, experience significant increases in deforestation.\", \"episodios\": {\"17\": \"sim\"}}\n"
+}

@@ -1,0 +1,17 @@
+{
+ "chave": "W4388923226",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4388923226",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "access to health care and disability status",
+  "frase_literal": "Zhihui Li and colleagues3Li Z Wang H Chen S et al.The association of a disability-targeted cash transfer programme with disability status and health-care access: a quasi-experimental study using a nationwide cohort of 4·3 million Chinese adults living with severe disabilities.Lancet Public Health. 2023; 8: e933-e942Summary Full Text Full Text PDF Google Scholar applied a well designed method to investigate the short-term and medium-term effects of China's disability-targeted cash transfer programme, known as the CT-PSD programme, on adults living with severe disabilities.",
+  "episodios": {
+   "20": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W4388923226\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"access to health care and disability status\", \"frase_literal\": \"Zhihui Li and colleagues3Li Z Wang H Chen S et al.The association of a disability-targeted cash transfer programme with disability status and health-care access: a quasi-experimental study using a nationwide cohort of 4·3 million Chinese adults living with severe disabilities.Lancet Public Health. 2023; 8: e933-e942Summary Full Text Full Text PDF Google Scholar applied a well designed method to investigate the short-term and medium-term effects of China's disability-targeted cash transfer programme, known as the CT-PSD programme, on adults living with severe disabilities.\", \"episodios\": {\"20\": \"nao\"}}\n"
+}

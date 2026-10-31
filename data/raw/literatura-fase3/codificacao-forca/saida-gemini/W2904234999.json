@@ -1,0 +1,17 @@
+{
+ "chave": "W2904234999",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2904234999",
+  "nivel": "3",
+  "direcao": "melhora",
+  "desfecho_medido": "cost effectiveness of alternative policies in preserving the rainforest and farmers’ willingness to deforest",
+  "frase_literal": "I then use the estimated demand to infer farmers’ willingness to deforest under different counterfactual policies, such as payments to avoid deforestation and taxes on land use, along with the corresponding potential farmers’ lost surpluses. The results indicate that payment programmes and land use taxes on agricultural land can be highly effective in preserving the rainforest and also be substantially less expensive than command-and-control policies (approximately 8 times less costly).",
+  "episodios": {
+   "17": "sim"
+  }
+ },
+ "bruto": "{\"chave\": \"W2904234999\", \"nivel\": \"3\", \"direcao\": \"melhora\", \"desfecho_medido\": \"cost effectiveness of alternative policies in preserving the rainforest and farmers’ willingness to deforest\", \"frase_literal\": \"I then use the estimated demand to infer farmers’ willingness to deforest under different counterfactual policies, such as payments to avoid deforestation and taxes on land use, along with the corresponding potential farmers’ lost surpluses. The results indicate that payment programmes and land use taxes on agricultural land can be highly effective in preserving the rainforest and also be substantially less expensive than command-and-control policies (approximately 8 times less costly).\", \"episodios\": {\"17\": \"sim\"}}\n"
+}

@@ -1,0 +1,17 @@
+{
+ "chave": "W3124113847",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3124113847",
+  "nivel": "2",
+  "direcao": "nulo",
+  "desfecho_medido": "changes in the conduct of monetary policy",
+  "frase_literal": "We estimatedtworeaction functions for the Brazil s Central Bank in order to identify whether the turnover of the Directors of the Monetary Policy Committee (COPOM), and whether the deviations of monetary aggregates interfered in the conduct of monetary policy. The results indicate that changes of directors did not result in changes in the conduct of monetary policy and that is necessarya closer monitoringof Brazil s monetary aggregates.",
+  "episodios": {
+   "24": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W3124113847\", \"nivel\": \"2\", \"direcao\": \"nulo\", \"desfecho_medido\": \"changes in the conduct of monetary policy\", \"frase_literal\": \"We estimatedtworeaction functions for the Brazil s Central Bank in order to identify whether the turnover of the Directors of the Monetary Policy Committee (COPOM), and whether the deviations of monetary aggregates interfered in the conduct of monetary policy. The results indicate that changes of directors did not result in changes in the conduct of monetary policy and that is necessarya closer monitoringof Brazil s monetary aggregates.\", \"episodios\": {\"24\": \"parcial\"}}\n"
+}

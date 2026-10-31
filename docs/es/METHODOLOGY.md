@@ -210,7 +210,7 @@ N+P; las razones sobre el PIB usan el denominador a precios de mercado.
 ## 12. Enmiendas fechadas al prerregistro
 
 El prerregistro original nunca se reescribe. Cada cambio es una enmienda fechada, sellada en la misma
-cadena de hash antes de que el dato que rige sea descargado o calculado (13 hasta ahora, en
+cadena de hash antes de que el dato que rige sea descargado o calculado (15 hasta ahora, en
 `data/raw/preregistro/`): 01, los grupos de comparación ("el mundo": mundo, América Latina y el Caribe,
 renta media-alta y siete países latinoamericanos, una fuente por indicador), la dinámica descriptiva
 dentro de cada mandato y los semáforos de confianza del dato; 02, la vista en velas, la ventana pre-Real

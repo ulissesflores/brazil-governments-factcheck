@@ -1,0 +1,18 @@
+{
+ "chave": "W2260213072",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2260213072",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "evolution of the private regime and overview of the sector in aggregated numbers",
+  "frase_literal": "The present study describes the evolution of the private regime, vis-a-vis the changes in the pertinent legislation, in addition to showing an overview of the sector, in aggregated numbers.",
+  "episodios": {
+   "14": "nao",
+   "15": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W2260213072\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"evolution of the private regime and overview of the sector in aggregated numbers\", \"frase_literal\": \"The present study describes the evolution of the private regime, vis-a-vis the changes in the pertinent legislation, in addition to showing an overview of the sector, in aggregated numbers.\", \"episodios\": {\"14\": \"nao\", \"15\": \"nao\"}}\n"
+}

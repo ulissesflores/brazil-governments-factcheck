@@ -1,0 +1,17 @@
+{
+ "chave": "W7156015511",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W7156015511",
+  "nivel": "1",
+  "direcao": "melhora",
+  "desfecho_medido": "per capita GDP, formal wages, and natural areas",
+  "frase_literal": "Using a two-stage empirical approach that combines difference-in-differences methods for staggered adoption with spatial econometrics, we analyze municipal panel data from 2005 to 2019. Results indicate that treated municipalities experienced significant economic gains, with per capita GDP increasing by approximately 7.7% and formal wages rising by 5.6%.",
+  "episodios": {
+   "08": "sim"
+  }
+ },
+ "bruto": "{\"chave\": \"W7156015511\", \"nivel\": \"1\", \"direcao\": \"melhora\", \"desfecho_medido\": \"per capita GDP, formal wages, and natural areas\", \"frase_literal\": \"Using a two-stage empirical approach that combines difference-in-differences methods for staggered adoption with spatial econometrics, we analyze municipal panel data from 2005 to 2019. Results indicate that treated municipalities experienced significant economic gains, with per capita GDP increasing by approximately 7.7% and formal wages rising by 5.6%.\", \"episodios\": {\"08\": \"sim\"}}\n"
+}

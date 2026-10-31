@@ -1,0 +1,17 @@
+{
+ "chave": "W2262687371",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2262687371",
+  "nivel": "4",
+  "direcao": "piora",
+  "desfecho_medido": "increase of total Social Security expenditures (INSS) and Social Security imbalance",
+  "frase_literal": "However, looking to the trends of the data, it is clear that the source of increase of total Social Security expenditures was the INSS, which increased from 2.5% of GDP in 1988 - when the then New Constitution was approved - to almost 5% of GDP in 1994 - when the Real Plan was launched - and an estimated 7.3% of GDP in 2004. The reasons for this phenomena were associated to the retirement rules, the impact of the real increases of minimum wage and the low growth of the economy.",
+  "episodios": {
+   "05": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W2262687371\", \"nivel\": \"4\", \"direcao\": \"piora\", \"desfecho_medido\": \"increase of total Social Security expenditures (INSS) and Social Security imbalance\", \"frase_literal\": \"However, looking to the trends of the data, it is clear that the source of increase of total Social Security expenditures was the INSS, which increased from 2.5% of GDP in 1988 - when the then New Constitution was approved - to almost 5% of GDP in 1994 - when the Real Plan was launched - and an estimated 7.3% of GDP in 2004. The reasons for this phenomena were associated to the retirement rules, the impact of the real increases of minimum wage and the low growth of the economy.\", \"episodios\": {\"05\": \"parcial\"}}\n"
+}

@@ -1,0 +1,17 @@
+{
+ "chave": "W4399280821",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4399280821",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "child health outcomes and key child growth indicators",
+  "frase_literal": "NNMN and JMM: conceptualized and wrote the comment.",
+  "episodios": {
+   "20": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W4399280821\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"child health outcomes and key child growth indicators\", \"frase_literal\": \"NNMN and JMM: conceptualized and wrote the comment.\", \"episodios\": {\"20\": \"nao\"}}\n"
+}

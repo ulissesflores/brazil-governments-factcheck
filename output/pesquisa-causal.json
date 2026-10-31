@@ -1,0 +1,767 @@
+{
+ "alavancas": {
+  "decisores_por_episodio": {
+   "01": [
+    "Banco Central",
+    "Congresso",
+    "Executivo federal"
+   ],
+   "02": [
+    "Banco Central",
+    "Executivo federal"
+   ],
+   "03": [
+    "Congresso",
+    "Executivo federal",
+    "Judiciario"
+   ],
+   "04": [
+    "Congresso",
+    "Estados e municipios",
+    "Executivo federal"
+   ],
+   "05": [
+    "Congresso",
+    "Executivo federal"
+   ],
+   "06": [
+    "Congresso",
+    "Executivo federal",
+    "Mundo (choque externo)"
+   ],
+   "07": [
+    "Banco Central",
+    "Congresso",
+    "Executivo federal",
+    "Mundo (choque externo)"
+   ],
+   "08": [
+    "Congresso",
+    "Executivo federal"
+   ],
+   "09": [
+    "Congresso",
+    "Executivo federal"
+   ],
+   "10": [
+    "Congresso",
+    "Executivo federal"
+   ],
+   "11": [
+    "Banco Central",
+    "Congresso",
+    "Executivo federal",
+    "Judiciario"
+   ],
+   "12": [
+    "Congresso",
+    "Estados e municipios",
+    "Executivo federal",
+    "Judiciario"
+   ],
+   "13": [
+    "Congresso"
+   ],
+   "14": [
+    "Congresso",
+    "Executivo federal"
+   ],
+   "15": [
+    "Congresso"
+   ],
+   "16": [
+    "Congresso",
+    "Estados e municipios",
+    "Executivo federal",
+    "Judiciario",
+    "Mundo (choque externo)"
+   ],
+   "17": [
+    "Congresso",
+    "Estados e municipios",
+    "Executivo federal"
+   ],
+   "18": [
+    "Banco Central",
+    "Congresso",
+    "Executivo federal"
+   ],
+   "19": [
+    "Congresso",
+    "Executivo federal"
+   ],
+   "20": [
+    "Congresso",
+    "Executivo federal"
+   ],
+   "21": [
+    "Banco Central",
+    "Congresso",
+    "Executivo federal"
+   ],
+   "22": [
+    "Banco Central",
+    "Executivo federal"
+   ],
+   "23": [
+    "Banco Central",
+    "Congresso",
+    "Executivo federal"
+   ],
+   "24": [
+    "Banco Central",
+    "Congresso",
+    "Executivo federal"
+   ],
+   "25": [
+    "Congresso",
+    "Executivo federal",
+    "Judiciario"
+   ],
+   "26": [
+    "Congresso",
+    "Executivo federal",
+    "Judiciario"
+   ],
+   "27": [
+    "Congresso",
+    "Executivo federal",
+    "Judiciario"
+   ],
+   "28": [
+    "Congresso",
+    "Executivo federal"
+   ]
+  },
+  "episodios": 28,
+  "linhas": 124,
+  "sem_base_verificada": 4
+ },
+ "camadas": {
+  "camada2": {
+   "direcao_dos_que_medem": {
+    "discordante": 1,
+    "melhora": 1,
+    "piora": 2
+   },
+   "estudos": 24,
+   "medem_em_parte": 3,
+   "medem_sem_ressalva": 1,
+   "niveis": {
+    "1": 2,
+    "2": 3,
+    "3": 7,
+    "4": 12
+   },
+   "pares_estudo_episodio": 29,
+   "por_episodio": {
+    "01": [
+     0,
+     0,
+     0
+    ],
+    "02": [
+     3,
+     0,
+     1
+    ],
+    "03": [
+     0,
+     0,
+     0
+    ],
+    "04": [
+     0,
+     0,
+     0
+    ],
+    "05": [
+     3,
+     0,
+     1
+    ],
+    "06": [
+     0,
+     0,
+     0
+    ],
+    "07": [
+     2,
+     0,
+     1
+    ],
+    "08": [
+     0,
+     0,
+     0
+    ],
+    "09": [
+     1,
+     0,
+     0
+    ],
+    "10": [
+     1,
+     0,
+     0
+    ],
+    "11": [
+     0,
+     0,
+     0
+    ],
+    "12": [
+     1,
+     1,
+     0
+    ],
+    "13": [
+     0,
+     0,
+     0
+    ],
+    "14": [
+     1,
+     0,
+     0
+    ],
+    "15": [
+     2,
+     0,
+     0
+    ],
+    "16": [
+     0,
+     0,
+     0
+    ],
+    "17": [
+     3,
+     0,
+     0
+    ],
+    "18": [
+     0,
+     0,
+     0
+    ],
+    "19": [
+     3,
+     0,
+     0
+    ],
+    "20": [
+     0,
+     0,
+     0
+    ],
+    "21": [
+     1,
+     0,
+     0
+    ],
+    "22": [
+     1,
+     0,
+     0
+    ],
+    "23": [
+     5,
+     0,
+     0
+    ],
+    "24": [
+     0,
+     0,
+     0
+    ],
+    "25": [
+     2,
+     0,
+     0
+    ],
+    "26": [
+     0,
+     0,
+     0
+    ],
+    "27": [
+     0,
+     0,
+     0
+    ],
+    "28": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "exploratoria": {
+   "direcao_dos_que_medem": {
+    "melhora": 2,
+    "misto": 1,
+    "nulo": 1,
+    "piora": 1
+   },
+   "estudos": 11,
+   "medem_em_parte": 5,
+   "medem_sem_ressalva": 0,
+   "niveis": {
+    "1": 1,
+    "2": 2,
+    "4": 7,
+    "I": 1
+   },
+   "pares_estudo_episodio": 11,
+   "por_episodio": {
+    "01": [
+     0,
+     0,
+     0
+    ],
+    "02": [
+     0,
+     0,
+     0
+    ],
+    "03": [
+     0,
+     0,
+     0
+    ],
+    "04": [
+     0,
+     0,
+     0
+    ],
+    "05": [
+     0,
+     0,
+     0
+    ],
+    "06": [
+     0,
+     0,
+     0
+    ],
+    "07": [
+     0,
+     0,
+     0
+    ],
+    "08": [
+     0,
+     0,
+     0
+    ],
+    "09": [
+     0,
+     0,
+     0
+    ],
+    "10": [
+     0,
+     0,
+     0
+    ],
+    "11": [
+     0,
+     0,
+     0
+    ],
+    "12": [
+     0,
+     0,
+     0
+    ],
+    "13": [
+     0,
+     0,
+     0
+    ],
+    "14": [
+     0,
+     0,
+     0
+    ],
+    "15": [
+     0,
+     0,
+     0
+    ],
+    "16": [
+     0,
+     0,
+     0
+    ],
+    "17": [
+     0,
+     0,
+     0
+    ],
+    "18": [
+     5,
+     0,
+     2
+    ],
+    "19": [
+     0,
+     0,
+     0
+    ],
+    "20": [
+     0,
+     0,
+     0
+    ],
+    "21": [
+     0,
+     0,
+     0
+    ],
+    "22": [
+     0,
+     0,
+     0
+    ],
+    "23": [
+     0,
+     0,
+     0
+    ],
+    "24": [
+     5,
+     0,
+     3
+    ],
+    "25": [
+     0,
+     0,
+     0
+    ],
+    "26": [
+     0,
+     0,
+     0
+    ],
+    "27": [
+     0,
+     0,
+     0
+    ],
+    "28": [
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  "q1": {
+   "direcao_dos_que_medem": {
+    "discordante": 2,
+    "melhora": 9,
+    "misto": 3,
+    "nao_aplicavel": 2,
+    "piora": 1
+   },
+   "estudos": 43,
+   "medem_em_parte": 10,
+   "medem_sem_ressalva": 7,
+   "niveis": {
+    "1": 12,
+    "2": 9,
+    "3": 6,
+    "4": 16
+   },
+   "pares_estudo_episodio": 47,
+   "por_episodio": {
+    "01": [
+     0,
+     0,
+     0
+    ],
+    "02": [
+     0,
+     0,
+     0
+    ],
+    "03": [
+     0,
+     0,
+     0
+    ],
+    "04": [
+     6,
+     4,
+     2
+    ],
+    "05": [
+     4,
+     0,
+     0
+    ],
+    "06": [
+     4,
+     0,
+     1
+    ],
+    "07": [
+     0,
+     0,
+     0
+    ],
+    "08": [
+     1,
+     1,
+     0
+    ],
+    "09": [
+     0,
+     0,
+     0
+    ],
+    "10": [
+     0,
+     0,
+     0
+    ],
+    "11": [
+     2,
+     0,
+     2
+    ],
+    "12": [
+     0,
+     0,
+     0
+    ],
+    "13": [
+     0,
+     0,
+     0
+    ],
+    "14": [
+     2,
+     0,
+     0
+    ],
+    "15": [
+     4,
+     0,
+     1
+    ],
+    "16": [
+     1,
+     1,
+     0
+    ],
+    "17": [
+     8,
+     1,
+     4
+    ],
+    "18": [
+     1,
+     0,
+     0
+    ],
+    "19": [
+     1,
+     0,
+     0
+    ],
+    "20": [
+     4,
+     0,
+     0
+    ],
+    "21": [
+     0,
+     0,
+     0
+    ],
+    "22": [
+     1,
+     0,
+     0
+    ],
+    "23": [
+     2,
+     0,
+     0
+    ],
+    "24": [
+     1,
+     0,
+     0
+    ],
+    "25": [
+     4,
+     0,
+     0
+    ],
+    "26": [
+     1,
+     0,
+     0
+    ],
+    "27": [
+     0,
+     0,
+     0
+    ],
+    "28": [
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "custeio": {
+  "anos_completos_com_viagens": [
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "custeio_real_R$bi_por_ano": {
+   "2013": 0.128,
+   "2014": 3.003,
+   "2015": 2.002,
+   "2016": 2.305,
+   "2017": 2.025,
+   "2018": 2.256,
+   "2019": 2.025,
+   "2020": 0.89,
+   "2021": 1.13,
+   "2022": 2.0,
+   "2023": 2.769,
+   "2024": 2.795,
+   "2025": 2.786,
+   "2026": 1.301
+  },
+  "despesa_primaria_por_mandato": [
+   {
+    "mandato": "FHC 1 (1995-1998), PARCIAL: a série começa em 1997",
+    "media_por_ano_R$bi": "755.0",
+    "media_por_mes_R$bi": "62.9",
+    "meses_cobertos": "24",
+    "total_R$bi": "1509.0"
+   },
+   {
+    "mandato": "FHC 2 (1999-2002)",
+    "media_por_ano_R$bi": "872.0",
+    "media_por_mes_R$bi": "72.7",
+    "meses_cobertos": "48",
+    "total_R$bi": "3488.0"
+   },
+   {
+    "mandato": "Lula 1 (2003-2006)",
+    "media_por_ano_R$bi": "1058.0",
+    "media_por_mes_R$bi": "88.2",
+    "meses_cobertos": "48",
+    "total_R$bi": "4233.0"
+   },
+   {
+    "mandato": "Lula 2 (2007-2010)",
+    "media_por_ano_R$bi": "1492.0",
+    "media_por_mes_R$bi": "124.3",
+    "meses_cobertos": "48",
+    "total_R$bi": "5968.0"
+   },
+   {
+    "mandato": "Dilma 1 (2011-2014)",
+    "media_por_ano_R$bi": "1860.0",
+    "media_por_mes_R$bi": "155.0",
+    "meses_cobertos": "48",
+    "total_R$bi": "7439.0"
+   },
+   {
+    "mandato": "Dilma 2/Temer (2015-2018)",
+    "media_por_ano_R$bi": "2056.0",
+    "media_por_mes_R$bi": "171.4",
+    "meses_cobertos": "48",
+    "total_R$bi": "8225.0"
+   },
+   {
+    "mandato": "Bolsonaro (2019-2022)",
+    "media_por_ano_R$bi": "2307.0",
+    "media_por_mes_R$bi": "192.3",
+    "meses_cobertos": "48",
+    "total_R$bi": "9228.0"
+   },
+   {
+    "mandato": "Lula 3 (2023-2026), EM ANDAMENTO: dados até julho de 2026",
+    "media_por_ano_R$bi": "2514.0",
+    "media_por_mes_R$bi": "209.5",
+    "meses_cobertos": "43",
+    "total_R$bi": "9007.0"
+   }
+  ],
+  "por_mandato": [
+   {
+    "cartoes_R$bi": "0.13",
+    "custeio_R$bi": "3.0",
+    "custeio_medio_mes_R$mi": "250.2",
+    "despesa_total_R$bi": "2036.0",
+    "mandato": "Dilma 1 (2011-2014), PARCIAL: só 2014 tem cartões e viagens",
+    "meses_cobertos": "12",
+    "meses_do_mandato": "48",
+    "razao_pct": "0.1474",
+    "viagens_R$bi": "2.88"
+   },
+   {
+    "cartoes_R$bi": "0.34",
+    "custeio_R$bi": "8.59",
+    "custeio_medio_mes_R$mi": "178.9",
+    "despesa_total_R$bi": "8225.0",
+    "mandato": "Dilma 2/Temer (2015-2018)",
+    "meses_cobertos": "48",
+    "meses_do_mandato": "48",
+    "razao_pct": "0.1045",
+    "viagens_R$bi": "8.24"
+   },
+   {
+    "cartoes_R$bi": "0.34",
+    "custeio_R$bi": "6.05",
+    "custeio_medio_mes_R$mi": "126.0",
+    "despesa_total_R$bi": "9228.0",
+    "mandato": "Bolsonaro (2019-2022)",
+    "meses_cobertos": "48",
+    "meses_do_mandato": "48",
+    "razao_pct": "0.0661",
+    "viagens_R$bi": "5.71"
+   },
+   {
+    "cartoes_R$bi": "0.42",
+    "custeio_R$bi": "9.65",
+    "custeio_medio_mes_R$mi": "224.4",
+    "despesa_total_R$bi": "9007.0",
+    "mandato": "Lula 3 (2023-2026), EM ANDAMENTO: dados até julho de 2026",
+    "meses_cobertos": "43",
+    "meses_do_mandato": "48",
+    "razao_pct": "0.1067",
+    "viagens_R$bi": "9.23"
+   }
+  ],
+  "razao_maxima": {
+   "ano": 2014,
+   "pct": 0.1474
+  },
+  "razao_minima": {
+   "ano": 2020,
+   "pct": 0.032
+  }
+ },
+ "nota": "Three layers, never summed. Counts of studies that measure are not a verdict on any government."
+}

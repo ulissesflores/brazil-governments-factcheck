@@ -1,0 +1,17 @@
+{
+ "chave": "W3121802073",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3121802073",
+  "nivel": "1",
+  "direcao": "melhora",
+  "desfecho_medido": "domestic demand, wage increases, labour reallocation and consumption-equivalent welfare gain",
+  "frase_literal": "We examine two key channels through which commodity price super-cycles affect the economy: a wealth channel, through which higher commodity prices increase domestic demand, and a cost channel, through which they induce wage increases. By exploiting regional variation in exposure to commodity price shocks and administrative firm-level data from Brazil, we empirically disentangle these transmission channels.",
+  "episodios": {
+   "06": "sim"
+  }
+ },
+ "bruto": "{\"chave\": \"W3121802073\", \"nivel\": \"1\", \"direcao\": \"melhora\", \"desfecho_medido\": \"domestic demand, wage increases, labour reallocation and consumption-equivalent welfare gain\", \"frase_literal\": \"We examine two key channels through which commodity price super-cycles affect the economy: a wealth channel, through which higher commodity prices increase domestic demand, and a cost channel, through which they induce wage increases. By exploiting regional variation in exposure to commodity price shocks and administrative firm-level data from Brazil, we empirically disentangle these transmission channels.\", \"episodios\": {\"06\": \"sim\"}}\n"
+}

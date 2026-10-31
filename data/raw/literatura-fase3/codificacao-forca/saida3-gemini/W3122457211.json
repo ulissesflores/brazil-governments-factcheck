@@ -1,0 +1,17 @@
+{
+ "chave": "W3122457211",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3122457211",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "control over the money supply and degree of independence/autonomy of the Central Bank",
+  "frase_literal": "This article discusses the institutional mechanisms which characterized the degree of the independence of the Brazilian Central Bank since its creation in 1964 until the implementation of the Real Plan in 1994.",
+  "episodios": {
+   "24": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W3122457211\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"control over the money supply and degree of independence/autonomy of the Central Bank\", \"frase_literal\": \"This article discusses the institutional mechanisms which characterized the degree of the independence of the Brazilian Central Bank since its creation in 1964 until the implementation of the Real Plan in 1994.\", \"episodios\": {\"24\": \"nao\"}}\n"
+}

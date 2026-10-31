@@ -1,0 +1,17 @@
+{
+ "chave": "W1876856378",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W1876856378",
+  "nivel": "I",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "growth in employment, labor productivity and export",
+  "frase_literal": "",
+  "episodios": {
+   "09": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W1876856378\", \"nivel\": \"I\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"growth in employment, labor productivity and export\", \"frase_literal\": \"\", \"episodios\": {\"09\": \"nao\"}}\n"
+}

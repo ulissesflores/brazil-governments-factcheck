@@ -1,0 +1,17 @@
+{
+ "chave": "W4417152896",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4417152896",
+  "nivel": "1",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "firm-to-firm payment flows",
+  "frase_literal": "Exploiting a multiperiod difference-in-differences strategy, we estimate the causal effects of disasters on firm-to-firm payment flows. Our results show that affected suppliers experience significant reductions in payments from customers located outside the disaster region, with average declines of up to 8% following a shock.",
+  "episodios": {
+   "18": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W4417152896\", \"nivel\": \"1\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"firm-to-firm payment flows\", \"frase_literal\": \"Exploiting a multiperiod difference-in-differences strategy, we estimate the causal effects of disasters on firm-to-firm payment flows. Our results show that affected suppliers experience significant reductions in payments from customers located outside the disaster region, with average declines of up to 8% following a shock.\", \"episodios\": {\"18\": \"nao\"}}\n"
+}

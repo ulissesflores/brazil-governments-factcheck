@@ -1,0 +1,17 @@
+{
+ "chave": "W2222932307",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2222932307",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "losses of revenues and government co-payment to the fund",
+  "frase_literal": "Amongst the conclusions of this study, based on Rais data, is the fact that the losses of revenues (and the new expenditure corresponding to the government co-payment to the fund) reflect the differentiations in the wages distribution among government levels, type of competence, schooling level and sex of the civil servant.",
+  "episodios": {
+   "15": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W2222932307\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"losses of revenues and government co-payment to the fund\", \"frase_literal\": \"Amongst the conclusions of this study, based on Rais data, is the fact that the losses of revenues (and the new expenditure corresponding to the government co-payment to the fund) reflect the differentiations in the wages distribution among government levels, type of competence, schooling level and sex of the civil servant.\", \"episodios\": {\"15\": \"nao\"}}\n"
+}

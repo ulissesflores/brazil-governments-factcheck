@@ -1,0 +1,18 @@
+{
+ "chave": "W1684717917",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W1684717917",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "relatively complex normative framework of the SML",
+  "frase_literal": "As a result, I notice that the SML presents a relatively complex normative framework and that there is need for further studies on specific subjects regarding this payment system.",
+  "episodios": {
+   "07": "nao",
+   "22": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W1684717917\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"relatively complex normative framework of the SML\", \"frase_literal\": \"As a result, I notice that the SML presents a relatively complex normative framework and that there is need for further studies on specific subjects regarding this payment system.\", \"episodios\": {\"07\": \"nao\", \"22\": \"nao\"}}\n"
+}

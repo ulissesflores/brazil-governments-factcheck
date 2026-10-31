@@ -209,7 +209,7 @@ N+P; GDP shares use the denominator at market prices.
 ## 12. Dated amendments to the pre-registration
 
 The original pre-registration is never rewritten. Each change is a dated amendment, sealed in the
-same hash chain before the data it governs is downloaded or computed (13 so far, in
+same hash chain before the data it governs is downloaded or computed (15 so far, in
 `data/raw/preregistro/`): 01, the comparison groups ("the world": world, Latin America and the
 Caribbean, upper-middle income and seven Latin American countries, one source per indicator), the
 descriptive dynamics inside each term and the data-confidence lights; 02, the candle view, the pre-Real

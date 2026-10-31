@@ -1,0 +1,18 @@
+{
+ "chave": "W196356937",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W196356937",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "growth if markets were freer",
+  "frase_literal": "Growth might have been faster if markets were freer, but this is a counterfactual proposition.",
+  "episodios": {
+   "06": "nao",
+   "24": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W196356937\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"growth if markets were freer\", \"frase_literal\": \"Growth might have been faster if markets were freer, but this is a counterfactual proposition.\", \"episodios\": {\"06\": \"nao\", \"24\": \"nao\"}}\n"
+}

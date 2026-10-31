@@ -1,0 +1,17 @@
+{
+ "chave": "W3122406877",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3122406877",
+  "nivel": "3",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "probability of default of states, expected losses due to fiscal risk, and financial contagion",
+  "frase_literal": "Using a network model that embeds counterparty and funding risks to estimate losses, we find state-owned banks are most likely to be affected if states default on bank credit.",
+  "episodios": {
+   "19": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W3122406877\", \"nivel\": \"3\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"probability of default of states, expected losses due to fiscal risk, and financial contagion\", \"frase_literal\": \"Using a network model that embeds counterparty and funding risks to estimate losses, we find state-owned banks are most likely to be affected if states default on bank credit.\", \"episodios\": {\"19\": \"nao\"}}\n"
+}

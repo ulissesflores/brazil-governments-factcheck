@@ -1,0 +1,17 @@
+{
+ "chave": "W193022276",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W193022276",
+  "nivel": "3",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "public sector liquid debt (PSLD) and on public sector borrowing requirements (PSBR)",
+  "frase_literal": "Through a simple model, one tries to estimate the effects of changes in over-selic rate and FPD structure on PSLD and PSBR, in 1999.",
+  "episodios": {
+   "23": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W193022276\", \"nivel\": \"3\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"public sector liquid debt (PSLD) and on public sector borrowing requirements (PSBR)\", \"frase_literal\": \"Through a simple model, one tries to estimate the effects of changes in over-selic rate and FPD structure on PSLD and PSBR, in 1999.\", \"episodios\": {\"23\": \"nao\"}}\n"
+}

@@ -1,0 +1,18 @@
+{
+ "chave": "W4293509786",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4293509786",
+  "nivel": "4",
+  "direcao": "piora",
+  "desfecho_medido": "increase in tuberculosis incidence; excess tuberculosis cases and deaths",
+  "frase_literal": "is the first to estimate, with nationally representative data and a robust statistical methodology, the impact of the Brazilian economic crisis on the increase in tuberculosis incidence. The authors extracted tuberculosis case notifications from Brazil's National Notifiable Disease Information System, and data on tuberculosis deaths from the Mortality Information System, to compare excess cases and deaths between the pre-recession period and the recession period.",
+  "episodios": {
+   "11": "parcial",
+   "20": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W4293509786\", \"nivel\": \"4\", \"direcao\": \"piora\", \"desfecho_medido\": \"increase in tuberculosis incidence; excess tuberculosis cases and deaths\", \"frase_literal\": \"is the first to estimate, with nationally representative data and a robust statistical methodology, the impact of the Brazilian economic crisis on the increase in tuberculosis incidence. The authors extracted tuberculosis case notifications from Brazil's National Notifiable Disease Information System, and data on tuberculosis deaths from the Mortality Information System, to compare excess cases and deaths between the pre-recession period and the recession period.\", \"episodios\": {\"11\": \"parcial\", \"20\": \"nao\"}}\n"
+}

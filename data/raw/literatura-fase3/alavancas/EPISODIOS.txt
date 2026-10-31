@@ -1,0 +1,28 @@
+01 | Plano Real e estabilização | mandatos: fhc
+02 | Metas de inflação e câmbio flutuante (1999) | mandatos: fhc
+03 | Lei de Responsabilidade Fiscal (2000) | mandatos: fhc
+04 | Bolsa Escola e Bolsa Família (2001-) | mandatos: fhc; lula12; dilma
+05 | Valorização do salário mínimo (2005-) | mandatos: lula12; dilma
+06 | Boom de commodities e crescimento 2003-11 | mandatos: lula12
+07 | Crise de 2008 e resposta | mandatos: lula12
+08 | Minha Casa Minha Vida (2009-) | mandatos: lula12; dilma
+09 | BNDES subsidiado e conteúdo local (2008-14) | mandatos: lula12; dilma
+10 | Desonerações e nova matriz econômica (2011-14) | mandatos: dilma
+11 | Recessão de 2014-16 e suas causas | mandatos: dilma; temer
+12 | Lava Jato e efeitos econômicos (2014-18) | mandatos: dilma; temer
+13 | Teto de gastos (2016) | mandatos: temer; bolsonaro
+14 | Reforma trabalhista (2017) | mandatos: temer; bolsonaro
+15 | Reforma da Previdência (2019) | mandatos: bolsonaro
+16 | Pandemia, Auxílio Emergencial e vacinação (2020-21) | mandatos: bolsonaro
+17 | Desmatamento e fiscalização (2004-24) | mandatos: lula12; dilma; temer; bolsonaro; lula3
+18 | Pix e autonomia do Banco Central (2020-21) | mandatos: bolsonaro
+19 | Arcabouço fiscal (2023) | mandatos: lula3
+20 | Bolsa Família 2023 e transferências recentes | mandatos: lula3
+21 | Dívida externa, reservas internacionais e vulnerabilidade externa (1994-) | mandatos: fhc; lula12; dilma; temer; bolsonaro; lula3
+22 | Acumulação de reservas e quitação com o FMI (2005-2008) | mandatos: lula12
+23 | Trajetória da dívida pública bruta e custo de carregamento (2014-) | mandatos: dilma; temer; bolsonaro; lula3
+24 | Autonomia do Banco Central: de fato desde as metas (1999) e de direito pela LC 179 (2021) | mandatos: fhc; lula12; dilma; temer; bolsonaro; lula3
+25 | Regras fiscais como classe: LRF (2000), teto de gastos (2016) e arcabouço (2023) | mandatos: fhc; lula12; dilma; temer; bolsonaro; lula3
+26 | Liberdade de imprensa e de expressão (1995-) | mandatos: fhc; lula12; dilma; temer; bolsonaro; lula3
+27 | Independência judicial e separação de poderes (1995-) | mandatos: fhc; lula12; dilma; temer; bolsonaro; lula3
+28 | Disciplina da despesa de custeio do governo federal (cartões, viagens e diárias) | mandatos: dados a partir de 2013

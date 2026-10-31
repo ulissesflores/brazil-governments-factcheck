@@ -1,0 +1,17 @@
+{
+ "chave": "W4322109793",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4322109793",
+  "nivel": "1",
+  "direcao": "misto",
+  "desfecho_medido": "social distancing, COVID-19 contraction, perceptions and misconceptions",
+  "frase_literal": "To identify causal effects we exploit exogenous variation, arising from the AE design, in individuals' access to the cash-transfer programme. Using data from an online survey, our results suggest that eligibility to the emergency cash transfer led to a reduced likelihood of individuals contracting COVID-19, likely to have been driven by a reduction in working hours. Moreover, the cash transfer seems to have increased perceptions about the seriousness of coronavirus, while also exacerbating misconceptions about the pandemic.",
+  "episodios": {
+   "16": "sim"
+  }
+ },
+ "bruto": "{\"chave\": \"W4322109793\", \"nivel\": \"1\", \"direcao\": \"misto\", \"desfecho_medido\": \"social distancing, COVID-19 contraction, perceptions and misconceptions\", \"frase_literal\": \"To identify causal effects we exploit exogenous variation, arising from the AE design, in individuals' access to the cash-transfer programme. Using data from an online survey, our results suggest that eligibility to the emergency cash transfer led to a reduced likelihood of individuals contracting COVID-19, likely to have been driven by a reduction in working hours. Moreover, the cash transfer seems to have increased perceptions about the seriousness of coronavirus, while also exacerbating misconceptions about the pandemic.\", \"episodios\": {\"16\": \"sim\"}}\n"
+}

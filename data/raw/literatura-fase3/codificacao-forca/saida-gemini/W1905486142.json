@@ -1,0 +1,17 @@
+{
+ "chave": "W1905486142",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W1905486142",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "prevalence and factors associated with dental trauma in children and adolescents with cerebral palsy",
+  "frase_literal": "Cross-sectional study with a non-probabilistic sample of 80 patients aged 2-18 years was treated in a rehabilitation institution in northeastern Brazil.",
+  "episodios": {
+   "05": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W1905486142\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"prevalence and factors associated with dental trauma in children and adolescents with cerebral palsy\", \"frase_literal\": \"Cross-sectional study with a non-probabilistic sample of 80 patients aged 2-18 years was treated in a rehabilitation institution in northeastern Brazil.\", \"episodios\": {\"05\": \"nao\"}}\n"
+}

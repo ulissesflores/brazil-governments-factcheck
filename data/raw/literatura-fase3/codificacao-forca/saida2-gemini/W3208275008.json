@@ -1,0 +1,17 @@
+{
+ "chave": "W3208275008",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3208275008",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "debt to initial income, consumption volatility, and average consumption of public sector workers",
+  "frase_literal": "Using individual-level administrative data on income, borrowing, and spending, we find that the program led to a large 15 percentage point rise in debt to initial income for public sector workers.",
+  "episodios": {
+   "23": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W3208275008\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"debt to initial income, consumption volatility, and average consumption of public sector workers\", \"frase_literal\": \"Using individual-level administrative data on income, borrowing, and spending, we find that the program led to a large 15 percentage point rise in debt to initial income for public sector workers.\", \"episodios\": {\"23\": \"nao\"}}\n"
+}

@@ -1,0 +1,17 @@
+{
+ "chave": "W4252052038",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4252052038",
+  "nivel": "I",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "competition and regulatory issues",
+  "frase_literal": "",
+  "episodios": {
+   "18": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W4252052038\", \"nivel\": \"I\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"competition and regulatory issues\", \"frase_literal\": \"\", \"episodios\": {\"18\": \"nao\"}}\n"
+}

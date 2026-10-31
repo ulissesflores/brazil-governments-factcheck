@@ -1,0 +1,17 @@
+{
+ "chave": "W4408476323",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4408476323",
+  "nivel": "4",
+  "direcao": "melhora",
+  "desfecho_medido": "mining-induced deforestation",
+  "frase_literal": "This study assesses the impact of ILs in the Brazilian Legal Amazon on mining-induced deforestation by comparing it to a counterfactual scenario in the absence of ILs. The results indicate that ILs are effective in avoiding mining-induced deforestation, preventing the accumulated deforestation of approximately 25 million hectares between 2004 and 2019.",
+  "episodios": {
+   "17": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W4408476323\", \"nivel\": \"4\", \"direcao\": \"melhora\", \"desfecho_medido\": \"mining-induced deforestation\", \"frase_literal\": \"This study assesses the impact of ILs in the Brazilian Legal Amazon on mining-induced deforestation by comparing it to a counterfactual scenario in the absence of ILs. The results indicate that ILs are effective in avoiding mining-induced deforestation, preventing the accumulated deforestation of approximately 25 million hectares between 2004 and 2019.\", \"episodios\": {\"17\": \"parcial\"}}\n"
+}

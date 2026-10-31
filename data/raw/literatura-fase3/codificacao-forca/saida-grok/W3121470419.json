@@ -1,0 +1,17 @@
+{
+ "chave": "W3121470419",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3121470419",
+  "nivel": "3",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "aggregate output, factor accumulation, TFP and welfare",
+  "frase_literal": "We develop a life-cycle model with endogenous occupational choice and heterogeneous agents to study the implications of an overpaid public sector.",
+  "episodios": {
+   "15": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W3121470419\", \"nivel\": \"3\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"aggregate output, factor accumulation, TFP and welfare\", \"frase_literal\": \"We develop a life-cycle model with endogenous occupational choice and heterogeneous agents to study the implications of an overpaid public sector.\", \"episodios\": {\"15\": \"nao\"}}\n"
+}

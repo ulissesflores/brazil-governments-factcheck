@@ -1,0 +1,17 @@
+{
+ "chave": "W4250205385",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W4250205385",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "dramatic changes in prices, collateral, and real economic activity",
+  "frase_literal": "This paper provides an accessible exposition of this theory using illuminating numerical examples and relates it to the current crisis.",
+  "episodios": {
+   "06": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W4250205385\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"dramatic changes in prices, collateral, and real economic activity\", \"frase_literal\": \"This paper provides an accessible exposition of this theory using illuminating numerical examples and relates it to the current crisis.\", \"episodios\": {\"06\": \"nao\"}}\n"
+}

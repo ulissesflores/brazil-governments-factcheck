@@ -1,0 +1,17 @@
+{
+ "chave": "W1538788024",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W1538788024",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "proportional biomass of low-fecundity vertebrate species extracted",
+  "frase_literal": "I used analyses of covariance (ANCOVA) to examine the association between human density and game biomass harvested across different reserve categories.",
+  "episodios": {
+   "22": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W1538788024\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"proportional biomass of low-fecundity vertebrate species extracted\", \"frase_literal\": \"I used analyses of covariance (ANCOVA) to examine the association between human density and game biomass harvested across different reserve categories.\", \"episodios\": {\"22\": \"nao\"}}\n"
+}

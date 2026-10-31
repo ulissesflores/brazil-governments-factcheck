@@ -1,0 +1,17 @@
+{
+ "chave": "W3048556949",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3048556949",
+  "nivel": "2",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "credit card expenditure during the recession",
+  "frase_literal": "To identify the credit-supply effect, we exploit individuals borrowing from both government-controlled and private banks. We show that, during the late stages of the boom period, government banks increased their lending more than private banks to the same individual.",
+  "episodios": {
+   "28": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W3048556949\", \"nivel\": \"2\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"credit card expenditure during the recession\", \"frase_literal\": \"To identify the credit-supply effect, we exploit individuals borrowing from both government-controlled and private banks. We show that, during the late stages of the boom period, government banks increased their lending more than private banks to the same individual.\", \"episodios\": {\"28\": \"nao\"}}\n"
+}

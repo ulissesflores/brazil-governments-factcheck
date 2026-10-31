@@ -1,0 +1,17 @@
+{
+ "chave": "W1489165090",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W1489165090",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "limits of ICB in countries with high external constraints",
+  "frase_literal": "The aim of this paper is to analyze critically the Independence of Central Banks (ICB).",
+  "episodios": {
+   "24": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W1489165090\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"limits of ICB in countries with high external constraints\", \"frase_literal\": \"The aim of this paper is to analyze critically the Independence of Central Banks (ICB).\", \"episodios\": {\"24\": \"nao\"}}\n"
+}

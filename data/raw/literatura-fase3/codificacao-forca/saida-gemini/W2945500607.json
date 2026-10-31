@@ -1,0 +1,18 @@
+{
+ "chave": "W2945500607",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2945500607",
+  "nivel": "3",
+  "direcao": "misto",
+  "desfecho_medido": "effects of fiscal stimuli to increase short-term economic activity",
+  "frase_literal": "Using impulse response functions, we estimated the effects of fiscal stimuli in a New-Keynesian framework provided by the Markov-switching dynamic stochastic general equilibrium (MSDSGE) model. We produced a set of regime-dependent results",
+  "episodios": {
+   "19": "nao",
+   "23": "parcial"
+  }
+ },
+ "bruto": "{\"chave\": \"W2945500607\", \"nivel\": \"3\", \"direcao\": \"misto\", \"desfecho_medido\": \"effects of fiscal stimuli to increase short-term economic activity\", \"frase_literal\": \"Using impulse response functions, we estimated the effects of fiscal stimuli in a New-Keynesian framework provided by the Markov-switching dynamic stochastic general equilibrium (MSDSGE) model. We produced a set of regime-dependent results\", \"episodios\": {\"19\": \"nao\", \"23\": \"parcial\"}}\n"
+}

@@ -1,0 +1,17 @@
+{
+ "chave": "W1876856378",
+ "leitor": "gemini",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W1876856378",
+  "nivel": "2",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "growth measured in terms of employment, labor productivity and export",
+  "frase_literal": "For this purpose, we use a unique panel data set developed by the Instituto de Pesquisa Econômica Aplicada (IPEA), which includes information on both firm-level performances and access to public credit lines.",
+  "episodios": {
+   "09": "sim"
+  }
+ },
+ "bruto": "{\"chave\": \"W1876856378\", \"nivel\": \"2\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"growth measured in terms of employment, labor productivity and export\", \"frase_literal\": \"For this purpose, we use a unique panel data set developed by the Instituto de Pesquisa Econômica Aplicada (IPEA), which includes information on both firm-level performances and access to public credit lines.\", \"episodios\": {\"09\": \"sim\"}}\n"
+}

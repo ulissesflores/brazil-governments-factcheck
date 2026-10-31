@@ -1,0 +1,17 @@
+{
+ "chave": "W7150839658",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W7150839658",
+  "nivel": "1",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "per capita current expenditure and own-source revenue",
+  "frase_literal": "The number of FPM quotas assigned to each municipality, determined by population thresholds established in federal legislation, is used as an exogenous instrument for per capita transfers.",
+  "episodios": {
+   "25": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W7150839658\", \"nivel\": \"1\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"per capita current expenditure and own-source revenue\", \"frase_literal\": \"The number of FPM quotas assigned to each municipality, determined by population thresholds established in federal legislation, is used as an exogenous instrument for per capita transfers.\", \"episodios\": {\"25\": \"nao\"}}\n"
+}

@@ -1,0 +1,17 @@
+{
+ "chave": "W2243168207",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2243168207",
+  "nivel": "4",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "probable yield of the non-cumulative social contribution",
+  "frase_literal": "Specifically, it considers existing proposals concerning social contributions and the probable yield of the non-cumulative social contribution now being implemented, concluding that it would not be able to yield revenue enough to discard the payroll contribution.",
+  "episodios": {
+   "10": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W2243168207\", \"nivel\": \"4\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"probable yield of the non-cumulative social contribution\", \"frase_literal\": \"Specifically, it considers existing proposals concerning social contributions and the probable yield of the non-cumulative social contribution now being implemented, concluding that it would not be able to yield revenue enough to discard the payroll contribution.\", \"episodios\": {\"10\": \"nao\"}}\n"
+}

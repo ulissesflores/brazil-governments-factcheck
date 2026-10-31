@@ -1,0 +1,17 @@
+{
+ "chave": "W2906525128",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W2906525128",
+  "nivel": "2",
+  "direcao": "melhora",
+  "desfecho_medido": "tuberculosis treatment outcomes (cure, dropout, death)",
+  "frase_literal": "we estimated the propensity score of being a beneficiary of the BFP using a logit model. We used multinomial regression models to evaluate the effect of the BFP on tuberculosis treatment outcomes. Findings 1239 individuals were included in the study, of whom 196 (16%) were beneficiaries of the BFP and 1043 (84%) were not. After 6 months of treatment, 912 (87%) of 1043 patients in the non-BFP group and 173 (88%) of 196 patients in the BFP group were cured of tuberculosis, 103 (10%) patients in the non-BFP group and 17 (9%) patients in the BFP group had dropped out, and 25 (3%) patients in the non-BFP group and six (3%) patients in the BFP group had died. Three (<1%) of 1043 patients in the non-BFP group developed drug-resistant tuberculosis. Being a BFP beneficiary had a positive effect for cure (average effect 0·076 [95% CI 0·037 to 0·11]) and a negative effect for dropout (−0·070 [–0·105 to 0·036]) and death (−0·002 [–0·021 to 0·017]).",
+  "episodios": {
+   "04": "sim"
+  }
+ },
+ "bruto": "{\"chave\": \"W2906525128\", \"nivel\": \"2\", \"direcao\": \"melhora\", \"desfecho_medido\": \"tuberculosis treatment outcomes (cure, dropout, death)\", \"frase_literal\": \"we estimated the propensity score of being a beneficiary of the BFP using a logit model. We used multinomial regression models to evaluate the effect of the BFP on tuberculosis treatment outcomes. Findings 1239 individuals were included in the study, of whom 196 (16%) were beneficiaries of the BFP and 1043 (84%) were not. After 6 months of treatment, 912 (87%) of 1043 patients in the non-BFP group and 173 (88%) of 196 patients in the BFP group were cured of tuberculosis, 103 (10%) patients in the non-BFP group and 17 (9%) patients in the BFP group had dropped out, and 25 (3%) patients in the non-BFP group and six (3%) patients in the BFP group had died. Three (<1%) of 1043 patients in the non-BFP group developed drug-resistant tuberculosis. Being a BFP beneficiary had a positive effect for cure (average effect 0·076 [95% CI 0·037 to 0·11]) and a negative effect for dropout (−0·070 [–0·105 to 0·036]) and death (−0·002 [–0·021 to 0·017]).\", \"episodios\": {\"04\": \"sim\"}}\n"
+}

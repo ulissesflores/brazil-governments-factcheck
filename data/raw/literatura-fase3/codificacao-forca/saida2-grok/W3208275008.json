@@ -1,0 +1,17 @@
+{
+ "chave": "W3208275008",
+ "leitor": "grok",
+ "valido": true,
+ "motivo": "",
+ "resposta": {
+  "chave": "W3208275008",
+  "nivel": "I",
+  "direcao": "nao_aplicavel",
+  "desfecho_medido": "rise in debt to initial income, consumption volatility and average consumption",
+  "frase_literal": "",
+  "episodios": {
+   "23": "nao"
+  }
+ },
+ "bruto": "{\"chave\": \"W3208275008\", \"nivel\": \"I\", \"direcao\": \"nao_aplicavel\", \"desfecho_medido\": \"rise in debt to initial income, consumption volatility and average consumption\", \"frase_literal\": \"\", \"episodios\": {\"23\": \"nao\"}}\n"
+}
