@@ -1,4 +1,8 @@
-"""Causal-evidence layer (amendments 14 and 15): every number the article quotes is pinned here."""
+"""Causal-evidence layer (amendments 14 and 15): every number the code computes is pinned here.
+
+Numbers quoted from study abstracts (effect sizes inside quotations) are not computed here;
+they stay in ``data/raw/literatura-fase3`` exactly as the two readers saw them.
+"""
 
 import csv
 import hashlib
@@ -155,3 +159,99 @@ def test_amendments_14_and_15_texts_match_their_seal():
         "PROMPT-CODIFICADOR-EMENDA-14.md",
     ):
         assert hashlib.sha256((pasta / nome).read_bytes()).hexdigest() == selos[nome], nome
+
+
+def test_spending_by_term_cards_travel_monthly_average_and_primary_expenditure_totals():
+    c = P["custeio"]
+    por = c["por_mandato"]
+    assert [(r["cartoes_R$bi"], r["viagens_R$bi"], r["custeio_medio_mes_R$mi"]) for r in por] == [
+        ("0.13", "2.88", "250.2"),
+        ("0.34", "8.24", "178.9"),
+        ("0.34", "5.71", "126.0"),
+        ("0.42", "9.23", "224.4"),
+    ]
+    assert por[0]["despesa_total_R$bi"] == "2036.0"  # 2014, the only covered year of Dilma 1
+    despesa = c["despesa_primaria_por_mandato"]
+    assert [r["total_R$bi"] for r in despesa] == [
+        "1509.0",
+        "3488.0",
+        "4233.0",
+        "5968.0",
+        "7439.0",
+        "8225.0",
+        "9228.0",
+        "9007.0",
+    ]
+    assert despesa[0]["meses_cobertos"] == "24"  # FHC 1: the series starts in 1997
+
+
+def test_spending_yearly_series_and_ratios_one_by_one():
+    real = P["custeio"]["custeio_real_R$bi_por_ano"]
+    assert real == {
+        "2013": 0.128,
+        "2014": 3.003,
+        "2015": 2.002,
+        "2016": 2.305,
+        "2017": 2.025,
+        "2018": 2.256,
+        "2019": 2.025,
+        "2020": 0.89,
+        "2021": 1.13,
+        "2022": 2.0,
+        "2023": 2.769,
+        "2024": 2.795,
+        "2025": 2.786,
+        "2026": 1.301,
+    }
+    peso = {r["ano"]: r for r in _csv(CUS / "peso-por-ano.csv")}
+    assert {a: peso[a]["razao_total_pct"] for a in ("2013", "2014", "2020", "2021", "2024")} == {
+        "2013": "0.0067",  # cards only, travel not covered
+        "2014": "0.1474",
+        "2020": "0.032",
+        "2021": "0.0531",
+        "2024": "0.1145",
+    }
+    assert (peso["2013"]["meses_cobertos"], peso["2026"]["meses_cobertos"]) == ("12", "7")
+
+
+def test_per_episode_counts_quoted_by_name():
+    q1, ex = Q1["por_episodio"], EX["por_episodio"]
+    assert [q1[e] for e in ("04", "17", "08", "16", "05")] == [
+        [6, 4, 2],  # Bolsa Familia
+        [8, 1, 4],  # deforestation
+        [1, 1, 0],  # Minha Casa Minha Vida
+        [1, 1, 0],  # Emergency Aid
+        [4, 0, 0],  # minimum wage
+    ]
+    assert [ex[e] for e in ("18", "24", "28")] == [
+        [5, 0, 2],
+        [5, 0, 3],
+        [1, 0, 0],
+    ]  # Pix, BCB, spending
+    assert [q1[e] for e in ("18", "24", "28")] == [[1, 0, 0], [1, 0, 0], [0, 0, 0]]
+    assert (
+        sum(1 for e in q1 if q1[e][0] == 0) == 11
+    )  # 10 of the 27 policies plus the spending episode
+
+
+def test_directions_of_every_study_in_each_layer():
+    def conta(arquivo):
+        linhas = _csv(LIT / "codificacao-forca" / arquivo)
+        cont: dict[str, int] = {}
+        for r in linhas:
+            cont[r["direcao"]] = cont.get(r["direcao"], 0) + 1
+        return len(linhas), cont
+
+    assert conta("codificado.csv") == (
+        43,
+        {"nao_aplicavel": 21, "melhora": 9, "discordante": 9, "misto": 3, "piora": 1},
+    )
+    assert conta("codificado-camada2.csv") == (
+        24,
+        {"nao_aplicavel": 15, "discordante": 6, "piora": 2, "melhora": 1},
+    )
+    assert conta("codificado-camada3.csv") == (
+        11,
+        {"nao_aplicavel": 5, "melhora": 2, "piora": 1, "nulo": 1, "misto": 1, "discordante": 1},
+    )
+    assert EX["direcao_dos_que_medem"] == {"melhora": 2, "piora": 1, "misto": 1, "nulo": 1}

@@ -1,6 +1,6 @@
 {
   "algorithm": "sha256-chain",
-  "chain_hash": "1eaaff92a26361323d8d40f07500c0335fbb0db303f985a715b41556a05005b4",
+  "chain_hash": "e044d2a0c4ac368eaa9a3b987a855710bfa0d6cc0ca29af10aff1aceb0a6337f",
   "files": [
     {
       "path": "REPRODUCIBILITY.md",
@@ -10172,7 +10172,7 @@
     },
     {
       "path": "tests/test_pesquisa_causal.py",
-      "sha256": "cb5e114841a68674b77d10d674cf7dbc6421eb898fc7b2a4bf129f5e36c509ce"
+      "sha256": "ae0147930b6aff0e8f29e1844d228933106c6be045cab1c07863218c9deb2e14"
     },
     {
       "path": "tests/test_pesquisa_causal_figuras.py",

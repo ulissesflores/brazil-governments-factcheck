@@ -1,6 +1,6 @@
 # Hash chain
 
-chain_hash: `1eaaff92a26361323d8d40f07500c0335fbb0db303f985a715b41556a05005b4`
+chain_hash: `e044d2a0c4ac368eaa9a3b987a855710bfa0d6cc0ca29af10aff1aceb0a6337f`
 
 | file | sha256 |
 |---|---|
@@ -2546,7 +2546,7 @@ chain_hash: `1eaaff92a26361323d8d40f07500c0335fbb0db303f985a715b41556a05005b4`
 | `tests/test_mandatos.py` | `798a2c3c6a39b644b4a3481cb006d220033d5c099e0f7addba7f25436dc25b87` |
 | `tests/test_mundo.py` | `5a0f97137494caa92c0b208b477ba096497aadff69d80034af8d84212ec3b338` |
 | `tests/test_numeros_publicados.py` | `fb51ab1a64da0b53b6d505a0fbfb8c89d0b0e28c4ece72900954f62ab8326de7` |
-| `tests/test_pesquisa_causal.py` | `cb5e114841a68674b77d10d674cf7dbc6421eb898fc7b2a4bf129f5e36c509ce` |
+| `tests/test_pesquisa_causal.py` | `ae0147930b6aff0e8f29e1844d228933106c6be045cab1c07863218c9deb2e14` |
 | `tests/test_pesquisa_causal_figuras.py` | `7c36c142f5a235b0d7247705997c214d843c694ac5f6231e746dd1fec465561e` |
 | `tests/test_references.py` | `d645d747cb63bbcb94588d435bb1918db63c614adcd40acd817289f932044bf7` |
 | `tests/test_terminal.py` | `0f4a5e97b2a21eee481dd970c0775091bd6969c7c4b24e9a5af24d1126a3edcb` |
