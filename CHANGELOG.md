@@ -15,6 +15,7 @@ Planned as 1.1.0 (the version DOI is assigned by Zenodo at the release).
 
 ### Changed
 * Tests of the causal layer now pin, one by one, the spending numbers per term and per year, the per-episode counts the article names and the direction totals of each layer (found missing by two independent reviewers before release).
+* Figure labels of the spending article round half up from the published three-decimal value (2.795 prints 2.80, 2.025 prints 2.03); a binary float had printed 2.79 and 2.02. The IPCA is credited to IBGE, read through Central Bank series 433.
 * `scripts/prune_evidence.py` no longer drops our own amendment texts, reader prompts and `resultado/` reports (the previous rule would have deleted `PREREGISTRATION-EMENDA-*.md`).
 
 ## [1.0.1] - 2026-10-28

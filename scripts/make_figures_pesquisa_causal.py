@@ -27,6 +27,7 @@ import math
 import re
 import sys
 from collections import Counter, defaultdict
+from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -201,7 +202,9 @@ def contraste(a, b) -> float:
 
 
 def vmed(x: float, casas: int = 2) -> str:
-    return f"{x:.{casas}f}".replace(".", T["dec"])
+    # meio para cima sobre o valor publicado (f"{2.795:.2f}" daria 2,79 por causa do ponto flutuante)
+    q = Decimal(repr(x)).quantize(Decimal(1).scaleb(-casas), rounding=ROUND_HALF_UP)
+    return f"{q:.{casas}f}".replace(".", T["dec"])
 
 
 # ------------------------------------------------------------------------------------ tela

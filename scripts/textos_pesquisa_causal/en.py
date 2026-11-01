@@ -133,5 +133,5 @@ T = {
     "f6_leg1": "operating cost of the year",
     "f6_leg2": "extremes among full years: 2014 and 2020",
     "f6_leg3": "incomplete year",
-    "f6_proc": "Portal da Transparência (cards and travel); National Treasury (primary spending); Central Bank IPCA, series 433.",
+    "f6_proc": "Portal da Transparência (cards and travel); National Treasury (primary spending); IPCA (IBGE), Central Bank series 433.",
 }

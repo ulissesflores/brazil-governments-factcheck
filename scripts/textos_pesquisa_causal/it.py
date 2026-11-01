@@ -131,5 +131,5 @@ T = {
     "f6_leg1": "costo dell'anno",
     "f6_leg2": "estremi tra gli anni completi: 2014 e 2020",
     "f6_leg3": "anno incompleto",
-    "f6_proc": "Portal da Transparência (carte e viaggi); Tesoro Nazionale (spesa primaria); IPCA della Banca Centrale, serie 433.",
+    "f6_proc": "Portal da Transparência (carte e viaggi); Tesoro Nazionale (spesa primaria); IPCA (IBGE), serie 433 della Banca Centrale.",
 }

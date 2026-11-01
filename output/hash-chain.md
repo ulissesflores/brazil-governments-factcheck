@@ -1,6 +1,6 @@
 # Hash chain
 
-chain_hash: `e044d2a0c4ac368eaa9a3b987a855710bfa0d6cc0ca29af10aff1aceb0a6337f`
+chain_hash: `4c09527d447fb22228fa6f36dcc1934cb748acd71315940877d4b41be8bddef1`
 
 | file | sha256 |
 |---|---|
@@ -2531,7 +2531,7 @@ chain_hash: `e044d2a0c4ac368eaa9a3b987a855710bfa0d6cc0ca29af10aff1aceb0a6337f`
 | `scripts/build_page.py` | `d679574f1f56fc1dedd6b8da856094375b002839e280aaae48e562f0cf84e77b` |
 | `scripts/make_docs.py` | `4cfae9b1dc0496ef339fb677e9b62506570ba284b2ea58e99f8e89c2677511da` |
 | `scripts/make_figures.py` | `ccb4eaac9943776ad1326e79815fcec3b0461cfbf33479ddd0fc7a03866874cb` |
-| `scripts/make_figures_pesquisa_causal.py` | `dfde594a0f3f774786bbd07197b69b4e1504ee547cbba7568801b59524da5a43` |
+| `scripts/make_figures_pesquisa_causal.py` | `0d8616a32de788d9ad5b052b6d21279769f91409b86692ae6d5d18ae76ef5fa9` |
 | `scripts/prune_evidence.py` | `3bf2197b2cee7c8f85eab1c9814472204a68cdc9365caf58b00b6268660f3c15` |
 | `tests/test_auditoria.py` | `7e344a8a26cbc4df8e674a831777fae10cb62cc8b29fa9bdf4876073147376c9` |
 | `tests/test_chain.py` | `435fb78d0f2c155077706256a393654be550cbba49fbbcf3ac325f37d2ae3c4f` |
