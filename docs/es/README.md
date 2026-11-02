@@ -10,7 +10,7 @@
 ![tests](https://img.shields.io/badge/tests-137_passing-success)
 ![reproducible](https://img.shields.io/badge/reproducible-SHA--256_chain-success)
 
-[English](README.md) · [Português](README.pt-BR.md) · [Español](README.es.md) · [Italiano](README.it.md) · [עברית](README.he.md)
+[English](../../README.md) · [Português](../pt-BR/README.md) · [Español](../es/README.md) · [Italiano](../it/README.md) · [עברית](../he/README.md)
 
 </div>
 
@@ -59,7 +59,7 @@ La Vía 1 no necesita red: reconstruye la capa curada y los resultados a partir 
 
 El infográfico rehecho (cada número se lee de `output/results.json` y queda fijado por una prueba):
 
-![Placar](output/figures/placar.es.svg)
+![Placar](../../output/figures/placar.es.svg)
 
 Cada celda muestra arriba el número impreso y abajo el número reproducido, con una marca de veredicto que nunca depende solo del color.
 
@@ -107,7 +107,7 @@ Carlos Ulisses Flores. ORCID [0000-0002-6034-7765](https://orcid.org/0000-0002-6
 
 ## Cita
 
-Cite el concept DOI 10.5281/zenodo.23604103 (resuelve siempre a la versión más reciente); una ejecución concreta se cita por su DOI de versión, mostrado en el registro de Zenodo de cada release. Versiones: 1.1.0 (capa de evidencia causal, enmiendas 14 y 15) DOI de versión asignado por Zenodo en el release; 1.0.1 (fe de erratas de la deuda externa neta, ronda 11, enmiendas 12 y 13) DOI de versión 10.5281/zenodo.23748065; 1.0.0 DOI de versión 10.5281/zenodo.23604137. Metadatos: `CITATION.cff`, `codemeta.json`.
+Cite el concept DOI 10.5281/zenodo.23604103 (resuelve siempre a la versión más reciente); una ejecución concreta se cita por su DOI de versión, mostrado en el registro de Zenodo de cada release. Versiones: 1.1.0 (capa de evidencia causal, enmiendas 14 y 15) DOI de versión 10.5281/zenodo.23874109; 1.0.1 (fe de erratas de la deuda externa neta, ronda 11, enmiendas 12 y 13) DOI de versión 10.5281/zenodo.23748065; 1.0.0 DOI de versión 10.5281/zenodo.23604137. Metadatos: `CITATION.cff`, `codemeta.json`.
 
 ```bibtex
 @misc{flores2026raiox,

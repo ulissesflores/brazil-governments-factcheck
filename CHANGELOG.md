@@ -2,9 +2,13 @@
 
 Format: Keep a Changelog; versioning: SemVer. 1.0.0 is the first release and the one that mints the DOI (concept DOI added at the final tag).
 
-## [Unreleased]
+## [1.1.0] - 2026-11-01
 
-Planned as 1.1.0 (the version DOI is assigned by Zenodo at the release).
+Concept DOI 10.5281/zenodo.23604103 (unchanged); version DOI 10.5281/zenodo.23874109 (minted by the v1.1.0-rc1 release; the final tag carries it in the files).
+
+### Changed (layout, after rc1)
+* The four translated READMEs moved from the root to `docs/<lang>/README.md`, next to each language's `METHODOLOGY.md`; the root keeps a single `README.md`. The templates that render them moved from `docs-src/` to `scripts/docs-src/`.
+* The SIL Open Font License 1.1 texts of the two bundled fonts (Fahkwang, Noto Sans Hebrew) are now in `LICENSES/` and named in `NOTICE`.
 
 ### Added
 * **Causal-evidence layer (amendments 14 and 15, 2026-10-29/30).** For each of 27 policy episodes (plus the spending-discipline calculation as episode 28), what the literature measured causally: strength of identification in four levels, whether the study measures the episode's policy, and the direction it reports. Three layers never summed: 43 peer-reviewed Q1 studies, 24 working papers and 11 post-hoc exploratory ones. Two readers (Grok and Gemini) coded each study under a prompt sealed before any abstract was read; agreement is reported with Cohen's kappa and the tie-breaks were written beforehand. Result in the journal layer: 10 episodes without a study, 10 with a study that does not measure the policy, 7 with at least one that does (4 without caveat). New: `code/govfc/causal.py`, `output/pesquisa-causal.json`, `tests/test_pesquisa_causal.py` (every number the code computes is an assertion; effect sizes quoted from abstracts are not computed), collections `literatura-fase3/{codificacao-forca,camada2,alavancas,tabela-final}` and `custeio-fase3`.

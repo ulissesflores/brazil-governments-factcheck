@@ -1,6 +1,6 @@
 # Hash chain
 
-chain_hash: `4c09527d447fb22228fa6f36dcc1934cb748acd71315940877d4b41be8bddef1`
+chain_hash: `c23484478cd818e330b9ec8a59aa4a085e517dddfa176dc0c56f1a5de87a0304`
 
 | file | sha256 |
 |---|---|
@@ -2512,9 +2512,13 @@ chain_hash: `4c09527d447fb22228fa6f36dcc1934cb748acd71315940877d4b41be8bddef1`
 | `data/raw/vdem-fase2/series/vdem_brasil_v16.csv` | `eaf79715abaf5aefee7dadf1c00f715e4dcde29d1e8f4b5edc80c1fbd3f863c5` |
 | `docs/en/METHODOLOGY.md` | `72a60fb7465515baf0ffee448ca4f2ff10cf621a2b226855960329f519279f32` |
 | `docs/es/METHODOLOGY.md` | `300a84016112ed65ef2f4b29556e9d5b4367360d8c1a1228c63a802bfbeebf46` |
+| `docs/es/README.md` | `1a7fc0a15d1ccfad3e28bc59b2d830bc217d23422f772a4ffd0fa7b7b92b09aa` |
 | `docs/he/METHODOLOGY.md` | `58eafc18eafe0ca01c149ca8a156709eb3f4469959995e11a72933b90a508b54` |
+| `docs/he/README.md` | `186caf72a136cd51d23a45e1a05458631300c27894bd43bc13152133af4361f0` |
 | `docs/it/METHODOLOGY.md` | `f2614f11926e763bdc6b88fe74edc9777c14b3f701c96b588dab085382b56627` |
+| `docs/it/README.md` | `0ee257922d7cf88280a754dbb56699c88989f89140fb975ff7d9097e5637ac93` |
 | `docs/pt-BR/METHODOLOGY.md` | `a5b200a22b1f32f467e64445e16ab48ea8d03fe694f2d3341db1e2da472722fc` |
+| `docs/pt-BR/README.md` | `087590dd133468fe206118960d1907849087f3d6f3a33e365b22b90b03752777` |
 | `docs/references-q1.bib` | `57491dab72800d40e5725440f135c14d8322eb4da42c9b2587e428ef1b0174e2` |
 | `docs/references.bib` | `558ded10ca7749427d5e02bce6a15cda81b6beff9399ad2fe1c30627667b5870` |
 | `make_provenance.py` | `7407e1d1c74a945dbaa5de93aa9af970652d5c44914bb99dc3d392207dc8b6f7` |
@@ -2529,7 +2533,7 @@ chain_hash: `4c09527d447fb22228fa6f36dcc1934cb748acd71315940877d4b41be8bddef1`
 | `output/terminal.json` | `4c00cd691555c00c3df618d75449a4f831622f0664563f001e28326ea2404890` |
 | `run_all.py` | `10e1340a94841236740d4a6bc0308240d1e8862c993e3f4a05b2db0886493326` |
 | `scripts/build_page.py` | `d679574f1f56fc1dedd6b8da856094375b002839e280aaae48e562f0cf84e77b` |
-| `scripts/make_docs.py` | `4cfae9b1dc0496ef339fb677e9b62506570ba284b2ea58e99f8e89c2677511da` |
+| `scripts/make_docs.py` | `7c374b23ed4c26ab699dfc5d850ba32bd8f5482fe308d253ae0d212eb545b6b2` |
 | `scripts/make_figures.py` | `ccb4eaac9943776ad1326e79815fcec3b0461cfbf33479ddd0fc7a03866874cb` |
 | `scripts/make_figures_pesquisa_causal.py` | `0d8616a32de788d9ad5b052b6d21279769f91409b86692ae6d5d18ae76ef5fa9` |
 | `scripts/prune_evidence.py` | `3bf2197b2cee7c8f85eab1c9814472204a68cdc9365caf58b00b6268660f3c15` |
@@ -2537,7 +2541,7 @@ chain_hash: `4c09527d447fb22228fa6f36dcc1934cb748acd71315940877d4b41be8bddef1`
 | `tests/test_chain.py` | `435fb78d0f2c155077706256a393654be550cbba49fbbcf3ac325f37d2ae3c4f` |
 | `tests/test_curate.py` | `9a78eba58c2c086e098e28bddd6f3d5f10a5ec47cc29c8f2fcfff02759c59249` |
 | `tests/test_dinamica.py` | `7ee6210f61478d8d93a25ed178ceff404a344d6966f92f615bbe2843ba566016` |
-| `tests/test_docs.py` | `7b435bee66dee259b8fb651d0aacfc0d8b9d97f13fdbfaacbb2713d028910b94` |
+| `tests/test_docs.py` | `0f1610dcb0ce740a8051eeb05dfddc6f9383f0da885bf675581228359deb2131` |
 | `tests/test_estado.py` | `5db1f323e8fc69d90a196db931df8003b3381568b35278fe0d3849dd9826370a` |
 | `tests/test_externo.py` | `d594e34de145062262b45e444a564ca3660b51311c7c7f2798323711af2dfece` |
 | `tests/test_figures.py` | `5ef516f7db95e7f3a3498e3a01c5fc63dac6eb230fa703ab4f323797625d0382` |

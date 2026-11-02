@@ -1,6 +1,6 @@
 {
   "algorithm": "sha256-chain",
-  "chain_hash": "4c09527d447fb22228fa6f36dcc1934cb748acd71315940877d4b41be8bddef1",
+  "chain_hash": "c23484478cd818e330b9ec8a59aa4a085e517dddfa176dc0c56f1a5de87a0304",
   "files": [
     {
       "path": "REPRODUCIBILITY.md",
@@ -10035,16 +10035,32 @@
       "sha256": "300a84016112ed65ef2f4b29556e9d5b4367360d8c1a1228c63a802bfbeebf46"
     },
     {
+      "path": "docs/es/README.md",
+      "sha256": "1a7fc0a15d1ccfad3e28bc59b2d830bc217d23422f772a4ffd0fa7b7b92b09aa"
+    },
+    {
       "path": "docs/he/METHODOLOGY.md",
       "sha256": "58eafc18eafe0ca01c149ca8a156709eb3f4469959995e11a72933b90a508b54"
+    },
+    {
+      "path": "docs/he/README.md",
+      "sha256": "186caf72a136cd51d23a45e1a05458631300c27894bd43bc13152133af4361f0"
     },
     {
       "path": "docs/it/METHODOLOGY.md",
       "sha256": "f2614f11926e763bdc6b88fe74edc9777c14b3f701c96b588dab085382b56627"
     },
     {
+      "path": "docs/it/README.md",
+      "sha256": "0ee257922d7cf88280a754dbb56699c88989f89140fb975ff7d9097e5637ac93"
+    },
+    {
       "path": "docs/pt-BR/METHODOLOGY.md",
       "sha256": "a5b200a22b1f32f467e64445e16ab48ea8d03fe694f2d3341db1e2da472722fc"
+    },
+    {
+      "path": "docs/pt-BR/README.md",
+      "sha256": "087590dd133468fe206118960d1907849087f3d6f3a33e365b22b90b03752777"
     },
     {
       "path": "docs/references-q1.bib",
@@ -10104,7 +10120,7 @@
     },
     {
       "path": "scripts/make_docs.py",
-      "sha256": "4cfae9b1dc0496ef339fb677e9b62506570ba284b2ea58e99f8e89c2677511da"
+      "sha256": "7c374b23ed4c26ab699dfc5d850ba32bd8f5482fe308d253ae0d212eb545b6b2"
     },
     {
       "path": "scripts/make_figures.py",
@@ -10136,7 +10152,7 @@
     },
     {
       "path": "tests/test_docs.py",
-      "sha256": "7b435bee66dee259b8fb651d0aacfc0d8b9d97f13fdbfaacbb2713d028910b94"
+      "sha256": "0f1610dcb0ce740a8051eeb05dfddc6f9383f0da885bf675581228359deb2131"
     },
     {
       "path": "tests/test_estado.py",

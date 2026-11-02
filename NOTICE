@@ -3,6 +3,7 @@ Copyright 2026 Carlos Ulisses Flores
 
 Licences:
 - Code (code/, scripts/, run_all.py, make_provenance.py, tests/, data/raw/*/recalcula.py and similar derivation scripts): Apache-2.0 (LICENSES/Apache-2.0.txt; copy in LICENSE).
-- Documentation (README*.md, docs/, REPRODUCIBILITY.md, ROADMAP.md, CHANGELOG.md), curated data (data/curated/), derived series and figures: CC BY 4.0 (LICENSES/CC-BY-4.0.txt).
+- Documentation (README.md, docs/, REPRODUCIBILITY.md, ROADMAP.md, CHANGELOG.md), curated data (data/curated/), derived series and figures: CC BY 4.0 (LICENSES/CC-BY-4.0.txt).
+- Fonts (assets/fonts/, used only to draw the figures): Fahkwang (Copyright 2018 The Fahkwang Project Authors) and Noto Sans Hebrew (Copyright 2022 The Noto Project Authors), both under the SIL Open Font License 1.1, unmodified (LICENSES/OFL-1.1-Fahkwang.txt, LICENSES/OFL-1.1-NotoSansHebrew.txt). The fonts are not sold on their own and keep their own licence, not the repository's.
 
 Third-party material. The raw files under data/raw come from public statistical bodies (IBGE, Banco Central do Brasil, Ipea, World Bank, INPE, Ministry of Health, WHO and UNICEF, V-Dem, FAO, UN) and are redistributed only where the source licence allows it; each file is recorded with its URL, its sha256 and the date of download in the manifest of its folder, and the source remains the author of its numbers. Large documents (PDF, ZIP, spreadsheets, news pages) are not redistributed: only their URL and hash are kept (see REPRODUCIBILITY.md). The original infographic image is reproduced as evidence of what was checked; it is not an assertion of the author of this repository.

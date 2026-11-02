@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the documentation templates (``docs-src/<lang>/*.tmpl``) with numbers from the results.
+"""Render the documentation templates (``scripts/docs-src/<lang>/*.tmpl``) from the results.
 
 Every number in the prose is a ``{{token}}`` filled from ``output/results.json`` and
 ``data/curated/mandatos.csv``, so the five languages cannot disagree and a stale number cannot
@@ -19,7 +19,7 @@ from govfc.i18n import DECIMAL, LINGUAS  # noqa: E402
 from govfc.mandatos import cobertura  # noqa: E402
 
 DESTINO = {
-    "README.md.tmpl": lambda lang: "README.md" if lang == "en" else f"README.{lang}.md",
+    "README.md.tmpl": lambda lang: "README.md" if lang == "en" else f"docs/{lang}/README.md",
     "METHODOLOGY.md.tmpl": lambda lang: f"docs/{lang}/METHODOLOGY.md",
 }
 
@@ -197,10 +197,10 @@ def renderizar(texto, mapa):
 
 
 def main():
-    """Render every template found under ``docs-src``; return 0."""
+    """Render every template found under ``scripts/docs-src``; return 0."""
     for lang in LINGUAS:
         mapa = tokens(lang)
-        pasta = RAIZ / "docs-src" / lang
+        pasta = RAIZ / "scripts" / "docs-src" / lang
         for nome, destino in DESTINO.items():
             fonte = pasta / nome
             if fonte.exists():

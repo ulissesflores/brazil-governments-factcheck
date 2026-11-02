@@ -21,7 +21,7 @@ NUM = re.compile(r"\d+(?:[.,]\d+)?")
 
 
 def ler(lang, nome):
-    return (RAIZ / "docs-src" / lang / nome).read_text(encoding="utf-8")
+    return (RAIZ / "scripts" / "docs-src" / lang / nome).read_text(encoding="utf-8")
 
 
 def numeros(texto):
@@ -58,5 +58,6 @@ def test_every_readme_keeps_the_callouts_and_the_language_bar(lang):
     tr, en = ler(lang, "README.md.tmpl"), ler("en", "README.md.tmpl")
     assert tr.count("> [!IMPORTANT]") == en.count("> [!IMPORTANT]") == 1
     assert tr.count("> [!NOTE]") == en.count("> [!NOTE]") == 1
-    for alvo in ("README.md", "README.pt-BR.md", "README.es.md", "README.it.md", "README.he.md"):
-        assert f"({alvo})" in tr
+    assert "(../../README.md)" in tr
+    for outra in ("pt-BR", "es", "it", "he"):
+        assert f"(../{outra}/README.md)" in tr
