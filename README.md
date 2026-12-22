@@ -1,31 +1,42 @@
 <div align="center">
 
-# Brazil X-Ray by Government
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-en-dark.svg">
+  <img alt="Brazil X-Ray by Government: about half of the numbers on a viral infographic do not reproduce from public data under one rule fixed in code, and about a third of the months since 1964 are left out." src="assets/brand/banner-en-light.svg">
+</picture>
 
-**57 numbers from a viral infographic about eight Brazilian governments, checked one by one against public data under a rule fixed in code; then the X-ray of what it left out: 103 hash-chained series since 1964, a pre-registered index of living conditions and the peer-reviewed literature on each episode. No score of merit.**
+**57 numbers from a viral infographic with eight columns of Brazilian governments, checked one by one against public data under a rule fixed in code; then the X-ray of what it left out: 103 hash-chained indicators, each over the years its source covers, a pre-registered index of living conditions and the peer-reviewed studies that a sealed search protocol found on each episode. No score of merit.**
+
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Italiano](README.it.md) · [עברית](README.he.md)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23604103.svg)](https://doi.org/10.5281/zenodo.23604103)
 ![license: Apache-2.0 + CC BY 4.0](https://img.shields.io/badge/license-Apache--2.0%20%2B%20CC%20BY%204.0-blue)
 ![python](https://img.shields.io/badge/python-3.11%20%7C%203.12-informational)
-![tests](https://img.shields.io/badge/tests-137_passing-success)
+![tests](https://img.shields.io/badge/tests-137_test_functions-success)
 ![reproducible](https://img.shields.io/badge/reproducible-SHA--256_chain-success)
-
-[English](README.md) · [Português](docs/pt-BR/README.md) · [Español](docs/es/README.md) · [Italiano](docs/it/README.md) · [עברית](docs/he/README.md)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18568/badge)](https://www.bestpractices.dev/projects/18568)
 
 </div>
 
 > [!IMPORTANT]
-> **Finding.** The infographic prints 57 numbers. Under one verdict rule fixed in code, 2 reproduce exactly from public data, 19 approximate, 29 do not reproduce and 7 have no official series to check. It also leaves out 34.3% of the months between 1964 and 2026 (257.6 of 750.1): five governments.
-> This repository does not rank governments and does not say whom the omissions favour. Intent cannot be measured from data.
+> **Finding.** The infographic prints 57 numbers. Under one verdict rule fixed in code, 2 reproduce at the printed precision from public data, 19 approximate, 29 do not reproduce and 7 have no series or observation for the printed window or year. It also leaves out 34.3% of the months between 1964 and 2026 (257.6 of 750.1): five governments.
+> This repository does not score the merit of any government and does not say whom the omissions favour. Intent cannot be measured from data.
 
 > [!NOTE]
 > Hebrew is a machine translation with no human review of right-to-left rendering.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/cards-en-dark.svg">
+  <img alt="Four finding cards: the printed numbers that do not reproduce, the ones that reproduce at the printed precision, the share of months of the terms of office that the infographic leaves out, and the policy episodes with no top-quartile study." src="assets/brand/cards-en-light.svg">
+</picture>
+
+**Paper and record.** The full method is written in [`docs/en/METHODOLOGY.md`](docs/en/METHODOLOGY.md), also in Portuguese, Spanish, Italian and Hebrew (`docs/<lang>/METHODOLOGY.md`); the citable record is the [Zenodo deposit](https://doi.org/10.5281/zenodo.23604103). There is no separate article PDF in this repository.
+
 ## What this contributes
 
 1. **A verdict rule fixed in code** (`code/govfc/verdict.py`) applied to every number of the infographic, with the primary specification declared per indicator and every alternative tried reported as sensitivity.
-2. **Data with a hash chain from the moment of download.** Every file is recorded in an append-only `manifest.jsonl` where each line carries the hash of the previous one; the whole repository is then sealed with one SHA-256 `chain_hash`.
-3. **A catalogue of method and rule breaks** (229 entries) with the reason each source gives, the effect measured where two methods overlap, and which infographic cells cross each break; plus a curated layer of 26,490 observations in 279 indicators, with the source edition (vintage) on every row.
+2. **Data with a hash chain from the moment of download.** Every file is recorded in an append-only `manifest.jsonl` where each line carries the hash of the previous one; the code, tests, data, documentation and results listed in `output/provenance.json` are then sealed with one SHA-256 `chain_hash`.
+3. **A catalogue of method and rule breaks** (229 entries) with the reason each source gives (or an explicit flag where it gives none), the effect measured where two methods overlap, and which infographic cells cross each break; plus a curated layer of 279 indicators whose national series hold 26,490 observations in `data/curated/observations.csv` (state-level education rows are kept in a second file), with the source edition (vintage) on every row.
 
 ## At a glance
 
@@ -34,13 +45,17 @@
 | Numbers printed on the infographic | 57 |
 | Reproduce / approximate / do not reproduce / unverified | 2 / 19 / 29 / 7 |
 | Months of 1964-2026 the infographic omits | 257.6 of 750.1 (34.3%) |
-| Curated observations / indicators / method breaks | 26,490 / 279 / 229 |
+| Observations in `observations.csv` / indicators / method breaks | 26,490 / 279 / 229 |
 | Index items / terminal indicators / Q1 studies in the literature layer | 39 / 103 / 43 |
 | Dated amendments to the pre-registration | 15 |
-| Policy episodes: no Q1 study / a study that does not measure the policy / at least one that does | 10 / 10 / 7 |
-| Runtime dependencies | none (Python standard library, 3.11+) |
+| Policy episodes: no Q1 study / only studies that do not measure the policy / at least one that does | 10 / 10 / 7 |
+| Runtime dependencies | none (Python standard library, 3.11+); the test step needs pytest and Pillow |
+
+Months are days divided by the mean month; the short Military Junta is counted inside the column of the two presidents around it.
 
 ## Quick start
+
+The test step of `run_all.py` needs pytest and Pillow: run `pip install -r requirements.txt` first, in a virtual environment. Without them the run ends with `run_all: FAILED` at the test step. Replace `<repository-url>` with `https://github.com/ulissesflores/brazil-governments-factcheck`.
 
 ```bash
 git clone <repository-url> && cd <repository>
@@ -53,25 +68,37 @@ Expected output ends with:
 run_all: OK [Track 1 (sealed series, no network)]
 ```
 
-Track 1 needs no network: it rebuilds the curated layer and the results from the sealed series, runs the tests, and verifies the seal and every acquisition chain. Track 2 (`python3 run_all.py --full`) first downloads again the large third-party files that are kept as hash plus URL only, and re-runs the derivation scripts. See `REPRODUCIBILITY.md`.
+Track 1 needs no network: it rebuilds the curated layer and the results from the sealed series, runs the tests, and verifies the seal and every acquisition chain. Track 2 (`python3 run_all.py --full`) first downloads again the large third-party files of the top-level collections that are kept as hash plus URL only, and re-runs the derivation scripts of the economy and social collections (nested collections are checked by hash only). See `REPRODUCIBILITY.md`.
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/demo/verify-dark.gif">
+  <img alt="Terminal recording: the provenance check recomputes the repository seal and every acquisition chain, then the tests that lock the README numbers pass." src="assets/demo/verify-light.gif">
+</picture>
+</p>
 
 ## Results
 
-The redone infographic (every number is read from `output/results.json` and pinned by a test):
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/chart-en-dark.svg">
+  <img alt="Bar chart of the printed numbers by verdict: the largest bar is the numbers that do not reproduce, the smallest the ones that reproduce at the printed precision." src="assets/brand/chart-en-light.svg">
+</picture>
 
-![Placar](output/figures/placar.en.svg)
+The redone infographic (every number is read from `output/results.json`; `tests/test_figures.py` checks the printed labels):
 
-Each cell shows the printed number above and the reproduced number below, with a verdict mark that never relies on colour alone.
+![Verdict scoreboard: the printed numbers and the reproduced ones, cell by cell](output/figures/placar.en.svg)
+
+Each cell shows the printed number above and the reproduced number below, with a verdict mark that never relies on colour alone; a dash stands where no reproduction was possible.
 
 ## Beyond the infographic: the layers added
 
-Everything below was pre-registered and sealed in the hash chain before being computed (15 dated amendments, never rewritten, in `data/raw/preregistro/`); the rules are in `docs/en/METHODOLOGY.md`, sections 11 to 16.
+Each layer below was specified in a dated amendment and sealed in the hash chain before its numbers were computed (15 dated amendments, never rewritten, in `data/raw/preregistro/`); the amendments themselves record the points where a choice followed a look at the data. The rules of the first four layers are in `docs/en/METHODOLOGY.md`, sections 11 to 16; those of the causal-evidence layer are in its amendments.
 
-1. **A composite index of living conditions** (39 items in 13 areas, `output/indice.json`): every item enters only with a reading direction established in a quartile-1 article, scored against frozen goalposts 1995-2024, with equal declared weights, published scenarios and 10,000 weight draws. It describes conditions during each term; it does not rank merit.
-2. **A terminal of 103 indicators in 19 domains** (`output/terminal.json`, page `output/raio-x.html`), one homogeneous base per cell, two bases drawn as two lines and never spliced, and a reading by term in three separate layers: the index, Brazil minus Latin America on the same source, and the "start -> end" grid.
+1. **A composite index of living conditions** (39 items in 13 areas, `output/indice.json`): every item enters with a reading direction established in a quartile-1 article, except four economic premises declared by the author, scored against frozen goalposts 1995-2024, with equal declared weights, published scenarios and 10,000 weight draws. It describes conditions during each term; it does not rank merit.
+2. **A terminal of 103 indicators in 19 domains** (`output/terminal.json`, page `output/raio-x.html`), one homogeneous base per cell, two bases drawn as two lines and never spliced (the derived income-based lines use the newest comparable survey of each year), and a reading by term in three separate layers: the index, Brazil minus Latin America on the same source, and the "start -> end" grid.
 3. **A literature layer** (27 episodes, 5 published rounds, 43 studies, `output/literatura.json`): what peer-reviewed quartile-1 studies with a named identification design measured about each episode, found by a search protocol sealed before searching, every returned work listed with its reason for exclusion, no score and no verdict.
-4. **External debt and the cost of public debt** (`data/raw/externo-fase3/`): the Central Bank's two concepts of gross external debt shown apart, its discontinued net-debt ratio shown as published and never extended, and the nominal interest and nominal result of the public sector; no 2026 net figure is computed because the official indicator no longer exists.
-5. **A causal-evidence layer** (`output/pesquisa-causal.json`, amendments 14 and 15): for each of 27 policy episodes, what the literature measured causally, how strong the identification is (four levels), whether the study measures the episode's policy and in which direction. Three layers, never summed: peer-reviewed Q1 journals (43 studies), working papers (24) and a post-hoc exploratory search (11). A map of who had the power to decide, by the norm (124 lines of act or norm, each with a primary source), and the weight of cards and travel in primary expenditure per term. In the journal layer 10 episodes have no study, 10 have a study that does not measure the policy and 7 have at least one that does (4 without caveat). Two readers (Grok and Gemini) coded each study and agreement is reported with Cohen's kappa. It measures no competence and ranks no government.
+4. **External debt and the cost of public debt** (`data/raw/externo-fase3/`): the Central Bank's two concepts of gross external debt shown apart, its discontinued net-debt ratio shown as published and never extended, and the nominal interest and nominal result of the public sector; no 2026 value of the discontinued net-debt ratio is extrapolated (the net-debt levels that the Central Bank still publishes are kept apart).
+5. **A causal-evidence layer** (`output/pesquisa-causal.json`, amendments 14 and 15): for each of 27 policy episodes, what the literature measured causally, how strong the identification is (four levels), whether the study measures the episode's policy and in which direction. Three layers, never summed: peer-reviewed Q1 journals (43 studies), working papers (24) and a post-hoc exploratory search (11). A map of who had the power to decide, by the norm (124 lines of act or norm, each with a primary source or marked as having none), and the weight of cards and travel in primary expenditure per term. In the journal layer 10 episodes have no eligible study found, 10 have only studies that do not measure the policy and 7 have at least one that does (4 without caveat). Two readers (Grok and Gemini) coded each study and agreement is reported with Cohen's kappa. It measures no competence and ranks no government.
 
 ## What is and is not claimed
 
@@ -80,6 +107,8 @@ Everything below was pre-registered and sealed in the hash chain before being co
 | Each printed number was compared with public data under a rule fixed in code | That any government is better or worse | The original image and the capture of the X post |
 | Sources, editions and method breaks are recorded and hashed | That the infographic was made to favour anyone | Third-party pages that changed after collection (recorded by hash) |
 | Alternatives tried are listed next to the primary specification | That the verdicts are a pre-registered test: the specifications were fixed after an exploratory pass | Live URLs that now serve a newer version |
+
+Where the printed label and the public series differ in geography or definition (unemployment is printed for metropolitan regions, and the series used after the change of survey is national), the note of the verdict names the series used.
 
 ## Integrity
 
@@ -101,7 +130,18 @@ docs/<lang>/       methodology in five languages
 tests/             published numbers are test assertions
 ```
 
+Also in the tree: `assets/brand/` (the README art, drawn by `make_brand.py` from the sealed outputs), `assets/demo/` (the terminal recordings) and `tests_readme/` (the test that locks the numbers of the README art and of the five README files).
+
+## Contributing
+
+A verdict, a source edition or a method break that looks wrong is welcome as an issue; the templates ask for the file and the value. Rules and the gate are in [`CONTRIBUTING.md`](CONTRIBUTING.md) (also in Portuguese, Spanish, Italian and Hebrew under `.github/community/`), the reporting channel for vulnerabilities is in [`SECURITY.md`](SECURITY.md) and the code of conduct in [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
+
 ## Author
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/lab-lockup-dark.png">
+  <img alt="Codex Hash Research Laboratory" src="assets/brand/lab-lockup-light.png">
+</picture>
 
 Carlos Ulisses Flores. ORCID [0000-0002-6034-7765](https://orcid.org/0000-0002-6034-7765) · [ulissesflores.com](https://ulissesflores.com) · [Lattes](http://lattes.cnpq.br/6905246706890561)
 
@@ -122,7 +162,7 @@ Cite the concept DOI 10.5281/zenodo.23604103 (it always resolves to the latest v
 
 ## License
 
-Code: Apache-2.0. Documentation, derived data and figures: CC BY 4.0 (`LICENSES/`, `NOTICE`). Third-party documents are not redistributed; each is recorded by hash and URL.
+Code: Apache-2.0. Documentation, derived data and figures: CC BY 4.0 (`LICENSES/`, `NOTICE`). Third-party documents are not redistributed; each is recorded by hash and URL. The Codex Hash Research Laboratory mark (`assets/brand/lab-lockup-*.png`) is outside both licences; the README art drawn by code follows the licence of the documentation.
 
 ## Anchor references
 
