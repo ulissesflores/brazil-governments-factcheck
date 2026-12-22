@@ -33,7 +33,7 @@ interrogate -f 100 code scripts make_provenance.py run_all.py
 
 1. **Ogni numero pubblicato è verificato da un test.** Se un numero cambia, cambia il test e spiega il motivo nella pull request.
 2. **Non modificare mai un file congelato.** Congelati: `data/`, `docs/**/*.md`, `docs/**/*.bib`, `code/`, `scripts/*.py`, `tests/`, `run_all.py`, `make_provenance.py`, `REPRODUCIBILITY.md`, `output/*.json`. Pubblica ogni correzione in un'errata corrige datata o in una nuova versione, senza modificare l'originale.
-3. **Controlla il sigillo prima e dopo la tua modifica** con `python make_provenance.py --verify`. I file elencati come congelati sono sotto il sigillo; `.github/` e i file della comunità ne restano fuori; se un file sigillato deve cambiare, dillo nella pull request, perché richiede un nuovo sigillo e una nuova versione.
+3. **Controlla il sigillo prima e dopo la tua modifica** con `python make_provenance.py --verify`. File sotto il sigillo: 2551, registrati in `output/provenance.json`. Sotto il sigillo: `data/`, `docs/**/*.md`, `docs/**/*.bib`, `code/`, `tests/`, `run_all.py`, `make_provenance.py`, `REPRODUCIBILITY.md`. Congelati solo da questa regola, quindi una modifica lì non farebbe fallire il controllo: `scripts/*.py` (file sigillati: 5 su 10), `output/*.json` (file sigillati: 9 su 15); `.github/` e i file della comunità ne restano fuori; se un file sigillato deve cambiare, dillo nella pull request, perché richiede un nuovo sigillo e una nuova versione.
 4. **Nessun dato privato.** Nessun percorso personale, token o indirizzo e-mail privato; l'unica eccezione sono i metadati pubblici dell'autore.
 
 ## Contributi graditi

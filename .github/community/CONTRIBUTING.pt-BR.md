@@ -33,7 +33,7 @@ interrogate -f 100 code scripts make_provenance.py run_all.py
 
 1. **Todo número publicado é verificado por um teste.** Se um número mudar, mude o teste e explique o motivo no pull request.
 2. **Nunca edite um arquivo congelado.** Congelados: `data/`, `docs/**/*.md`, `docs/**/*.bib`, `code/`, `scripts/*.py`, `tests/`, `run_all.py`, `make_provenance.py`, `REPRODUCIBILITY.md`, `output/*.json`. Publique qualquer correção em uma errata datada ou em uma nova versão, sem alterar o original.
-3. **Confira o selo antes e depois da sua mudança** com `python make_provenance.py --verify`. Os arquivos listados como congelados estão sob o selo; `.github/` e os arquivos da comunidade ficam fora dele; se um arquivo selado precisar mudar, diga isso no pull request, pois isso exige um selo novo e uma versão nova.
+3. **Confira o selo antes e depois da sua mudança** com `python make_provenance.py --verify`. Arquivos sob o selo: 2551, registrados em `output/provenance.json`. Sob o selo: `data/`, `docs/**/*.md`, `docs/**/*.bib`, `code/`, `tests/`, `run_all.py`, `make_provenance.py`, `REPRODUCIBILITY.md`. Congelados só por esta regra, então uma alteração ali não faria a verificação falhar: `scripts/*.py` (arquivos selados: 5 de 10), `output/*.json` (arquivos selados: 9 de 15); `.github/` e os arquivos da comunidade ficam fora dele; se um arquivo selado precisar mudar, diga isso no pull request, pois isso exige um selo novo e uma versão nova.
 4. **Nenhum dado privado.** Nenhum caminho pessoal, token ou e-mail privado; a exceção são só os metadados públicos do autor.
 
 ## Contribuições bem-vindas
