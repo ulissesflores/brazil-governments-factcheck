@@ -21,6 +21,8 @@ jobs:
       - run: python make_provenance.py --verify
       # 2. full replication of Track 1: results -> tests -> provenance
       - run: python run_all.py
+      # 3. the README art and the five README files carry the published numbers
+      - run: python -m unittest discover -s tests_readme
   lint:
     runs-on: ubuntu-latest
     steps:
