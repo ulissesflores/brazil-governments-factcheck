@@ -1,0 +1,13 @@
+{
+  "printed": 57,
+  "reproduce": 2,
+  "approximate": 19,
+  "not_reproduce": 29,
+  "not_verified": 7,
+  "months_omitted": 257.57700205338807,
+  "months_total": 750.1273100616016,
+  "share_omitted": 34.33777154870357,
+  "reference_date": "2026-10-19",
+  "episodes": 27,
+  "episodes_without_q1": 10
+}
