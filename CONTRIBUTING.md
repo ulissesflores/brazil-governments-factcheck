@@ -22,11 +22,13 @@ ruff format --check . && ruff check . && \
 interrogate -f 100 code scripts make_provenance.py run_all.py
 ```
 
+**Known limit of the gate.** The complete gate is the one that runs on Linux, in the CI. On macOS, `python run_all.py` can fail on the figure tests of the redone infographic (`output/figures/pesquisa-causal/pt-br/fig-6.png` comes out 1252 px high instead of 1220), and it fails the same way on `main`; the likely cause, not proven, is a Pillow build without the raqm text layout. If it fails only there, say so in the pull request and rely on the CI result.
+
 ## Rules
 
 1. **Every published number is asserted by a test.** If a number changes, change the test and say why in the pull request.
 2. **Never edit a frozen file.** Frozen: `data/`, `docs/**/*.md`, `docs/**/*.bib`, `code/`, `scripts/*.py`, `tests/`, `run_all.py`, `make_provenance.py`, `REPRODUCIBILITY.md`, `output/*.json`. A correction goes in a dated erratum or a new version, never in place.
-3. **Check the seal before and after your change** with `python make_provenance.py --verify`. The files listed as frozen are under the seal; `.github/` and the community files are outside it; if a sealed file must change, say so in the pull request, because it needs a new seal and a new version.
+3. **Check the seal before and after your change** with `python make_provenance.py --verify`. Files under the seal: 2551, recorded in `output/provenance.json`. Under the seal: `data/`, `docs/**/*.md`, `docs/**/*.bib`, `code/`, `tests/`, `run_all.py`, `make_provenance.py`, `REPRODUCIBILITY.md`. Frozen by this rule only, so a change there would not make the check fail: `scripts/*.py` (files sealed: 5 of 10), `output/*.json` (files sealed: 9 of 15); `.github/` and the community files are outside it; if a sealed file must change, say so in the pull request, because it needs a new seal and a new version.
 4. **No private data.** No personal paths, tokens or private e-mail addresses; the author's public metadata is the only exception.
 
 ## Welcome

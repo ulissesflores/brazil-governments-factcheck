@@ -27,11 +27,13 @@ ruff format --check . && ruff check . && \
 interrogate -f 100 code scripts make_provenance.py run_all.py
 ```
 
+**Límite conocido de la comprobación.** La comprobación completa es la que se ejecuta en Linux, en el CI. En macOS, `python run_all.py` puede fallar en las pruebas de figura de la infografía rehecha (`output/figures/pesquisa-causal/pt-br/fig-6.png` sale con 1252 px de alto en lugar de 1220), y falla igual en `main`; la causa probable, no demostrada, es una compilación de Pillow sin el diseño de texto raqm. Si falla solo ahí, dilo en el pull request y confía en el resultado del CI.
+
 ## Reglas
 
 1. **Cada número publicado se verifica mediante una prueba.** Si un número cambia, cambia la prueba y explica el motivo en el pull request.
 2. **Nunca edites un archivo congelado.** Congelados: `data/`, `docs/**/*.md`, `docs/**/*.bib`, `code/`, `scripts/*.py`, `tests/`, `run_all.py`, `make_provenance.py`, `REPRODUCIBILITY.md`, `output/*.json`. Publica cualquier corrección en una fe de erratas con fecha o en una nueva versión, sin modificar el original.
-3. **Comprueba el sello antes y después de tu cambio** con `python make_provenance.py --verify`. Los archivos listados como congelados están bajo el sello; `.github/` y los archivos de la comunidad quedan fuera de él; si un archivo sellado debe cambiar, dilo en el pull request, porque exige un sello nuevo y una versión nueva.
+3. **Comprueba el sello antes y después de tu cambio** con `python make_provenance.py --verify`. Archivos bajo el sello: 2551, registrados en `output/provenance.json`. Bajo el sello: `data/`, `docs/**/*.md`, `docs/**/*.bib`, `code/`, `tests/`, `run_all.py`, `make_provenance.py`, `REPRODUCIBILITY.md`. Congelados solo por esta regla, así que un cambio ahí no haría fallar la comprobación: `scripts/*.py` (archivos sellados: 5 de 10), `output/*.json` (archivos sellados: 9 de 15); `.github/` y los archivos de la comunidad quedan fuera de él; si un archivo sellado debe cambiar, dilo en el pull request, porque exige un sello nuevo y una versión nueva.
 4. **Ningún dato privado.** Ninguna ruta personal, token ni correo electrónico privado; la única excepción son los metadatos públicos del autor.
 
 ## Contribuciones bienvenidas
