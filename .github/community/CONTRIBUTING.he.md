@@ -27,6 +27,8 @@ ruff format --check . && ruff check . && \
 interrogate -f 100 code scripts make_provenance.py run_all.py
 ```
 
+**מגבלה ידועה של הבדיקה.** הבדיקה המלאה היא זו שרצה על לינוקס, ב-CI. ב-macOS, `python run_all.py` עלול להיכשל בבדיקות האיורים של האינפוגרפיקה המחודשת (`output/figures/pesquisa-causal/pt-br/fig-6.png` יוצא בגובה 1252 פיקסלים במקום 1220), והוא נכשל כך גם על `main`; הסיבה הסבירה, שלא הוכחה, היא גרסת Pillow בלי פריסת הטקסט raqm. אם הוא נכשל רק שם, כתבו זאת ב-pull request וסמכו על תוצאת ה-CI.
+
 ## כללים
 
 1. **כל מספר שפורסם מאומת באמצעות בדיקה.** אם מספר משתנה, שנו את הבדיקה והסבירו את הסיבה ב-pull request.

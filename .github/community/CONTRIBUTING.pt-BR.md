@@ -27,6 +27,8 @@ ruff format --check . && ruff check . && \
 interrogate -f 100 code scripts make_provenance.py run_all.py
 ```
 
+**Limite conhecido da verificação.** A verificação completa é a que roda no Linux, no CI. No macOS, `python run_all.py` pode falhar nos testes de figura da infografia refeita (`output/figures/pesquisa-causal/pt-br/fig-6.png` sai com 1252 px de altura em vez de 1220), e falha do mesmo modo no `main`; a causa provável, não provada, é uma versão do Pillow sem o layout de texto raqm. Se falhar só ali, diga isso no pull request e confie no resultado do CI.
+
 ## Regras
 
 1. **Todo número publicado é verificado por um teste.** Se um número mudar, mude o teste e explique o motivo no pull request.

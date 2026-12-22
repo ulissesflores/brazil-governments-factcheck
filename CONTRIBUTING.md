@@ -22,6 +22,8 @@ ruff format --check . && ruff check . && \
 interrogate -f 100 code scripts make_provenance.py run_all.py
 ```
 
+**Known limit of the gate.** The complete gate is the one that runs on Linux, in the CI. On macOS, `python run_all.py` can fail on the figure tests of the redone infographic (`output/figures/pesquisa-causal/pt-br/fig-6.png` comes out 1252 px high instead of 1220), and it fails the same way on `main`; the likely cause, not proven, is a Pillow build without the raqm text layout. If it fails only there, say so in the pull request and rely on the CI result.
+
 ## Rules
 
 1. **Every published number is asserted by a test.** If a number changes, change the test and say why in the pull request.
