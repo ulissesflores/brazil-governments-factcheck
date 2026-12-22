@@ -14,6 +14,7 @@
 ![python](https://img.shields.io/badge/python-3.11%20%7C%203.12-informational)
 ![tests](https://img.shields.io/badge/tests-137_test_functions-success)
 ![reproducible](https://img.shields.io/badge/reproducible-SHA--256_chain-success)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18568/badge)](https://www.bestpractices.dev/projects/18568)
 
 </div>
 
