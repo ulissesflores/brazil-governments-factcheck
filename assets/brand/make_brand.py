@@ -461,7 +461,7 @@ SPEC = {
             cards=[
                 "dei numeri stampati non si riproducono con dati pubblici per la regola nel codice",
                 "dei numeri stampati coincidono alla precisione stampata; altri {approx} si avvicinano",
-                "dei mesi dal 1964 al {date} omessi dall'infografica ({om} su {tot})",
+                "dei mesi dal 1964 al {date} omessi: {om} su {tot}",
                 "episodi di politica senza alcuno studio di quartile 1 nel livello di letteratura",
             ],
             chart_title="I numeri stampati dell'infografica per verdetto, con una regola fissata nel codice",
@@ -474,7 +474,7 @@ SPEC = {
             cards=[
                 "מהמספרים המודפסים אינם משתחזרים מנתונים ציבוריים לפי הכלל שנקבע בקוד",
                 "מהמספרים המודפסים משתחזרים בדיוק המודפס; עוד {approx} רק מתקרבים",
-                "מהחודשים מ-1964 עד {date} שהאינפוגרפיקה משמיטה ({om} מתוך {tot})",
+                "מהחודשים מ-1964 עד {date} הושמטו: {om} מתוך {tot}",
                 "אפיזודות מדיניות ללא מחקר מרביעון 1 בשכבת הספרות",
             ],
             chart_title="המספרים המודפסים באינפוגרפיקה לפי פסיקה, תחת כלל אחד שנקבע בקוד",

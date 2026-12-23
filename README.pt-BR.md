@@ -5,7 +5,7 @@
   <img alt="Raio-X do Brasil por Governo: cerca de metade dos números de um infográfico viral não se reproduz a partir de dados públicos sob uma regra fixada em código, e cerca de um terço dos meses desde 1964 fica de fora." src="assets/brand/banner-pt-BR-light.svg">
 </picture>
 
-**57 números de um infográfico viral com oito colunas de governos brasileiros, conferidos um a um contra dados públicos sob uma regra fixada em código; depois, o raio-X do que ele deixou de fora: 103 indicadores com cadeia de hash, cada um nos anos que a sua fonte cobre, um índice pré-registrado de condições de vida e os estudos revisados por pares que um protocolo de busca selado encontrou sobre cada episódio. Sem nota de mérito.**
+**57 números de um infográfico viral sobre governos brasileiros, conferidos um a um contra dados públicos sob uma regra fixada em código, e um registro do que o infográfico deixou de fora. Sem nota de mérito.**
 
 [English](README.md) · **Português (Brasil)** · [Español](README.es.md) · [Italiano](README.it.md) · [עברית](README.he.md)
 
@@ -19,7 +19,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Achado.** O infográfico imprime 57 números. Sob uma única regra de veredito fixada em código, 2 se reproduzem na precisão impressa a partir de dados públicos, 19 se aproximam, 29 não se reproduzem e 7 não têm série nem observação para a janela ou o ano impresso. Ele também deixa de fora 34,3% dos meses entre 1964 e 2026 (257,6 de 750,1): cinco governos.
+> **Achado.** Dos 57 números do infográfico, 29 não se reproduzem a partir de dados públicos sob uma única regra fixada em código. Só 2 se reproduzem na precisão impressa; os demais se aproximam ou não puderam ser conferidos. As especificações foram fixadas depois de uma passagem exploratória: isto é uma descrição, não um teste pré-registrado. O infográfico também deixa de fora cinco governos, cerca de um terço dos meses entre 1964 e 2026.
 > Este repositório não atribui nota de mérito a nenhum governo e não diz a quem as omissões favorecem. A intenção não pode ser medida a partir de dados.
 
 > [!NOTE]
@@ -84,6 +84,8 @@ A Trilha 1 não precisa de rede: reconstrói a camada curada e os resultados a p
   <img alt="Gráfico de barras dos números impressos por veredito: a barra maior são os que não se reproduzem, a menor os que se reproduzem na precisão impressa." src="assets/brand/chart-pt-BR-light.svg">
 </picture>
 
+Dos demais números, 19 se aproximam e 7 não têm série nem observação para a janela ou o ano impresso. Os cinco governos deixados de fora somam 34,3% dos meses (257,6 de 750,1). O raio-X descrito abaixo tem 103 indicadores.
+
 O infográfico refeito (cada número é lido de `output/results.json`; `tests/test_figures.py` confere os rótulos impressos):
 
 ![Placar](output/figures/placar.pt-BR.svg)
@@ -144,6 +146,8 @@ Um veredito, uma edição de fonte ou uma quebra de método que pareça errada �
 </picture>
 
 Carlos Ulisses Flores. ORCID [0000-0002-6034-7765](https://orcid.org/0000-0002-6034-7765) · [ulissesflores.com](https://ulissesflores.com) · [Lattes](http://lattes.cnpq.br/6905246706890561)
+
+[Página do projeto](https://ulissesflores.com/repositorios/brazil-governments-factcheck)
 
 ## Citação
 

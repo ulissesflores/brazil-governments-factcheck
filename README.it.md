@@ -5,7 +5,7 @@
   <img alt="Radiografia del Brasile per Governo: circa la metà dei numeri di un'infografica virale non si riproduce da dati pubblici con una regola fissata nel codice, e circa un terzo dei mesi dal 1964 resta fuori." src="assets/brand/banner-it-light.svg">
 </picture>
 
-**57 numeri di un'infografica virale con otto colonne di governi brasiliani, verificati uno per uno contro dati pubblici sotto una regola fissata nel codice; poi la radiografia di ciò che ha lasciato fuori: 103 indicatori con catena di hash, ciascuno negli anni coperti dalla sua fonte, un indice preregistrato delle condizioni di vita e gli studi sottoposti a revisione paritaria che un protocollo di ricerca sigillato ha trovato su ogni episodio. Nessun voto di merito.**
+**57 numeri di un'infografica virale sui governi brasiliani, verificati uno per uno contro dati pubblici con una regola fissata nel codice, e un registro di ciò che l'infografica ha lasciato fuori. Nessun voto di merito.**
 
 [English](README.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · **Italiano** · [עברית](README.he.md)
 
@@ -19,7 +19,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Risultato.** L'infografica stampa 57 numeri. Con un'unica regola di verdetto fissata nel codice, 2 si riproducono alla precisione stampata a partire da dati pubblici, 19 si approssimano, 29 non si riproducono e 7 non hanno né serie né osservazione per la finestra o l'anno stampato. Lascia inoltre fuori il 34,3% dei mesi tra il 1964 e il 2026 (257,6 su 750,1): cinque governi.
+> **Risultato.** Dei 57 numeri dell'infografica, 29 non si riproducono a partire da dati pubblici con un'unica regola fissata nel codice. Solo 2 si riproducono alla precisione stampata; gli altri si approssimano o non si sono potuti verificare. Le specifiche sono state fissate dopo un passaggio esplorativo: questa è una descrizione, non un test preregistrato. L'infografica lascia fuori anche cinque governi, circa un terzo dei mesi tra il 1964 e il 2026.
 > Questo repository non assegna un voto di merito ad alcun governo e non dice chi sia favorito dalle omissioni. L'intenzione non si può misurare a partire dai dati.
 
 > [!NOTE]
@@ -84,6 +84,8 @@ Il Percorso 1 non richiede rete: ricostruisce lo strato curato e i risultati dal
   <img alt="Grafico a barre dei numeri stampati per verdetto: la barra più lunga sono quelli che non si riproducono, la più corta quelli che si riproducono alla precisione stampata." src="assets/brand/chart-it-light.svg">
 </picture>
 
+Degli altri numeri, 19 si approssimano e 7 non hanno né serie né osservazione per la finestra o l'anno stampato. I cinque governi lasciati fuori sommano il 34,3% dei mesi (257,6 su 750,1). La radiografia descritta sotto ha 103 indicatori.
+
 L'infografica rifatta (ogni numero è letto da `output/results.json`; `tests/test_figures.py` controlla le etichette stampate):
 
 ![Tabellone dei verdetti](output/figures/placar.it.svg)
@@ -144,6 +146,8 @@ Un verdetto, un'edizione della fonte o una rottura di metodo che sembri sbagliat
 </picture>
 
 Carlos Ulisses Flores. ORCID [0000-0002-6034-7765](https://orcid.org/0000-0002-6034-7765) · [ulissesflores.com](https://ulissesflores.com) · [Lattes](http://lattes.cnpq.br/6905246706890561)
+
+[Pagina del progetto](https://ulissesflores.com/it/repositorios/brazil-governments-factcheck)
 
 ## Citazione
 

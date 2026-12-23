@@ -92,6 +92,7 @@ def _alvo(destino: str) -> str:
     destino = re.sub(
         r"docs/(?:en|pt-BR|es|it|he)/METHODOLOGY\.md", "docs/<lang>/METHODOLOGY.md", destino
     )
+    destino = re.sub(r"(ulissesflores\.com)/(?:en|es|it|he)/", r"\1/", destino)
     return re.sub(r"placar\.(?:en|pt-BR|es|it|he)\.svg", "placar.<lang>.svg", destino)
 
 

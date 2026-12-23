@@ -5,7 +5,7 @@
   <img alt="Radiografía de Brasil por Gobierno: cerca de la mitad de los números de un infográfico viral no se reproduce con datos públicos bajo una regla fijada en código, y cerca de un tercio de los meses desde 1964 queda fuera." src="assets/brand/banner-es-light.svg">
 </picture>
 
-**57 números de un infográfico viral con ocho columnas de gobiernos brasileños, comprobados uno a uno contra datos públicos bajo una regla fijada en código; después, la radiografía de lo que dejó fuera: 103 indicadores con cadena de hash, cada uno en los años que cubre su fuente, un índice prerregistrado de condiciones de vida y los estudios revisados por pares que un protocolo de búsqueda sellado encontró sobre cada episodio. Sin nota de mérito.**
+**57 números de un infográfico viral sobre gobiernos brasileños, comprobados uno a uno contra datos públicos bajo una regla fijada en código, y un registro de lo que el infográfico dejó fuera. Sin nota de mérito.**
 
 [English](README.md) · [Português (Brasil)](README.pt-BR.md) · **Español** · [Italiano](README.it.md) · [עברית](README.he.md)
 
@@ -19,7 +19,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Hallazgo.** El infográfico imprime 57 números. Bajo una única regla de veredicto fijada en código, 2 se reproducen con la precisión impresa a partir de datos públicos, 19 se aproximan, 29 no se reproducen y 7 no tienen serie ni observación para la ventana o el año impreso. Además deja fuera el 34,3% de los meses entre 1964 y 2026 (257,6 de 750,1): cinco gobiernos.
+> **Hallazgo.** De los 57 números del infográfico, 29 no se reproducen a partir de datos públicos bajo una única regla fijada en código. Solo 2 se reproducen con la precisión impresa; los demás se aproximan o no pudieron comprobarse. Las especificaciones se fijaron después de una pasada exploratoria: esto es una descripción, no una prueba prerregistrada. El infográfico también deja fuera cinco gobiernos, cerca de un tercio de los meses entre 1964 y 2026.
 > Este repositorio no otorga nota de mérito a ningún gobierno y no dice a quién favorecen las omisiones. La intención no puede medirse a partir de datos.
 
 > [!NOTE]
@@ -84,6 +84,8 @@ La Vía 1 no necesita red: reconstruye la capa curada y los resultados a partir 
   <img alt="Gráfico de barras de los números impresos por veredicto: la barra mayor son los que no se reproducen y la menor los que se reproducen con la precisión impresa." src="assets/brand/chart-es-light.svg">
 </picture>
 
+De los demás números, 19 se aproximan y 7 no tienen serie ni observación para la ventana o el año impreso. Los cinco gobiernos omitidos suman el 34,3% de los meses (257,6 de 750,1). La radiografía descrita abajo tiene 103 indicadores.
+
 El infográfico rehecho (cada número se lee de `output/results.json`; `tests/test_figures.py` comprueba las etiquetas impresas):
 
 ![Marcador de veredictos](output/figures/placar.es.svg)
@@ -144,6 +146,8 @@ Un veredicto, una edición de fuente o un quiebre de método que parezca erróne
 </picture>
 
 Carlos Ulisses Flores. ORCID [0000-0002-6034-7765](https://orcid.org/0000-0002-6034-7765) · [ulissesflores.com](https://ulissesflores.com) · [Lattes](http://lattes.cnpq.br/6905246706890561)
+
+[Página del proyecto](https://ulissesflores.com/es/repositorios/brazil-governments-factcheck)
 
 ## Cita
 

@@ -5,7 +5,7 @@
   <img alt="Brazil X-Ray by Government: about half of the numbers on a viral infographic do not reproduce from public data under one rule fixed in code, and about a third of the months since 1964 are left out." src="assets/brand/banner-en-light.svg">
 </picture>
 
-**57 numbers from a viral infographic with eight columns of Brazilian governments, checked one by one against public data under a rule fixed in code; then the X-ray of what it left out: 103 hash-chained indicators, each over the years its source covers, a pre-registered index of living conditions and the peer-reviewed studies that a sealed search protocol found on each episode. No score of merit.**
+**57 numbers from a viral infographic about Brazilian governments, checked one by one against public data under a rule fixed in code, and a record of what the infographic left out. No score of merit.**
 
 **English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Italiano](README.it.md) · [עברית](README.he.md)
 
@@ -19,7 +19,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Finding.** The infographic prints 57 numbers. Under one verdict rule fixed in code, 2 reproduce at the printed precision from public data, 19 approximate, 29 do not reproduce and 7 have no series or observation for the printed window or year. It also leaves out 34.3% of the months between 1964 and 2026 (257.6 of 750.1): five governments.
+> **Finding.** Of the 57 numbers on the infographic, 29 do not reproduce from public data under one rule fixed in code. Only 2 reproduce at the printed precision; the others approximate or could not be checked. The specifications were fixed after an exploratory pass, so this is a description, not a pre-registered test. The infographic also leaves out five governments, about a third of the months between 1964 and 2026.
 > This repository does not score the merit of any government and does not say whom the omissions favour. Intent cannot be measured from data.
 
 > [!NOTE]
@@ -84,6 +84,8 @@ Track 1 needs no network: it rebuilds the curated layer and the results from the
   <img alt="Bar chart of the printed numbers by verdict: the largest bar is the numbers that do not reproduce, the smallest the ones that reproduce at the printed precision." src="assets/brand/chart-en-light.svg">
 </picture>
 
+Of the other numbers, 19 approximate and 7 have no series or observation for the printed window or year. The five governments left out add up to 34.3% of the months (257.6 of 750.1). The X-ray described below has 103 indicators.
+
 The redone infographic (every number is read from `output/results.json`; `tests/test_figures.py` checks the printed labels):
 
 ![Verdict scoreboard: the printed numbers and the reproduced ones, cell by cell](output/figures/placar.en.svg)
@@ -144,6 +146,8 @@ A verdict, a source edition or a method break that looks wrong is welcome as an 
 </picture>
 
 Carlos Ulisses Flores. ORCID [0000-0002-6034-7765](https://orcid.org/0000-0002-6034-7765) · [ulissesflores.com](https://ulissesflores.com) · [Lattes](http://lattes.cnpq.br/6905246706890561)
+
+[Project page](https://ulissesflores.com/en/repositorios/brazil-governments-factcheck)
 
 ## Citation
 
