@@ -417,11 +417,11 @@ SPEC = {
     "text": {
         "en": dict(
             title="Brazil X-Ray by Government",
-            tag="{total} numbers on a viral infographic checked against public data: {nao} do not reproduce, and {pct}% of the months since 1964 are left out.",
+            tag="{total} numbers on a viral infographic checked against public data: {nao} do not reproduce with the primary series; {pct}% of the months since 1964 are missing.",
             chips="one rule fixed in code  ·  hash-chained public data  ·  no score of merit",
             cards=[
-                "of the printed numbers do not reproduce from public data under the rule fixed in code",
-                "of the printed numbers match at the printed precision; {approx} only approximate",
+                "of the printed numbers do not reproduce with the primary public series set in code",
+                "of the printed numbers match at the printed precision; another {approx} approximate",
                 "of the months between 1964 and {date} left out by the infographic ({om} of {tot})",
                 "policy episodes with no quartile-1 study in the literature layer",
             ],
@@ -430,11 +430,11 @@ SPEC = {
         ),
         "pt-BR": dict(
             title="Raio-X do Brasil por Governo",
-            tag="{total} números de um infográfico viral conferidos contra dados públicos: {nao} não se reproduzem e {pct}% dos meses desde 1964 ficam de fora.",
+            tag="{total} números de um infográfico viral conferidos contra dados públicos: {nao} não se reproduzem com a série primária e {pct}% dos meses desde 1964 ficam de fora.",
             chips="uma regra fixada em código  ·  dados públicos com cadeia de hash  ·  sem nota de mérito",
             cards=[
-                "dos números impressos não se reproduzem com dados públicos pela regra fixada em código",
-                "dos números impressos batem na precisão impressa; outros {approx} só se aproximam",
+                "dos números impressos não se reproduzem com a série pública primária fixada em código",
+                "dos números impressos batem na precisão impressa; outros {approx} se aproximam",
                 "dos meses entre 1964 e {date} que o infográfico deixa de fora ({om} de {tot})",
                 "episódios de política sem nenhum estudo de quartil 1 na camada de literatura",
             ],
@@ -443,10 +443,10 @@ SPEC = {
         ),
         "es": dict(
             title="Radiografía de Brasil por Gobierno",
-            tag="{total} números de un infográfico viral comprobados contra datos públicos: {nao} no se reproducen y {pct}% de los meses desde 1964 quedan fuera.",
+            tag="{total} números de un infográfico viral comprobados contra datos públicos: {nao} no se reproducen con la serie primaria y {pct}% de los meses desde 1964 quedan fuera.",
             chips="una regla fijada en código  ·  datos públicos con cadena de hash  ·  sin nota de mérito",
             cards=[
-                "de los números impresos no se reproducen con datos públicos bajo la regla fijada en código",
+                "de los números impresos no se reproducen con la serie pública primaria del código",
                 "de los números impresos coinciden en la precisión impresa; otros {approx} se aproximan",
                 "de los meses entre 1964 y {date} que el infográfico deja fuera ({om} de {tot})",
                 "episodios de política sin ningún estudio de cuartil 1 en la capa de literatura",
@@ -456,10 +456,10 @@ SPEC = {
         ),
         "it": dict(
             title="Radiografia del Brasile per Governo",
-            tag="{total} numeri di un'infografica virale verificati contro dati pubblici: {nao} non si riproducono e il {pct}% dei mesi dal 1964 resta fuori.",
+            tag="{total} numeri di un'infografica virale verificati contro dati pubblici: {nao} non si riproducono con la serie primaria e il {pct}% dei mesi dal 1964 resta fuori.",
             chips="una regola fissata nel codice  ·  dati pubblici con catena di hash  ·  nessun voto di merito",
             cards=[
-                "dei numeri stampati non si riproducono con dati pubblici per la regola nel codice",
+                "dei numeri stampati non si riproducono con la serie pubblica primaria del codice",
                 "dei numeri stampati coincidono alla precisione stampata; altri {approx} si avvicinano",
                 "dei mesi dal 1964 al {date} omessi: {om} su {tot}",
                 "episodi di politica senza alcuno studio di quartile 1 nel livello di letteratura",
@@ -469,11 +469,11 @@ SPEC = {
         ),
         "he": dict(
             title="צילום רנטגן של ברזיל לפי ממשלה",
-            tag="באינפוגרפיקה ויראלית נבדקו {total} מספרים מול נתונים ציבוריים. {nao} מהם אינם משתחזרים, ו-{pct}% מהחודשים מאז 1964 הושמטו.",
+            tag="באינפוגרפיקה ויראלית נבדקו {total} מספרים מול נתונים ציבוריים. {nao} מהם אינם משתחזרים לפי הסדרה הראשית, ו-{pct}% מהחודשים מאז 1964 הושמטו.",
             chips="כלל אחד שנקבע בקוד  ·  נתונים ציבוריים בשרשרת גיבוב  ·  ללא ציון ערך",
             cards=[
-                "מהמספרים המודפסים אינם משתחזרים מנתונים ציבוריים לפי הכלל שנקבע בקוד",
-                "מהמספרים המודפסים משתחזרים בדיוק המודפס; עוד {approx} רק מתקרבים",
+                "מהמספרים המודפסים אינם משתחזרים לפי הסדרה הציבורית הראשית שבקוד",
+                "מהמספרים המודפסים משתחזרים בדיוק המודפס; עוד {approx} מתקרבים",
                 "מהחודשים מ-1964 עד {date} הושמטו: {om} מתוך {tot}",
                 "אפיזודות מדיניות ללא מחקר מרביעון 1 בשכבת הספרות",
             ],

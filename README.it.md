@@ -2,10 +2,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-it-dark.svg">
-  <img alt="Radiografia del Brasile per Governo: circa la metà dei numeri di un'infografica virale non si riproduce da dati pubblici con una regola fissata nel codice, e circa un terzo dei mesi dal 1964 resta fuori." src="assets/brand/banner-it-light.svg">
+  <img alt="brazil-governments-factcheck: 57 numeri di un'infografica virale verificati contro dati pubblici: 29 non si riproducono con la serie primaria e il 34,3% dei mesi dal 1964 resta fuori." src="assets/brand/banner-it-light.svg">
 </picture>
 
-**57 numeri di un'infografica virale sui governi brasiliani, verificati uno per uno contro dati pubblici con una regola fissata nel codice, e un registro di ciò che l'infografica ha lasciato fuori. Nessun voto di merito.**
+**57 numeri di un'infografica virale sui governi brasiliani, verificati contro dati pubblici con una regola fissata nel codice, e un registro di ciò che l'infografica ha lasciato fuori. Nessun voto di merito.**
 
 [English](README.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · **Italiano** · [עברית](README.he.md)
 
@@ -19,15 +19,15 @@
 </div>
 
 > [!IMPORTANT]
-> **Risultato.** Dei 57 numeri dell'infografica, 29 non si riproducono a partire da dati pubblici con un'unica regola fissata nel codice. Solo 2 si riproducono alla precisione stampata; gli altri si approssimano o non si sono potuti verificare. Le specifiche sono state fissate dopo un passaggio esplorativo: questa è una descrizione, non un test preregistrato. L'infografica lascia fuori anche cinque governi, circa un terzo dei mesi tra il 1964 e il 2026.
-> Questo repository non assegna un voto di merito ad alcun governo e non dice chi sia favorito dalle omissioni. L'intenzione non si può misurare a partire dai dati.
+> **Risultato.** Dei 57 numeri dell'infografica, 29 non si riproducono con la serie pubblica primaria e la finestra fissate nel codice per ciascuno (12 di essi rientrano nella tolleranza con un'altra serie o finestra che il repository ha pure provato). 2 si riproducono alla precisione stampata; gli altri si approssimano o non si sono potuti verificare. Le specifiche sono state fissate dopo un passaggio esplorativo: questa è una descrizione, non un test preregistrato. L'infografica lascia fuori anche cinque governi, circa un terzo dei mesi tra il 1964 e il 2026.
+> Questo repository non assegna un voto di merito ad alcun governo. L'intenzione non si può misurare a partire dai dati.
 
 > [!NOTE]
 > L'ebraico è una traduzione automatica, senza revisione umana della resa da destra a sinistra.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/cards-it-dark.svg">
-  <img alt="Quattro schede dei risultati: i numeri stampati che non si riproducono, quelli che si riproducono alla precisione stampata, la quota dei mesi dei mandati lasciata fuori dall'infografica e gli episodi di politica senza alcuno studio del quartile superiore." src="assets/brand/cards-it-light.svg">
+  <img alt="29/57 dei numeri stampati non si riproducono con la serie pubblica primaria del codice; 2/57 dei numeri stampati coincidono alla precisione stampata; altri 19 si avvicinano; 34,3% dei mesi dal 1964 al 2026-10-19 omessi: 257,6 su 750,1; 10/27 episodi di politica senza alcuno studio di quartile 1 nel livello di letteratura" src="assets/brand/cards-it-light.svg">
 </picture>
 
 **Articolo e registrazione.** Il metodo completo è in [`docs/it/METHODOLOGY.md`](docs/it/METHODOLOGY.md), anche in inglese, portoghese, spagnolo ed ebraico (`docs/<lang>/METHODOLOGY.md`); la registrazione citabile è il [deposito su Zenodo](https://doi.org/10.5281/zenodo.23604103). In questo repository non c'è un PDF dell'articolo a parte.
@@ -35,7 +35,7 @@
 ## Che cosa apporta
 
 1. **Una regola di verdetto fissata nel codice** (`code/govfc/verdict.py`), applicata a ogni numero dell'infografica, con la specifica primaria dichiarata per ciascun indicatore e ogni alternativa provata riportata come sensibilità.
-2. **Dati con una catena di hash (hash chain) fin dal momento del download.** Ogni file è registrato in un `manifest.jsonl` di sola aggiunta (append-only), in cui ogni riga reca l'hash della precedente; il codice, i test, i dati, la documentazione e i risultati elencati in `output/provenance.json` vengono poi sigillati con un unico `chain_hash` SHA-256.
+2. **Dati con una catena di hash (hash chain).** Ogni file è registrato in un `manifest.jsonl` di sola aggiunta (append-only), in cui ogni riga reca l'hash della precedente (molte voci sono state registrate dopo il download, con la data del file); il codice, i test, i dati, la documentazione e i risultati elencati in `output/provenance.json` vengono poi sigillati con un unico `chain_hash` SHA-256.
 3. **Un catalogo delle rotture di metodo e di regola** (229 voci), con il motivo indicato da ciascuna fonte (o un avviso esplicito dove non ne dà alcuno), l'effetto misurato dove due metodi si sovrappongono e quali celle dell'infografica attraversano ciascuna rottura; più uno strato curato di 279 indicatori le cui serie nazionali contano 26.490 osservazioni in `data/curated/observations.csv` (le righe di istruzione per stato stanno in un secondo file), con l'edizione della fonte (vintage) su ogni riga.
 
 ## In sintesi
@@ -55,7 +55,7 @@ I mesi sono giorni divisi per il mese medio; la breve Giunta Militare conta dent
 
 ## Avvio rapido
 
-Il passaggio dei test di `run_all.py` richiede pytest e Pillow: esegui prima `pip install -r requirements.txt`, in un ambiente virtuale. Senza di essi l'esecuzione termina con `run_all: FAILED` nel passaggio dei test. Sostituisci `<repository-url>` con `https://github.com/ulissesflores/brazil-governments-factcheck`.
+Il passaggio dei test di `run_all.py` richiede pytest e Pillow: esegui prima `pip install -r requirements.txt`, in un ambiente virtuale. Senza di essi l'esecuzione termina con `run_all: FAILED` nel passaggio dei test. Sostituisci `<repository-url>` con `https://github.com/ulissesflores/brazil-governments-factcheck` e `<repository>` con `brazil-governments-factcheck`.
 
 ```bash
 git clone <repository-url> && cd <repository>
@@ -68,12 +68,12 @@ L'output atteso termina con:
 run_all: OK [Track 1 (sealed series, no network)]
 ```
 
-Il Percorso 1 non richiede rete: ricostruisce lo strato curato e i risultati dalle serie sigillate, esegue i test e verifica il sigillo e ogni catena di acquisizione. Il Percorso 2 (`python3 run_all.py --full`) comincia scaricando di nuovo i file grandi di terze parti delle raccolte di primo livello conservati solo come hash più URL, e riesegue gli script di derivazione delle raccolte di economia e sociale (le raccolte annidate sono verificate solo per hash). Vedi `REPRODUCIBILITY.md`.
+Il Percorso 1 non richiede rete: ricostruisce lo strato curato e i risultati dalle serie sigillate, esegue i test e verifica il sigillo e le catene di acquisizione. Il Percorso 2 (`python3 run_all.py --full`) comincia scaricando di nuovo i file grandi di terze parti delle raccolte di primo livello conservati solo come hash più URL, e riesegue gli script di derivazione delle raccolte di economia e sociale (le raccolte annidate sono verificate solo per hash). Nove manifest registrano percorsi della macchina che ha fatto i download: per quei file la verifica copre la catena dei registri, non i file, e il Percorso 2 non li ripristina nel clone. Vedi `REPRODUCIBILITY.md`.
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/demo/verify-dark.gif">
-  <img alt="Registrazione del terminale: la verifica di provenienza ricalcola il sigillo del repository e ogni catena di acquisizione; poi passano i test che fissano i numeri del README." src="assets/demo/verify-light.gif">
+  <img alt="Registrazione del terminale: la verifica di provenienza ricalcola il sigillo del repository e le catene di acquisizione; poi passano i test del README." src="assets/demo/verify-light.gif">
 </picture>
 </p>
 
@@ -81,26 +81,26 @@ Il Percorso 1 non richiede rete: ricostruisce lo strato curato e i risultati dal
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/chart-it-dark.svg">
-  <img alt="Grafico a barre dei numeri stampati per verdetto: la barra più lunga sono quelli che non si riproducono, la più corta quelli che si riproducono alla precisione stampata." src="assets/brand/chart-it-light.svg">
+  <img alt="I numeri stampati dell'infografica per verdetto, con una regola fissata nel codice: Coincidono alla precisione stampata 2; Si avvicinano 19; Non si riproducono 29; Non verificati 7" src="assets/brand/chart-it-light.svg">
 </picture>
 
 Degli altri numeri, 19 si approssimano e 7 non hanno né serie né osservazione per la finestra o l'anno stampato. I cinque governi lasciati fuori sommano il 34,3% dei mesi (257,6 su 750,1). La radiografia descritta sotto ha 103 indicatori.
 
-L'infografica rifatta (ogni numero è letto da `output/results.json`; `tests/test_figures.py` controlla le etichette stampate):
+L'infografica rifatta (ogni numero è letto da `output/results.json`; `tests/test_figures.py` controlla le etichette della figura ridisegnata dal codice):
 
-![Tabellone dei verdetti](output/figures/placar.it.svg)
+![Tabellone dei verdetti: i numeri stampati e quelli riprodotti, cella per cella](output/figures/placar.it.svg)
 
 Ogni cella mostra sopra il numero stampato e sotto il numero riprodotto, con un segno di verdetto che non dipende mai dal solo colore; un trattino indica dove non è stato possibile riprodurre.
 
 ## Oltre l'infografica: gli strati aggiunti
 
-Ogni strato qui sotto è stato specificato in un emendamento datato e sigillato nella catena di hash prima di calcolarne i numeri (15 emendamenti datati, mai riscritti, in `data/raw/preregistro/`); gli emendamenti stessi registrano i punti in cui una scelta è venuta dopo aver guardato i dati. Le regole dei primi quattro strati sono in `docs/it/METHODOLOGY.md`, sezioni da 11 a 16; quelle dello strato di evidenza causale sono nei suoi emendamenti.
+Le regole degli strati qui sotto sono in 15 emendamenti datati, mai riscritti, in `data/raw/preregistro/`, tranne quelle dello strato del debito estero, che non ne ha nessuno; gli emendamenti stessi registrano i punti in cui una scelta è venuta dopo aver guardato i dati. Le regole dei primi quattro strati sono anche in `docs/it/METHODOLOGY.md`, sezioni da 11 a 16; quelle dello strato di evidenza causale sono nei suoi emendamenti.
 
-1. **Un indice composito delle condizioni di vita** (39 elementi in 13 aree, `output/indice.json`): ogni elemento entra con una direzione di lettura stabilita in un articolo di quartile 1, tranne quattro premesse economiche dichiarate dall'autore, valutato rispetto a soglie congelate 1995-2024, con pesi uguali dichiarati, scenari pubblicati e 10.000 estrazioni di pesi. Descrive le condizioni durante ogni mandato; non classifica il merito.
+1. **Un indice composito delle condizioni di vita** (39 elementi in 13 aree, `output/indice.json`): ogni elemento entra con una direzione di lettura stabilita in un articolo di quartile 1, tranne quattro premesse economiche dichiarate dall'autore (più industria, meno consumi del governo, più apertura commerciale, meno proprietà statale), valutato rispetto a soglie congelate 1995-2024, con pesi uguali dichiarati, scenari pubblicati e 10.000 estrazioni di pesi. Descrive le condizioni durante ogni mandato dal 1995, e tendenze di lungo periodo, come l'aspettativa di vita, spingono verso l'alto i mandati più recenti; non classifica il merito.
 2. **Un terminale di 103 indicatori in 19 domini** (`output/terminal.json`, pagina `output/raio-x.html`), una base omogenea per cella, due basi disegnate come due linee e mai raccordate (le linee derivate dal reddito usano l'indagine comparabile più recente di ogni anno), e una lettura per mandato in tre strati separati: l'indice, Brasile meno America Latina sulla stessa fonte e la griglia "inizio -> fine".
-3. **Uno strato della letteratura** (27 episodi, 5 tornate pubblicate, 43 studi, `output/literatura.json`): ciò che studi sottoposti a revisione paritaria di quartile 1 con un disegno di identificazione nominato hanno misurato su ogni episodio, trovati da un protocollo di ricerca sigillato prima di cercare, ogni lavoro restituito elencato con il motivo dell'esclusione, senza voto e senza verdetto.
+3. **Uno strato della letteratura** (27 episodi, 5 tornate pubblicate, 43 studi, `output/literatura.json`): studi di quartile 1 su ogni episodio il cui abstract nomina un disegno di identificazione (non tutti misurano la politica dell'episodio, vedi 5), trovati da un protocollo di ricerca sigillato prima di cercare, ogni lavoro restituito elencato con il motivo dell'esclusione, senza voto e senza verdetto.
 4. **Debito estero e costo del debito pubblico** (`data/raw/externo-fase3/`): i due concetti di debito estero lordo della Banca Centrale mostrati separati, il suo rapporto di debito netto interrotto mostrato come pubblicato e mai prolungato, e gli interessi nominali e il risultato nominale del settore pubblico; nessun valore del 2026 del rapporto di debito netto interrotto viene estrapolato (i livelli di debito netto che la Banca Centrale ancora pubblica restano a parte).
-5. **Uno strato di evidenza causale** (`output/pesquisa-causal.json`, emendamenti 14 e 15): per ciascuno dei 27 episodi di politica, che cosa ha misurato la letteratura in modo causale, con quale forza di identificazione (quattro livelli), se lo studio misura la politica dell'episodio e in quale direzione. Tre strati, mai sommati: riviste Q1 sottoposte a revisione tra pari (43 studi), documenti di lavoro (24) e una ricerca esplorativa a posteriori (11). Una mappa di chi aveva il potere di decidere, secondo la norma (124 righe di atto o norma, ciascuna con fonte primaria o contrassegnata come priva di fonte), e il peso di carte e viaggi nella spesa primaria per mandato. Nello strato delle riviste, 10 episodi non hanno studi idonei trovati, 10 hanno solo studi che non misurano la politica e 7 ne hanno almeno uno che la misura (4 senza riserve). Due lettori (Grok e Gemini) hanno codificato ogni studio e l'accordo è riportato con il kappa di Cohen. Non misura competenza e non classifica governi.
+5. **Uno strato di evidenza causale** (`output/pesquisa-causal.json`, emendamenti 14 e 15): per ciascuno dei 27 episodi di politica, che cosa ha misurato la letteratura in modo causale, con quale forza di identificazione (quattro livelli), se lo studio misura la politica dell'episodio e in quale direzione. Tre strati, mai sommati: riviste Q1 sottoposte a revisione tra pari (43 studi), documenti di lavoro (24) e una ricerca esplorativa a posteriori (11). Una mappa di chi aveva il potere di decidere, secondo la norma (124 righe di atto o norma, ciascuna con fonte primaria o contrassegnata come priva di fonte), e il peso di carte e viaggi nella spesa primaria per mandato. Nello strato delle riviste, 10 episodi non hanno studi idonei trovati, 10 hanno solo studi che non misurano la politica e 7 ne hanno almeno uno che la misura (4 senza riserve). Due modelli di IA (Grok e Gemini) hanno codificato ogni studio; nello strato delle riviste il loro accordo (kappa di Cohen) è 0,90 sulla forza di identificazione e 0,50 su se lo studio misura la politica. Non misura competenza e non classifica governi.
 
 ## Che cosa si afferma e che cosa no
 
@@ -118,7 +118,7 @@ Dove l'etichetta stampata e la serie pubblica differiscono per geografia o defin
 python3 make_provenance.py --verify
 ```
 
-ricalcola il `chain_hash` e ogni catena di acquisizione. La catena di hash è definita in `docs/it/METHODOLOGY.md`; l'idea di collegare i record tramite hash, in modo che la storia non possa essere riscritta senza essere rilevata, è di Haber e Stornetta (1991).
+ricalcola il `chain_hash` e le catene di acquisizione. La catena di hash è definita in `docs/it/METHODOLOGY.md`; l'idea di collegare i record tramite hash, in modo che la storia non possa essere riscritta senza essere rilevata, è di Haber e Stornetta (1991).
 
 ## Struttura
 
@@ -132,7 +132,7 @@ docs/<lang>/       methodology in five languages
 tests/             published numbers are test assertions
 ```
 
-Nell'albero ci sono anche: `assets/brand/` (la grafica del README, disegnata da `make_brand.py` a partire dagli output sigillati), `assets/demo/` (le registrazioni del terminale) e `tests_readme/` (il test che fissa i numeri della grafica del README e dei cinque file README).
+Nell'albero ci sono anche: `assets/brand/` (la grafica del README, disegnata da `make_brand.py` a partire dagli output sigillati), `assets/demo/` (le registrazioni del terminale) e `tests_readme/` (test della grafica del README, della parità tra le lingue e dei numeri principali).
 
 ## Come contribuire
 
@@ -166,7 +166,7 @@ Citare il concept DOI 10.5281/zenodo.23604103 (risolve sempre alla versione più
 
 ## Licenza
 
-Codice: Apache-2.0. Documentazione, dati derivati e figure: CC BY 4.0 (`LICENSES/`, `NOTICE`). I documenti di terze parti non vengono ridistribuiti; ciascuno è registrato tramite hash e URL. Il marchio del Codex Hash Research Laboratory (`assets/brand/lab-lockup-*.png`) resta fuori dalle due licenze; la grafica del README disegnata dal codice segue la licenza della documentazione.
+Codice: Apache-2.0. Documentazione, dati derivati e figure: CC BY 4.0 (`LICENSES/`, `NOTICE`). I file grezzi di terze parti vengono ridistribuiti dove la loro licenza lo permette; i documenti di grandi dimensioni (PDF, ZIP, fogli di calcolo, notizie) no, e sono registrati tramite hash e URL. Il marchio del Codex Hash Research Laboratory (`assets/brand/lab-lockup-*.png`) resta fuori dalle due licenze; la grafica del README disegnata dal codice segue la licenza della documentazione.
 
 ## Riferimenti di ancoraggio
 

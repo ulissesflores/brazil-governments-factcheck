@@ -288,6 +288,28 @@ class TestReadmes(unittest.TestCase):
             ):
                 self.assertIn(s, texto, f"{nome} lacks {s}")
 
+    def test_numeros_do_achado_na_ordem(self) -> None:
+        """The Finding prints total, not reproduced, rescued by an alternative and reproduced."""
+        linhas = _json("results.json")["linhas"]
+        nao = [x for x in linhas if x["veredito"] == "NAO_REPRODUZ"]
+        outra = sum(
+            any(s["veredito"] in ("REPRODUZ", "APROXIMADO") for s in x["sensibilidade"])
+            for x in nao
+        )
+        f = mb.measure()
+        esperado = [f["printed"], len(nao), outra, f["reproduce"], 1964, 2026]
+        q1 = _json("pesquisa-causal.json")["camadas"]["q1"]
+        for nome in LANGS.values():
+            texto = _readme(nome).replace("\u200e", "")
+            achado = texto.split("[!IMPORTANT]")[1].split("\n\n")[0]
+            self.assertEqual([int(n) for n in re.findall(r"\d+", achado)], esperado, nome)
+            tabela = [ln for ln in texto.split("\n") if ln.startswith("|")]
+            self.assertTrue(any("| 39 / 103 / 43 |" in ln for ln in tabela), nome)
+            self.assertTrue(any("| 10 / 10 / 7 |" in ln for ln in tabela), nome)
+            self.assertTrue(any("/ 279 / 229 |" in ln for ln in tabela), nome)
+            self.assertTrue(any("| 15 |" in ln for ln in tabela), nome)
+        self.assertEqual(sum(v[1] + v[2] > 0 for v in q1["por_episodio"].values()), 7)
+
     def test_selo_de_testes_conta_funcoes_de_teste(self) -> None:
         """The badge counts test functions, as its label says (pytest also counts cases)."""
         funcoes = sum(

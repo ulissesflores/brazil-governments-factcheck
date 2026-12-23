@@ -3,7 +3,7 @@
   "upload_type": "dataset",
   "version": "1.1.0",
   "access_right": "open",
-  "notes": "Concept DOI 10.5281/zenodo.23604103; version DOI of 1.0.1 10.5281/zenodo.23748065; version DOI of 1.1.0 10.5281/zenodo.23935141. Reproduce with python3 run_all.py (ends in provenance verified); the repository seal (chain_hash) is printed by make_provenance.py.",
+  "notes": "Concept DOI 10.5281/zenodo.23604103; version DOI of 1.0.1 10.5281/zenodo.23748065; version DOI of 1.1.0 10.5281/zenodo.23935141. Reproduce with python3 run_all.py (ends in run_all: OK); the repository seal (chain_hash) is printed by make_provenance.py.",
   "license": "cc-by-4.0",
   "creators": [
     {
