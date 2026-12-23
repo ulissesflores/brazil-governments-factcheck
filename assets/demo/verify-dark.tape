@@ -1,4 +1,4 @@
-# Records the integrity check and the test that locks the README numbers. Run from the repository root: vhs assets/demo/verify-dark.tape
+# Records the integrity check and the README tests. Run from the repository root: vhs assets/demo/verify-dark.tape
 Output assets/demo/verify-dark.gif
 Set Shell "bash"
 Set FontSize 16

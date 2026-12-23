@@ -94,8 +94,9 @@ dentro de uma mesma linha e foi substituído (ver `CHANGELOG.md`).
 
 ## 6. A regra de veredito
 
-Uma só regra, em `code/govfc/verdict.py`, aplicada de forma idêntica a todas as linhas e fixada antes de os
-resultados serem lidos. Seja *impresso* o número como impresso e *reproduzido* o número obtido
+Uma só regra, em `code/govfc/verdict.py`, aplicada de forma idêntica a todas as linhas. Nenhum registro data
+a regra antes dos resultados: o relatório exploratório
+da economia real já usa as mesmas duas tolerâncias, e o dos indicadores sociais usa outra. Seja *impresso* o número como impresso e *reproduzido* o número obtido
 sob a especificação primária.
 
 | Veredito | Condição |
@@ -209,7 +210,7 @@ sobre o PIB usam o denominador a preços de mercado.
 ## 12. Emendas datadas ao pré-registro
 
 O pré-registro original nunca é reescrito. Cada mudança é uma emenda datada, selada na mesma cadeia de
-hash antes de o dado que ela rege ser baixado ou calculado (15 até agora, em
+hash; algumas foram escritas depois de olhar dados ou resultados e o declaram, entre elas 08, 13 e 14 (15 até agora, em
 `data/raw/preregistro/`): 01, os grupos de comparação ("o mundo": mundo, América Latina e Caribe,
 renda média-alta e sete países latino-americanos, uma fonte por indicador), a dinâmica descritiva dentro
 de cada mandato e os semáforos de confiança do dado; 02, a visão em candle, a janela pré-Real e a regra
@@ -241,7 +242,7 @@ bases é desenhada como duas linhas e nunca é lida através da quebra.
 ## 14. A camada de literatura
 
 A única camada que fala de causas o faz pela boca dos autores de estudos revisados por pares, sob um
-protocolo de busca selado antes de buscar (emenda 07, modificada por 08, 09 e 10). Para cada episódio
+protocolo de busca selado antes de buscar (emenda 07, modificada por 08, 09, 10 e 12). Para cada episódio
 declarado (Plano Real, metas de inflação, Bolsa Família, crise de 2008, recessão de 2014-16, reformas
 trabalhista e da previdência, fiscalização do desmatamento, dívida externa e reservas, entre outros;
 27 episódios), duas consultas curtas (inglês e português) vão ao OpenAlex, e toda obra devolvida
@@ -254,7 +255,7 @@ de propensão, modelo estrutural ou de equilíbrio geral, entre outros, casados 
 Não há nota, soma nem veredito; a contagem por mandato reflete os anos decorridos e os episódios
 declarados, nunca a qualidade do governo nem o sentido dos resultados.
 
-Quatro rodadas estão publicadas com os seus números, e a escolha das consultas entre rodadas olhou só
+Cinco rodadas estão publicadas com os seus números, e a escolha das consultas entre rodadas olhou só
 para quantos trabalhos cada chamada devolveu, nunca para quais artigos apareceram: a rodada 07 (busca em
 texto completo ordenada por citações, teto 40) devolveu 1.329 trabalhos e incluiu 7; a rodada 08
 (título e resumo, por relevância, teto 100) devolveu 532 e incluiu 14; a rodada 09 (consultas

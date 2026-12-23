@@ -94,8 +94,9 @@ all'interno di una stessa riga ed è stato sostituito (vedi `CHANGELOG.md`).
 
 ## 6. La regola di verdetto
 
-Una sola regola, in `code/govfc/verdict.py`, applicata in modo identico a ogni riga e fissata prima che i
-risultati fossero letti. Sia *stampato* il numero così come stampato e *riprodotto* il numero ottenuto
+Una sola regola, in `code/govfc/verdict.py`, applicata in modo identico a ogni riga. Nessun registro data
+la regola prima dei risultati: il rapporto esplorativo
+sull'economia reale usa già le stesse due tolleranze, e quello sugli indicatori sociali un'altra. Sia *stampato* il numero così come stampato e *riprodotto* il numero ottenuto
 con la specifica primaria.
 
 | Verdetto | Condizione |
@@ -210,7 +211,7 @@ propria in N+P; i rapporti sul PIL usano il denominatore a prezzi di mercato.
 ## 12. Emendamenti datati alla preregistrazione
 
 La preregistrazione originale non viene mai riscritta. Ogni modifica è un emendamento datato, sigillato
-nella stessa catena di hash prima che il dato che governa sia scaricato o calcolato (15 finora, in
+nella stessa catena di hash; alcuni sono stati scritti dopo aver guardato dati o risultati e lo dichiarano, tra cui 08, 13 e 14 (15 finora, in
 `data/raw/preregistro/`): 01, i gruppi di confronto ("il mondo": mondo, America Latina e Caraibi, reddito
 medio-alto e sette paesi latinoamericani, una fonte per indicatore), la dinamica descrittiva dentro ogni
 mandato e i semafori di affidabilità del dato; 02, la vista a candele, la finestra pre-Real e la regola
@@ -244,7 +245,7 @@ attraverso la rottura.
 
 L'unico strato che parla di cause lo fa con le parole degli autori di studi sottoposti a revisione
 paritaria, sotto un protocollo di ricerca sigillato prima di cercare (emendamento 07, modificato da 08,
-09 e 10). Per ogni episodio dichiarato (Plano Real, obiettivi di inflazione, Bolsa Família, crisi del
+09, 10 e 12). Per ogni episodio dichiarato (Plano Real, obiettivi di inflazione, Bolsa Família, crisi del
 2008, recessione del 2014-16, riforme del lavoro e delle pensioni, controllo della deforestazione, debito
 estero e riserve, tra gli altri; 27 episodi), due interrogazioni brevi (inglese e portoghese)
 vanno a OpenAlex, e ogni lavoro restituito è elencato con il suo stato e il motivo dell'esclusione. Un
@@ -257,7 +258,7 @@ rivista. Fino a due frasi di risultato sono citate dall'abstract. Non c'è voto,
 conteggio per mandato riflette gli anni trascorsi e gli episodi dichiarati, mai la qualità del governo né il
 segno dei risultati.
 
-Quattro tornate sono pubblicate con i loro numeri, e la scelta delle interrogazioni tra le tornate ha
+Cinque tornate sono pubblicate con i loro numeri, e la scelta delle interrogazioni tra le tornate ha
 guardato solo a quanti lavori restituiva ogni chiamata, mai a quali articoli comparivano: la tornata 07
 (ricerca a testo pieno ordinata per citazioni, tetto 40) ha restituito 1.329 lavori e ne ha inclusi
 7; la tornata 08 (titolo e abstract, per rilevanza, tetto 100) ha restituito 532 e ne ha

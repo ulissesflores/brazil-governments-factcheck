@@ -41,7 +41,7 @@ A live URL may serve a newer version. A mismatch means "the source changed or th
 
 ## The verdict rule (constants)
 
-`code/govfc/verdict.py`: reproduces if the reproduced value rounds half up to the printed value at the printed precision; approximates if within **0.3 percentage points** (percentage rows) or **5 % relative** (any row); does not reproduce otherwise; not verified if no official series covers the printed window or year. The constants were fixed before the results were read and are pinned by `tests/test_verdict.py`.
+`code/govfc/verdict.py`: reproduces if the reproduced value rounds half up to the printed value at the printed precision; approximates if within **0.3 percentage points** (percentage rows) or **5 % relative** (any row); does not reproduce otherwise; not verified if no official series covers the printed window or year. No record dates the constants before the results (`docs/adr/0001-verdict-rule-order.md`); they are pinned by `tests/test_verdict.py`.
 
 ## What cannot be re-run
 

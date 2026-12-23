@@ -94,8 +94,9 @@ inside one row and was replaced (see `CHANGELOG.md`).
 
 ## 6. The verdict rule
 
-One rule, in `code/govfc/verdict.py`, applied identically to every row and fixed before the
-results were read. Let *printed* be the number as printed and *reproduced* the number obtained
+One rule, in `code/govfc/verdict.py`, applied identically to every row. No record dates
+the rule before the results: the exploratory report
+on the real economy already uses the same two tolerances, and the one on social indicators a different one. Let *printed* be the number as printed and *reproduced* the number obtained
 under the primary specification.
 
 | Verdict | Condition |
@@ -209,7 +210,7 @@ N+P; GDP shares use the denominator at market prices.
 ## 12. Dated amendments to the pre-registration
 
 The original pre-registration is never rewritten. Each change is a dated amendment, sealed in the
-same hash chain before the data it governs is downloaded or computed ({{n_emendas}} so far, in
+same hash chain; some were written after a look at data or results and say so, 08, 13 and 14 among them ({{n_emendas}} so far, in
 `data/raw/preregistro/`): 01, the comparison groups ("the world": world, Latin America and the
 Caribbean, upper-middle income and seven Latin American countries, one source per indicator), the
 descriptive dynamics inside each term and the data-confidence lights; 02, the candle view, the pre-Real
@@ -242,7 +243,7 @@ pre-registered and the trend included the term's own years. The terminal carries
 ## 14. The literature layer
 
 The only layer that speaks of causes does so in the words of the authors of peer-reviewed studies,
-under a search protocol sealed before searching (amendment 07, modified by 08, 09 and 10). For each
+under a search protocol sealed before searching (amendment 07, modified by 08, 09, 10 and 12). For each
 declared episode (Plano Real, inflation targeting, Bolsa Família, the 2008 crisis, the 2014-16
 recession, the labour and pension reforms, deforestation enforcement, external debt and reserves,
 among others; {{n_episodios}} episodes), two short queries (English and Portuguese) go to OpenAlex, and every
@@ -256,7 +257,7 @@ two result sentences are quoted from the abstract. There is no score, no sum and
 per term reflects the years elapsed and the episodes declared, never the quality of the government nor
 the direction of the results.
 
-Four rounds are published with their numbers, and the choice of queries between rounds looked only at
+Five rounds are published with their numbers, and the choice of queries between rounds looked only at
 how many works each call returned, never at which articles appeared: round 07 (full-text search sorted
 by citations, cap 40) returned {{lit07_trab}} works and included {{lit07_inc}}; round 08 (title and abstract, by
 relevance, cap 100) returned {{lit08_trab}} and included {{lit08_inc}}; round 09 (short queries, cap 200) returned

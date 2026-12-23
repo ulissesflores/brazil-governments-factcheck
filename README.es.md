@@ -2,10 +2,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-es-dark.svg">
-  <img alt="Radiografía de Brasil por Gobierno: cerca de la mitad de los números de un infográfico viral no se reproduce con datos públicos bajo una regla fijada en código, y cerca de un tercio de los meses desde 1964 queda fuera." src="assets/brand/banner-es-light.svg">
+  <img alt="Radiografía de Brasil por Gobierno: cerca de la mitad de los números de un infográfico viral no se reproduce con la serie pública primaria fijada en código, y cerca de un tercio de los meses desde 1964 queda fuera." src="assets/brand/banner-es-light.svg">
 </picture>
 
-**57 números de un infográfico viral con ocho columnas de gobiernos brasileños, comprobados uno a uno contra datos públicos bajo una regla fijada en código; después, la radiografía de lo que dejó fuera: 103 indicadores con cadena de hash, cada uno en los años que cubre su fuente, un índice prerregistrado de condiciones de vida y los estudios revisados por pares que un protocolo de búsqueda sellado encontró sobre cada episodio. Sin nota de mérito.**
+**57 números de un infográfico viral sobre gobiernos brasileños, comprobados contra datos públicos bajo una regla fijada en código, y un registro de lo que el infográfico dejó fuera. Sin nota de mérito.**
 
 [English](README.md) · [Português (Brasil)](README.pt-BR.md) · **Español** · [Italiano](README.it.md) · [עברית](README.he.md)
 
@@ -19,8 +19,8 @@
 </div>
 
 > [!IMPORTANT]
-> **Hallazgo.** El infográfico imprime 57 números. Bajo una única regla de veredicto fijada en código, 2 se reproducen con la precisión impresa a partir de datos públicos, 19 se aproximan, 29 no se reproducen y 7 no tienen serie ni observación para la ventana o el año impreso. Además deja fuera el 34,3% de los meses entre 1964 y 2026 (257,6 de 750,1): cinco gobiernos.
-> Este repositorio no otorga nota de mérito a ningún gobierno y no dice a quién favorecen las omisiones. La intención no puede medirse a partir de datos.
+> **Hallazgo.** De los 57 números del infográfico, 29 no se reproducen con la serie pública primaria y la ventana fijadas en código para cada uno (doce de ellos quedan dentro de la tolerancia con otra serie, ventana o forma de cálculo que el repositorio también probó). 2 se reproducen con la precisión impresa; los demás se aproximan o no pudieron comprobarse. Las especificaciones se fijaron después de una pasada exploratoria: esto es una descripción, no una prueba prerregistrada. El infográfico también deja fuera cinco gobiernos, cerca de un tercio de los meses entre 1964 y 2026.
+> Este repositorio no otorga nota de mérito a ningún gobierno. La intención no puede medirse a partir de datos.
 
 > [!NOTE]
 > El hebreo es una traducción automática, sin revisión humana de la presentación de derecha a izquierda.
@@ -35,7 +35,7 @@
 ## Qué aporta
 
 1. **Una regla de veredicto fijada en código** (`code/govfc/verdict.py`), aplicada a cada número del infográfico, con la especificación primaria declarada por indicador y cada alternativa probada informada como sensibilidad.
-2. **Datos con una cadena de hash (hash chain) desde el momento de la descarga.** Cada archivo se registra en un `manifest.jsonl` de solo adición (append-only), en el que cada línea lleva el hash de la anterior; después, el código, las pruebas, los datos, la documentación y los resultados listados en `output/provenance.json` se sellan con un único `chain_hash` SHA-256.
+2. **Datos con una cadena de hash (hash chain).** Cada archivo se registra en un `manifest.jsonl` de solo adición (append-only), en el que cada línea lleva el hash de la anterior (muchas entradas se registraron después de la descarga, con la fecha del archivo); después, el código, las pruebas, los datos, la documentación y los resultados listados en `output/provenance.json` se sellan con un único `chain_hash` SHA-256.
 3. **Un catálogo de quiebres de método y de regla** (229 entradas), con el motivo que da cada fuente (o un aviso explícito donde no da ninguno), el efecto medido donde dos métodos se solapan y qué celdas del infográfico cruzan cada quiebre; más una capa curada de 279 indicadores cuyas series nacionales suman 26.490 observaciones en `data/curated/observations.csv` (las filas de educación por estado van en un segundo archivo), con la edición de la fuente (vintage) en cada fila.
 
 ## De un vistazo
@@ -55,7 +55,7 @@ Los meses son días divididos por el mes medio; la breve Junta Militar cuenta de
 
 ## Inicio rápido
 
-El paso de pruebas de `run_all.py` necesita pytest y Pillow: ejecute antes `pip install -r requirements.txt`, en un entorno virtual. Sin ellos la ejecución termina con `run_all: FAILED` en el paso de pruebas. Sustituya `<repository-url>` por `https://github.com/ulissesflores/brazil-governments-factcheck`.
+El paso de pruebas de `run_all.py` necesita pytest y Pillow: ejecute antes `pip install -r requirements.txt`, en un entorno virtual. Sin ellos la ejecución termina con `run_all: FAILED` en el paso de pruebas. Sustituya `<repository-url>` por `https://github.com/ulissesflores/brazil-governments-factcheck` y `<repository>` por `brazil-governments-factcheck`.
 
 ```bash
 git clone <repository-url> && cd <repository>
@@ -68,12 +68,12 @@ La salida esperada termina con:
 run_all: OK [Track 1 (sealed series, no network)]
 ```
 
-La Vía 1 no necesita red: reconstruye la capa curada y los resultados a partir de las series selladas, ejecuta las pruebas y verifica el sello y cada cadena de adquisición. La Vía 2 (`python3 run_all.py --full`) empieza descargando de nuevo los archivos grandes de terceros de las colecciones de primer nivel que se conservan solo como hash más URL, y vuelve a ejecutar los scripts de derivación de las colecciones de economía y social (las colecciones anidadas se comprueban solo por hash). Véase `REPRODUCIBILITY.md`.
+La Vía 1 no necesita red: reconstruye la capa curada y los resultados a partir de las series selladas, ejecuta las pruebas y verifica el sello y las cadenas de adquisición. La Vía 2 (`python3 run_all.py --full`) empieza descargando de nuevo los archivos grandes de terceros de las colecciones de primer nivel que se conservan solo como hash más URL, y vuelve a ejecutar los scripts de derivación de las colecciones de economía y social (las colecciones anidadas se comprueban solo por hash). Nueve manifests registran rutas de la máquina que hizo las descargas: para esos archivos, la verificación cubre la cadena de registros, no los archivos, y la vía completa no los restaura en el clon. Véase `REPRODUCIBILITY.md`.
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/demo/verify-dark.gif">
-  <img alt="Grabación de la terminal: la verificación de procedencia recalcula el sello del repositorio y cada cadena de adquisición; después pasan las pruebas que fijan los números del README." src="assets/demo/verify-light.gif">
+  <img alt="Grabación de la terminal: la verificación de procedencia recalcula el sello del repositorio y las cadenas de adquisición; después pasan las pruebas del README." src="assets/demo/verify-light.gif">
 </picture>
 </p>
 
@@ -84,21 +84,23 @@ La Vía 1 no necesita red: reconstruye la capa curada y los resultados a partir 
   <img alt="Gráfico de barras de los números impresos por veredicto: la barra mayor son los que no se reproducen y la menor los que se reproducen con la precisión impresa." src="assets/brand/chart-es-light.svg">
 </picture>
 
-El infográfico rehecho (cada número se lee de `output/results.json`; `tests/test_figures.py` comprueba las etiquetas impresas):
+De los demás números, 19 se aproximan y 7 no tienen serie ni observación para la ventana o el año impreso. Los cinco gobiernos omitidos suman el 34,3% de los meses (257,6 de 750,1). La radiografía descrita abajo tiene 103 indicadores.
 
-![Marcador de veredictos](output/figures/placar.es.svg)
+El infográfico rehecho (cada número se lee de `output/results.json`; `tests/test_figures.py` comprueba las etiquetas de la figura redibujada por el código):
+
+![Marcador de veredictos: los números impresos y los reproducidos, celda por celda](output/figures/placar.es.svg)
 
 Cada celda muestra arriba el número impreso y abajo el número reproducido, con una marca de veredicto que nunca depende solo del color; un guion indica dónde no fue posible reproducir.
 
 ## Más allá de la infografía: las capas añadidas
 
-Cada capa siguiente fue especificada en una enmienda fechada y sellada en la cadena de hash antes de calcular sus números (15 enmiendas fechadas, nunca reescritas, en `data/raw/preregistro/`); las propias enmiendas registran los puntos en que una decisión vino después de mirar los datos. Las reglas de las cuatro primeras capas están en `docs/es/METHODOLOGY.md`, secciones 11 a 16; las de la capa de evidencia causal están en sus enmiendas.
+Las reglas de las capas siguientes están en los archivos de prerregistro de `data/raw/preregistro/`: el índice en el prerregistro de la fase dos, las capas y cambios posteriores en 15 enmiendas fechadas, nunca reescritas. La capa de deuda externa no tiene enmienda. Los propios archivos registran los puntos en que una decisión vino después de mirar los datos. Las reglas de las cuatro primeras capas están también en `docs/es/METHODOLOGY.md`, secciones 11 a 16; las de la capa de evidencia causal están en sus enmiendas.
 
-1. **Un índice compuesto de condiciones de vida** (39 ítems en 13 áreas, `output/indice.json`): cada ítem entra con una dirección de lectura establecida en un artículo de cuartil 1, salvo cuatro premisas económicas declaradas por el autor, puntuado contra metas congeladas 1995-2024, con pesos iguales declarados, escenarios publicados y 10.000 sorteos de pesos. Describe las condiciones durante cada mandato; no clasifica méritos.
+1. **Un índice compuesto de condiciones de vida** (39 ítems en 13 áreas, `output/indice.json`): cada ítem entra con una dirección de lectura establecida en un artículo de cuartil 1, salvo cuatro premisas económicas declaradas por el autor (más industria, menos consumo del gobierno, más apertura comercial, menos propiedad estatal), puntuado contra límites de referencia congelados 1995-2024, con pesos iguales declarados, escenarios publicados y 10.000 sorteos de pesos. Describe las condiciones durante cada mandato que cubre, y tendencias de largo plazo, como la esperanza de vida, empujan hacia arriba los mandatos más recientes; no clasifica méritos.
 2. **Un terminal de 103 indicadores en 19 dominios** (`output/terminal.json`, página `output/raio-x.html`), una base homogénea por celda, dos bases dibujadas como dos líneas y nunca empalmadas (las líneas derivadas de ingreso usan la encuesta comparable más reciente de cada año), y una lectura por mandato en tres capas separadas: el índice, Brasil menos América Latina en la misma fuente y la cuadrícula "inicio -> fin".
-3. **Una capa de literatura** (27 episodios, 5 rondas publicadas, 43 estudios, `output/literatura.json`): lo que estudios revisados por pares de cuartil 1 con diseño de identificación nombrado midieron sobre cada episodio, hallados por un protocolo de búsqueda sellado antes de buscar, toda obra devuelta listada con su motivo de exclusión, sin nota y sin veredicto.
+3. **Una capa de literatura** (27 episodios, 5 rondas publicadas, 43 estudios, `output/literatura.json`): estudios de cuartil 1 vinculados a los episodios, cuyo propio resumen nombra un diseño de identificación (diez de los episodios no tienen ninguno, y no todo estudio mide la política del episodio, ver la capa de evidencia causal), hallados por un protocolo de búsqueda sellado antes de buscar, toda obra devuelta listada con su motivo de exclusión, sin nota y sin veredicto.
 4. **Deuda externa y el costo de la deuda pública** (`data/raw/externo-fase3/`): los dos conceptos de deuda externa bruta del Banco Central mostrados por separado, su razón de deuda neta discontinuada mostrada tal como se publicó y nunca prolongada, y los intereses nominales y el resultado nominal del sector público; no se extrapola ningún valor de 2026 de la razón de deuda neta discontinuada (los niveles de deuda neta que el Banco Central aún publica quedan aparte).
-5. **Una capa de evidencia causal** (`output/pesquisa-causal.json`, enmiendas 14 y 15): para cada uno de los 27 episodios de política, qué midió la literatura de forma causal, con qué fuerza de identificación (cuatro niveles), si el estudio mide la política del episodio y en qué dirección. Tres capas, nunca sumadas: revistas Q1 revisadas por pares (43 estudios), documentos de trabajo (24) y una búsqueda exploratoria posterior (11). Un mapa de quién tenía el poder de decidir, según la norma (124 líneas de acto o norma, cada una con fuente primaria o marcada como sin fuente), y el peso de tarjetas y viajes en el gasto primario por mandato. En la capa de revistas, 10 episodios no tienen estudio elegible encontrado, 10 tienen solo estudios que no miden la política y 7 tienen al menos uno que la mide (4 sin reserva). Dos lectores (Grok y Gemini) codificaron cada estudio y la concordancia se informa con el kappa de Cohen. No mide competencia ni clasifica gobiernos.
+5. **Una capa de evidencia causal** (`output/pesquisa-causal.json`, enmiendas 14 y 15): para cada uno de los 27 episodios de política, qué midió la literatura de forma causal, con qué fuerza de identificación (cuatro niveles), si el estudio mide la política del episodio y en qué dirección. Tres capas, nunca sumadas: revistas Q1 revisadas por pares (43 estudios), documentos de trabajo (24) y una búsqueda exploratoria posterior (11). Un mapa de quién tenía el poder de decidir, según la norma (124 líneas de acto o norma, cada una con fuente primaria o marcada como sin fuente), y el peso de tarjetas y viajes en el gasto primario por mandato. En la capa de revistas, 10 episodios no tienen estudio elegible encontrado, 10 tienen solo estudios que no miden la política y 7 tienen al menos uno que la mide (4 sin reserva). Dos modelos de IA (Grok y Gemini) codificaron cada estudio; en la capa de revistas, su concordancia más allá del azar (kappa de Cohen) es de nueve décimos en la fuerza de identificación y de la mitad en si el estudio mide la política. No mide competencia ni clasifica gobiernos.
 
 ## Qué se afirma y qué no
 
@@ -116,7 +118,7 @@ Donde la etiqueta impresa y la serie pública difieren en geografía o definici�
 python3 make_provenance.py --verify
 ```
 
-recalcula el `chain_hash` y cada cadena de adquisición. La cadena de hash se define en `docs/es/METHODOLOGY.md`; la idea de enlazar registros mediante hashes para que la historia no pueda reescribirse sin ser detectada es de Haber y Stornetta (1991).
+recalcula el `chain_hash` y las cadenas de adquisición. La cadena de hash se define en `docs/es/METHODOLOGY.md`; la idea de enlazar registros mediante hashes para que la historia no pueda reescribirse sin ser detectada es de Haber y Stornetta (1991). Las figuras de `output/figures/` llevan impreso el sello de la última versión publicada, no el de esta rama: ningún dato cambió desde entonces, por eso no se redibujaron. Ese sello está registrado en `timestamps/`; para comprobarlo, abra la etiqueta de esa versión y ejecute el mismo comando.
 
 ## Estructura
 
@@ -130,7 +132,7 @@ docs/<lang>/       methodology in five languages
 tests/             published numbers are test assertions
 ```
 
-También en el árbol: `assets/brand/` (el arte del README, dibujado por `make_brand.py` a partir de las salidas selladas), `assets/demo/` (las grabaciones de la terminal) y `tests_readme/` (la prueba que fija los números del arte del README y de los cinco archivos README).
+También en el árbol: `assets/brand/` (el arte del README, dibujado por `make_brand.py` a partir de las salidas selladas), `assets/demo/` (las grabaciones de la terminal) y `tests_readme/` (pruebas del arte del README, de la paridad entre idiomas y de los números principales).
 
 ## Cómo contribuir
 
@@ -145,9 +147,11 @@ Un veredicto, una edición de fuente o un quiebre de método que parezca erróne
 
 Carlos Ulisses Flores. ORCID [0000-0002-6034-7765](https://orcid.org/0000-0002-6034-7765) · [ulissesflores.com](https://ulissesflores.com) · [Lattes](http://lattes.cnpq.br/6905246706890561)
 
+[Página del proyecto](https://ulissesflores.com/es/repositorios/brazil-governments-factcheck)
+
 ## Cita
 
-Cite el concept DOI 10.5281/zenodo.23604103 (resuelve siempre a la versión más reciente); una ejecución concreta se cita por su DOI de versión, mostrado en el registro de Zenodo de cada release. Versiones: 1.1.0 (capa de evidencia causal, enmiendas 14 y 15) DOI de versión 10.5281/zenodo.23874109; 1.0.1 (fe de erratas de la deuda externa, ronda 11, enmiendas 12 y 13) DOI de versión 10.5281/zenodo.23748065; 1.0.0 DOI de versión 10.5281/zenodo.23604137. Metadatos: `CITATION.cff`, `codemeta.json`.
+Cite el concept DOI 10.5281/zenodo.23604103 (resuelve siempre a la versión más reciente); una ejecución concreta se cita por su DOI de versión, mostrado en el registro de Zenodo de cada release. Versiones: 1.1.0 (capa de evidencia causal, enmiendas 14 y 15) DOI de versión https://doi.org/10.5281/zenodo.23935141 (versión candidata: 10.5281/zenodo.23874109); 1.0.1 (fe de erratas de la deuda externa, ronda 11, enmiendas 12 y 13) DOI de versión 10.5281/zenodo.23748065; 1.0.0 DOI de versión 10.5281/zenodo.23604137. Metadatos: `CITATION.cff`, `codemeta.json`.
 
 ```bibtex
 @misc{flores2026raiox,
@@ -162,7 +166,7 @@ Cite el concept DOI 10.5281/zenodo.23604103 (resuelve siempre a la versión más
 
 ## Licencia
 
-Código: Apache-2.0. Documentación, datos derivados y figuras: CC BY 4.0 (`LICENSES/`, `NOTICE`). Los documentos de terceros no se redistribuyen; cada uno se registra por hash y URL. La marca del Codex Hash Research Laboratory (`assets/brand/lab-lockup-*.png`) queda fuera de las dos licencias; el arte del README dibujado por código sigue la licencia de la documentación.
+Código: Apache-2.0. Documentación, datos derivados y figuras: CC BY 4.0 (`LICENSES/`, `NOTICE`). Los archivos brutos de terceros se redistribuyen donde su licencia lo permite; los documentos grandes (PDF, ZIP, hojas de cálculo, noticias) no, y quedan registrados por hash y URL. La marca del Codex Hash Research Laboratory (`assets/brand/lab-lockup-*.png`) queda fuera de las dos licencias; el arte del README dibujado por código sigue la licencia de la documentación.
 
 ## Referencias ancla
 

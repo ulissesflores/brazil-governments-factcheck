@@ -92,6 +92,7 @@ def _alvo(destino: str) -> str:
     destino = re.sub(
         r"docs/(?:en|pt-BR|es|it|he)/METHODOLOGY\.md", "docs/<lang>/METHODOLOGY.md", destino
     )
+    destino = re.sub(r"(ulissesflores\.com)/(?:en|es|it|he)/", r"\1/", destino)
     return re.sub(r"placar\.(?:en|pt-BR|es|it|he)\.svg", "placar.<lang>.svg", destino)
 
 
@@ -287,6 +288,31 @@ class TestReadmes(unittest.TestCase):
             ):
                 self.assertIn(s, texto, f"{nome} lacks {s}")
 
+    def test_numeros_do_achado_na_ordem(self) -> None:
+        """The Finding prints total, not reproduced, rescued by an alternative and reproduced."""
+        linhas = _json("results.json")["linhas"]
+        nao = [x for x in linhas if x["veredito"] == "NAO_REPRODUZ"]
+        outra = sum(
+            any(s["veredito"] in ("REPRODUZ", "APROXIMADO") for s in x["sensibilidade"])
+            for x in nao
+        )
+        f = mb.measure()
+        self.assertEqual(outra, 12)
+        doze = {"en": "twelve", "pt-BR": "doze", "es": "doce", "it": "dodici", "he": "שנים-עשר"}
+        esperado = [f["printed"], len(nao), f["reproduce"], 1964, 2026]
+        q1 = _json("pesquisa-causal.json")["camadas"]["q1"]
+        for lang, nome in LANGS.items():
+            texto = _readme(nome).replace("\u200e", "")
+            achado = texto.split("[!IMPORTANT]")[1].split("\n\n")[0]
+            self.assertEqual([int(n) for n in re.findall(r"\d+", achado)], esperado, nome)
+            self.assertIn(doze[lang], achado, nome)
+            tabela = [ln for ln in texto.split("\n") if ln.startswith("|")]
+            self.assertTrue(any("| 39 / 103 / 43 |" in ln for ln in tabela), nome)
+            self.assertTrue(any("| 10 / 10 / 7 |" in ln for ln in tabela), nome)
+            self.assertTrue(any("/ 279 / 229 |" in ln for ln in tabela), nome)
+            self.assertTrue(any("| 15 |" in ln for ln in tabela), nome)
+        self.assertEqual(sum(v[1] + v[2] > 0 for v in q1["por_episodio"].values()), 7)
+
     def test_selo_de_testes_conta_funcoes_de_teste(self) -> None:
         """The badge counts test functions, as its label says (pytest also counts cases)."""
         funcoes = sum(
@@ -372,16 +398,23 @@ class TestReadmes(unittest.TestCase):
         for arq in alvos:
             self.assertNotIn("/Users/", arq.read_text(encoding="utf-8"), arq.name)
 
-    def test_rodape_das_figuras_traz_o_selo_atual(self) -> None:
-        """The scoreboard and area figures show the first 16 digits of the current seal."""
-        selo = json.loads((RAIZ / "output" / "provenance.json").read_text(encoding="utf-8"))[
-            "chain_hash"
-        ][:16]
+    def test_rodape_das_figuras_traz_o_selo_da_versao_publicada(self) -> None:
+        """The scoreboard and area figures print the recorded seal of the last release."""
+        registro = json.loads(
+            (RAIZ / "timestamps" / "seal-v1.1.0.json").read_text(encoding="utf-8")
+        )
+        self.assertEqual(registro["release"], "v1.1.0")
+        self.assertEqual(registro["files"], 2551)
+        self.assertRegex(registro["chain_hash"], r"^c23484478cd818e3[0-9a-f]{48}$")
         figuras = sorted((RAIZ / "output" / "figures").glob("*.??*.svg"))
         figuras = [f for f in figuras if f.name.split(".")[0] in ("placar", "areas")]
         self.assertEqual(len(figuras), 10)
         for arq in figuras:
-            self.assertIn(f"SHA-256: {selo} ", arq.read_text(encoding="utf-8"), arq.name)
+            self.assertIn(
+                f"SHA-256: {registro['chain_hash'][:16]} ",
+                arq.read_text(encoding="utf-8"),
+                arq.name,
+            )
 
 
 if __name__ == "__main__":

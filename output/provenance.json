@@ -1,10 +1,10 @@
 {
   "algorithm": "sha256-chain",
-  "chain_hash": "c23484478cd818e330b9ec8a59aa4a085e517dddfa176dc0c56f1a5de87a0304",
+  "chain_hash": "fb5e20d4c99dc5bf21413bc3e0dd00acf6e438531cbf84a787549ca0c49594a1",
   "files": [
     {
       "path": "REPRODUCIBILITY.md",
-      "sha256": "af77094e262b3c76d0eb4e1cd4ef0bde1fedfba2aea34f0fcb12eeb97aa9c289"
+      "sha256": "44605d27654e2c9992d3966e3011c0b80cf343223a609a20af24f67b6a0c1abb"
     },
     {
       "path": "code/govfc/__init__.py",
@@ -10027,12 +10027,16 @@
       "sha256": "eaf79715abaf5aefee7dadf1c00f715e4dcde29d1e8f4b5edc80c1fbd3f863c5"
     },
     {
+      "path": "docs/adr/0001-verdict-rule-order.md",
+      "sha256": "658f04db4f3e93311eeae4edf45da2bc6cdefa10b477153ee60b60466d171f69"
+    },
+    {
       "path": "docs/en/METHODOLOGY.md",
-      "sha256": "72a60fb7465515baf0ffee448ca4f2ff10cf621a2b226855960329f519279f32"
+      "sha256": "2f0d56bb98d6407c571fc888cec0f5b46372671c9596279368b1fa623b934203"
     },
     {
       "path": "docs/es/METHODOLOGY.md",
-      "sha256": "300a84016112ed65ef2f4b29556e9d5b4367360d8c1a1228c63a802bfbeebf46"
+      "sha256": "1bb088d1a98389d3f76451cd85746bda249f46061ab020357a6bc5883dcbf822"
     },
     {
       "path": "docs/es/README.md",
@@ -10040,7 +10044,7 @@
     },
     {
       "path": "docs/he/METHODOLOGY.md",
-      "sha256": "58eafc18eafe0ca01c149ca8a156709eb3f4469959995e11a72933b90a508b54"
+      "sha256": "8602d73bd90ad5af334e0362429dd9b83d842602e989cbb4264f73a12c89a8d3"
     },
     {
       "path": "docs/he/README.md",
@@ -10048,7 +10052,7 @@
     },
     {
       "path": "docs/it/METHODOLOGY.md",
-      "sha256": "f2614f11926e763bdc6b88fe74edc9777c14b3f701c96b588dab085382b56627"
+      "sha256": "9484c90cef3f127e6434862a8258d92013954ab152aca0fb7340489ff07ad573"
     },
     {
       "path": "docs/it/README.md",
@@ -10056,7 +10060,7 @@
     },
     {
       "path": "docs/pt-BR/METHODOLOGY.md",
-      "sha256": "a5b200a22b1f32f467e64445e16ab48ea8d03fe694f2d3341db1e2da472722fc"
+      "sha256": "e7042bb7c19d297a22c32ac1635da8b4bccd5b92cb7459d31ffa3512b3285a34"
     },
     {
       "path": "docs/pt-BR/README.md",
