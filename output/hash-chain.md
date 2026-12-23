@@ -1,6 +1,6 @@
 # Hash chain
 
-chain_hash: `34f9654728449e3b2d96e86bdf2bf82dec191f9454b9e80d26c3ca7ca214ceef`
+chain_hash: `fb5e20d4c99dc5bf21413bc3e0dd00acf6e438531cbf84a787549ca0c49594a1`
 
 | file | sha256 |
 |---|---|
@@ -2510,15 +2510,15 @@ chain_hash: `34f9654728449e3b2d96e86bdf2bf82dec191f9454b9e80d26c3ca7ca214ceef`
 | `data/raw/vdem-fase2/quebras.csv` | `82914404df2337e07a46e5726ec18477edea5b28b20427701f8e5cdcba4e7c74` |
 | `data/raw/vdem-fase2/series/conferencia-saida.txt` | `4bd12b1bc187b284066bc5fc0b56a784d10ad896500be9c4aea56d6a564d6f86` |
 | `data/raw/vdem-fase2/series/vdem_brasil_v16.csv` | `eaf79715abaf5aefee7dadf1c00f715e4dcde29d1e8f4b5edc80c1fbd3f863c5` |
-| `docs/adr/0001-verdict-rule-order.md` | `89d22f713c4e9cae677515a495b3e8d2c518129b91806ffc1a6be9ecf6ede9c3` |
-| `docs/en/METHODOLOGY.md` | `ac504ea26721187e505cd70e1bb08452766bb2bbdaecff357a5bc493bce066e4` |
-| `docs/es/METHODOLOGY.md` | `504540d33c6ec9d28ead0f9ca9910bf388110fb4f3a4b4dd97b753355c23c22d` |
+| `docs/adr/0001-verdict-rule-order.md` | `658f04db4f3e93311eeae4edf45da2bc6cdefa10b477153ee60b60466d171f69` |
+| `docs/en/METHODOLOGY.md` | `2f0d56bb98d6407c571fc888cec0f5b46372671c9596279368b1fa623b934203` |
+| `docs/es/METHODOLOGY.md` | `1bb088d1a98389d3f76451cd85746bda249f46061ab020357a6bc5883dcbf822` |
 | `docs/es/README.md` | `1a7fc0a15d1ccfad3e28bc59b2d830bc217d23422f772a4ffd0fa7b7b92b09aa` |
-| `docs/he/METHODOLOGY.md` | `ed1eff2c8aa6d98b2da2302fa5c591f45185ff68603548db317af42dcc0b12e9` |
+| `docs/he/METHODOLOGY.md` | `8602d73bd90ad5af334e0362429dd9b83d842602e989cbb4264f73a12c89a8d3` |
 | `docs/he/README.md` | `186caf72a136cd51d23a45e1a05458631300c27894bd43bc13152133af4361f0` |
-| `docs/it/METHODOLOGY.md` | `a8e0e3018099c495b5cf1f30ba1b63ddee8ae949417777209bfea35ce1bbbde3` |
+| `docs/it/METHODOLOGY.md` | `9484c90cef3f127e6434862a8258d92013954ab152aca0fb7340489ff07ad573` |
 | `docs/it/README.md` | `0ee257922d7cf88280a754dbb56699c88989f89140fb975ff7d9097e5637ac93` |
-| `docs/pt-BR/METHODOLOGY.md` | `c1e432fb0791ff38a0f27b1dbbe60b9c77e1011d80c3365b4d8bf0496cd10ab9` |
+| `docs/pt-BR/METHODOLOGY.md` | `e7042bb7c19d297a22c32ac1635da8b4bccd5b92cb7459d31ffa3512b3285a34` |
 | `docs/pt-BR/README.md` | `087590dd133468fe206118960d1907849087f3d6f3a33e365b22b90b03752777` |
 | `docs/references-q1.bib` | `57491dab72800d40e5725440f135c14d8322eb4da42c9b2587e428ef1b0174e2` |
 | `docs/references.bib` | `558ded10ca7749427d5e02bce6a15cda81b6beff9399ad2fe1c30627667b5870` |

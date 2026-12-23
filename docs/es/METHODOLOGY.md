@@ -96,7 +96,7 @@ dentro de una misma fila y fue reemplazado (véase `CHANGELOG.md`).
 
 Una sola regla, en `code/govfc/verdict.py`, aplicada de forma idéntica a todas las filas. Ningún registro fecha
 la regla antes de los resultados: el informe exploratorio
-de la economía real ya usa las mismas dos tolerancias, y el de los indicadores sociales usa una más amplia. Sea *impreso* el número tal como está impreso y *reproducido* el número obtenido
+de la economía real ya usa las mismas dos tolerancias, y el de los indicadores sociales usa otra. Sea *impreso* el número tal como está impreso y *reproducido* el número obtenido
 bajo la especificación primaria.
 
 | Veredicto | Condición |
@@ -211,7 +211,7 @@ N+P; las razones sobre el PIB usan el denominador a precios de mercado.
 ## 12. Enmiendas fechadas al prerregistro
 
 El prerregistro original nunca se reescribe. Cada cambio es una enmienda fechada, sellada en la misma
-cadena de hash antes de que el dato que rige sea descargado o calculado (15 hasta ahora, en
+cadena de hash; algunas se escribieron después de mirar datos o resultados y lo declaran, entre ellas 08, 13 y 14 (15 hasta ahora, en
 `data/raw/preregistro/`): 01, los grupos de comparación ("el mundo": mundo, América Latina y el Caribe,
 renta media-alta y siete países latinoamericanos, una fuente por indicador), la dinámica descriptiva
 dentro de cada mandato y los semáforos de confianza del dato; 02, la vista en velas, la ventana pre-Real
@@ -245,7 +245,7 @@ través del quiebre.
 ## 14. La capa de literatura
 
 La única capa que habla de causas lo hace en palabras de los autores de estudios revisados por pares,
-bajo un protocolo de búsqueda sellado antes de buscar (enmienda 07, modificada por 08, 09 y 10). Para
+bajo un protocolo de búsqueda sellado antes de buscar (enmienda 07, modificada por 08, 09, 10 y 12). Para
 cada episodio declarado (Plan Real, metas de inflación, Bolsa Família, crisis de 2008, recesión de
 2014-16, reformas laboral y de pensiones, fiscalización de la deforestación, deuda externa y reservas,
 entre otros; 27 episodios), dos consultas cortas (inglés y portugués) van a OpenAlex, y toda

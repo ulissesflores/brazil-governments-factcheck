@@ -1,6 +1,6 @@
 {
   "algorithm": "sha256-chain",
-  "chain_hash": "34f9654728449e3b2d96e86bdf2bf82dec191f9454b9e80d26c3ca7ca214ceef",
+  "chain_hash": "fb5e20d4c99dc5bf21413bc3e0dd00acf6e438531cbf84a787549ca0c49594a1",
   "files": [
     {
       "path": "REPRODUCIBILITY.md",
@@ -10028,15 +10028,15 @@
     },
     {
       "path": "docs/adr/0001-verdict-rule-order.md",
-      "sha256": "89d22f713c4e9cae677515a495b3e8d2c518129b91806ffc1a6be9ecf6ede9c3"
+      "sha256": "658f04db4f3e93311eeae4edf45da2bc6cdefa10b477153ee60b60466d171f69"
     },
     {
       "path": "docs/en/METHODOLOGY.md",
-      "sha256": "ac504ea26721187e505cd70e1bb08452766bb2bbdaecff357a5bc493bce066e4"
+      "sha256": "2f0d56bb98d6407c571fc888cec0f5b46372671c9596279368b1fa623b934203"
     },
     {
       "path": "docs/es/METHODOLOGY.md",
-      "sha256": "504540d33c6ec9d28ead0f9ca9910bf388110fb4f3a4b4dd97b753355c23c22d"
+      "sha256": "1bb088d1a98389d3f76451cd85746bda249f46061ab020357a6bc5883dcbf822"
     },
     {
       "path": "docs/es/README.md",
@@ -10044,7 +10044,7 @@
     },
     {
       "path": "docs/he/METHODOLOGY.md",
-      "sha256": "ed1eff2c8aa6d98b2da2302fa5c591f45185ff68603548db317af42dcc0b12e9"
+      "sha256": "8602d73bd90ad5af334e0362429dd9b83d842602e989cbb4264f73a12c89a8d3"
     },
     {
       "path": "docs/he/README.md",
@@ -10052,7 +10052,7 @@
     },
     {
       "path": "docs/it/METHODOLOGY.md",
-      "sha256": "a8e0e3018099c495b5cf1f30ba1b63ddee8ae949417777209bfea35ce1bbbde3"
+      "sha256": "9484c90cef3f127e6434862a8258d92013954ab152aca0fb7340489ff07ad573"
     },
     {
       "path": "docs/it/README.md",
@@ -10060,7 +10060,7 @@
     },
     {
       "path": "docs/pt-BR/METHODOLOGY.md",
-      "sha256": "c1e432fb0791ff38a0f27b1dbbe60b9c77e1011d80c3365b4d8bf0496cd10ab9"
+      "sha256": "e7042bb7c19d297a22c32ac1635da8b4bccd5b92cb7459d31ffa3512b3285a34"
     },
     {
       "path": "docs/pt-BR/README.md",

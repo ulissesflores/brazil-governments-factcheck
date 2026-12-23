@@ -398,16 +398,23 @@ class TestReadmes(unittest.TestCase):
         for arq in alvos:
             self.assertNotIn("/Users/", arq.read_text(encoding="utf-8"), arq.name)
 
-    def test_rodape_das_figuras_traz_o_selo_atual(self) -> None:
-        """The scoreboard and area figures show the first 16 digits of the current seal."""
-        selo = json.loads((RAIZ / "output" / "provenance.json").read_text(encoding="utf-8"))[
-            "chain_hash"
-        ][:16]
+    def test_rodape_das_figuras_traz_o_selo_da_versao_publicada(self) -> None:
+        """The scoreboard and area figures print the recorded seal of the last release."""
+        registro = json.loads(
+            (RAIZ / "timestamps" / "seal-v1.1.0.json").read_text(encoding="utf-8")
+        )
+        self.assertEqual(registro["release"], "v1.1.0")
+        self.assertEqual(registro["files"], 2551)
+        self.assertRegex(registro["chain_hash"], r"^c23484478cd818e3[0-9a-f]{48}$")
         figuras = sorted((RAIZ / "output" / "figures").glob("*.??*.svg"))
         figuras = [f for f in figuras if f.name.split(".")[0] in ("placar", "areas")]
         self.assertEqual(len(figuras), 10)
         for arq in figuras:
-            self.assertIn(f"SHA-256: {selo} ", arq.read_text(encoding="utf-8"), arq.name)
+            self.assertIn(
+                f"SHA-256: {registro['chain_hash'][:16]} ",
+                arq.read_text(encoding="utf-8"),
+                arq.name,
+            )
 
 
 if __name__ == "__main__":

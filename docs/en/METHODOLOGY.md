@@ -96,7 +96,7 @@ inside one row and was replaced (see `CHANGELOG.md`).
 
 One rule, in `code/govfc/verdict.py`, applied identically to every row. No record dates
 the rule before the results: the exploratory report
-on the real economy already uses the same two tolerances, and the one on social indicators a looser one. Let *printed* be the number as printed and *reproduced* the number obtained
+on the real economy already uses the same two tolerances, and the one on social indicators a different one. Let *printed* be the number as printed and *reproduced* the number obtained
 under the primary specification.
 
 | Verdict | Condition |
@@ -210,7 +210,7 @@ N+P; GDP shares use the denominator at market prices.
 ## 12. Dated amendments to the pre-registration
 
 The original pre-registration is never rewritten. Each change is a dated amendment, sealed in the
-same hash chain before the data it governs is downloaded or computed (15 so far, in
+same hash chain; some were written after a look at data or results and say so, 08, 13 and 14 among them (15 so far, in
 `data/raw/preregistro/`): 01, the comparison groups ("the world": world, Latin America and the
 Caribbean, upper-middle income and seven Latin American countries, one source per indicator), the
 descriptive dynamics inside each term and the data-confidence lights; 02, the candle view, the pre-Real
@@ -243,7 +243,7 @@ pre-registered and the trend included the term's own years. The terminal carries
 ## 14. The literature layer
 
 The only layer that speaks of causes does so in the words of the authors of peer-reviewed studies,
-under a search protocol sealed before searching (amendment 07, modified by 08, 09 and 10). For each
+under a search protocol sealed before searching (amendment 07, modified by 08, 09, 10 and 12). For each
 declared episode (Plano Real, inflation targeting, Bolsa Família, the 2008 crisis, the 2014-16
 recession, the labour and pension reforms, deforestation enforcement, external debt and reserves,
 among others; 27 episodes), two short queries (English and Portuguese) go to OpenAlex, and every

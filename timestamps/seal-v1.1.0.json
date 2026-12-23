@@ -1,0 +1,8 @@
+{
+  "release": "v1.1.0",
+  "commit": "8ce70780fd5f798a9c4f3476044d56edd241fe6c",
+  "algorithm": "sha256-chain",
+  "chain_hash": "c23484478cd818e330b9ec8a59aa4a085e517dddfa176dc0c56f1a5de87a0304",
+  "files": 2551,
+  "verify": "git checkout v1.1.0 && python3 make_provenance.py --verify"
+}
