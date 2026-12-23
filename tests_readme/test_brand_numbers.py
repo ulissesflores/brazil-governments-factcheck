@@ -297,12 +297,15 @@ class TestReadmes(unittest.TestCase):
             for x in nao
         )
         f = mb.measure()
-        esperado = [f["printed"], len(nao), outra, f["reproduce"], 1964, 2026]
+        self.assertEqual(outra, 12)
+        doze = {"en": "twelve", "pt-BR": "doze", "es": "doce", "it": "dodici", "he": "שנים-עשר"}
+        esperado = [f["printed"], len(nao), f["reproduce"], 1964, 2026]
         q1 = _json("pesquisa-causal.json")["camadas"]["q1"]
-        for nome in LANGS.values():
+        for lang, nome in LANGS.items():
             texto = _readme(nome).replace("\u200e", "")
             achado = texto.split("[!IMPORTANT]")[1].split("\n\n")[0]
             self.assertEqual([int(n) for n in re.findall(r"\d+", achado)], esperado, nome)
+            self.assertIn(doze[lang], achado, nome)
             tabela = [ln for ln in texto.split("\n") if ln.startswith("|")]
             self.assertTrue(any("| 39 / 103 / 43 |" in ln for ln in tabela), nome)
             self.assertTrue(any("| 10 / 10 / 7 |" in ln for ln in tabela), nome)

@@ -1,10 +1,10 @@
 # Hash chain
 
-chain_hash: `c23484478cd818e330b9ec8a59aa4a085e517dddfa176dc0c56f1a5de87a0304`
+chain_hash: `34f9654728449e3b2d96e86bdf2bf82dec191f9454b9e80d26c3ca7ca214ceef`
 
 | file | sha256 |
 |---|---|
-| `REPRODUCIBILITY.md` | `af77094e262b3c76d0eb4e1cd4ef0bde1fedfba2aea34f0fcb12eeb97aa9c289` |
+| `REPRODUCIBILITY.md` | `44605d27654e2c9992d3966e3011c0b80cf343223a609a20af24f67b6a0c1abb` |
 | `code/govfc/__init__.py` | `22b5ee74815a6b3133555ad2343f529c8acb259c9a3f5d332e036c149e420a27` |
 | `code/govfc/auditoria.py` | `6b84e9ef394eb8772b5b3979037f4a4b19759144b35964ef37e41101051c12e9` |
 | `code/govfc/build_results.py` | `bb0a59d7dd26c7e56bdc685f5c75e9e619bd4b853b9dbb3a3a2447a6546b443d` |
@@ -2510,14 +2510,15 @@ chain_hash: `c23484478cd818e330b9ec8a59aa4a085e517dddfa176dc0c56f1a5de87a0304`
 | `data/raw/vdem-fase2/quebras.csv` | `82914404df2337e07a46e5726ec18477edea5b28b20427701f8e5cdcba4e7c74` |
 | `data/raw/vdem-fase2/series/conferencia-saida.txt` | `4bd12b1bc187b284066bc5fc0b56a784d10ad896500be9c4aea56d6a564d6f86` |
 | `data/raw/vdem-fase2/series/vdem_brasil_v16.csv` | `eaf79715abaf5aefee7dadf1c00f715e4dcde29d1e8f4b5edc80c1fbd3f863c5` |
-| `docs/en/METHODOLOGY.md` | `72a60fb7465515baf0ffee448ca4f2ff10cf621a2b226855960329f519279f32` |
-| `docs/es/METHODOLOGY.md` | `300a84016112ed65ef2f4b29556e9d5b4367360d8c1a1228c63a802bfbeebf46` |
+| `docs/adr/0001-verdict-rule-order.md` | `89d22f713c4e9cae677515a495b3e8d2c518129b91806ffc1a6be9ecf6ede9c3` |
+| `docs/en/METHODOLOGY.md` | `ac504ea26721187e505cd70e1bb08452766bb2bbdaecff357a5bc493bce066e4` |
+| `docs/es/METHODOLOGY.md` | `504540d33c6ec9d28ead0f9ca9910bf388110fb4f3a4b4dd97b753355c23c22d` |
 | `docs/es/README.md` | `1a7fc0a15d1ccfad3e28bc59b2d830bc217d23422f772a4ffd0fa7b7b92b09aa` |
-| `docs/he/METHODOLOGY.md` | `58eafc18eafe0ca01c149ca8a156709eb3f4469959995e11a72933b90a508b54` |
+| `docs/he/METHODOLOGY.md` | `ed1eff2c8aa6d98b2da2302fa5c591f45185ff68603548db317af42dcc0b12e9` |
 | `docs/he/README.md` | `186caf72a136cd51d23a45e1a05458631300c27894bd43bc13152133af4361f0` |
-| `docs/it/METHODOLOGY.md` | `f2614f11926e763bdc6b88fe74edc9777c14b3f701c96b588dab085382b56627` |
+| `docs/it/METHODOLOGY.md` | `a8e0e3018099c495b5cf1f30ba1b63ddee8ae949417777209bfea35ce1bbbde3` |
 | `docs/it/README.md` | `0ee257922d7cf88280a754dbb56699c88989f89140fb975ff7d9097e5637ac93` |
-| `docs/pt-BR/METHODOLOGY.md` | `a5b200a22b1f32f467e64445e16ab48ea8d03fe694f2d3341db1e2da472722fc` |
+| `docs/pt-BR/METHODOLOGY.md` | `c1e432fb0791ff38a0f27b1dbbe60b9c77e1011d80c3365b4d8bf0496cd10ab9` |
 | `docs/pt-BR/README.md` | `087590dd133468fe206118960d1907849087f3d6f3a33e365b22b90b03752777` |
 | `docs/references-q1.bib` | `57491dab72800d40e5725440f135c14d8322eb4da42c9b2587e428ef1b0174e2` |
 | `docs/references.bib` | `558ded10ca7749427d5e02bce6a15cda81b6beff9399ad2fe1c30627667b5870` |
@@ -2558,4 +2559,4 @@ chain_hash: `c23484478cd818e330b9ec8a59aa4a085e517dddfa176dc0c56f1a5de87a0304`
 
 ## Informational (NOT hashed)
 
-- Python 3.15.2 on Darwin
+- Python 3.15.3 on Darwin

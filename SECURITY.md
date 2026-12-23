@@ -1,6 +1,6 @@
 # Security policy
 
-This repository is a reproducible fact-check with hash-chained public data and a pre-registered verdict rule. It runs no service and accepts no user data. The code can use an optional OpenAlex API key that the person running it provides (the environment variable `OPENALEX_API_KEY` or a key file in their own configuration folder); the key is sent only to `api.openalex.org` as a request header, is never written to the repository, the manifests or the output, and no key is stored here.
+This repository is a reproducible fact-check with hash-chained public data and one verdict rule fixed in code. It runs no service and accepts no user data. The code can use an optional OpenAlex API key that the person running it provides (the environment variable `OPENALEX_API_KEY` or a key file in their own configuration folder); the key is sent only to `api.openalex.org` as a request header, is never written to the repository, the manifests or the output, and no key is stored here.
 
 ## What counts as a security issue here
 

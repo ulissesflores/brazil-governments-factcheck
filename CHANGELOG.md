@@ -2,6 +2,13 @@
 
 Format: Keep a Changelog; versioning: SemVer. 1.0.0 is the first release and the one that mints the DOI (concept DOI added at the final tag).
 
+## Unreleased
+
+### Corrected
+* The documentation said that the verdict rule was fixed before the results were read. No record shows that order, so the text now states only what can be checked: one rule, in code, applied identically to every row (`docs/adr/0001-verdict-rule-order.md`). No number and no verdict changes.
+* The methodology lists five published search rounds; it said four.
+* The translated READMEs are at the root again, next to the English one.
+
 ## [1.1.0] - 2026-11-01
 
 Concept DOI 10.5281/zenodo.23604103 (unchanged); version DOI 10.5281/zenodo.23935141 (the v1.1.0-rc1 release has 10.5281/zenodo.23874109, which the files of the final tag carry).

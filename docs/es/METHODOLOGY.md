@@ -94,8 +94,9 @@ dentro de una misma fila y fue reemplazado (véase `CHANGELOG.md`).
 
 ## 6. La regla de veredicto
 
-Una sola regla, en `code/govfc/verdict.py`, aplicada de forma idéntica a todas las filas y fijada antes de leer los
-resultados. Sea *impreso* el número tal como está impreso y *reproducido* el número obtenido
+Una sola regla, en `code/govfc/verdict.py`, aplicada de forma idéntica a todas las filas. Ningún registro fecha
+la regla antes de los resultados: el informe exploratorio
+de la economía real ya usa las mismas dos tolerancias, y el de los indicadores sociales usa una más amplia. Sea *impreso* el número tal como está impreso y *reproducido* el número obtenido
 bajo la especificación primaria.
 
 | Veredicto | Condición |
@@ -257,7 +258,7 @@ límite de palabra); (e) Crossref la registra como artículo de revista. Se cita
 resultado del resumen. No hay nota, suma ni veredicto; el conteo por mandato refleja los años
 transcurridos y los episodios declarados, nunca la calidad del gobierno ni el sentido de los resultados.
 
-Cuatro rondas están publicadas con sus números, y la elección de consultas entre rondas miró solo cuántos
+Cinco rondas están publicadas con sus números, y la elección de consultas entre rondas miró solo cuántos
 trabajos devolvió cada llamada, nunca qué artículos aparecieron: la ronda 07 (búsqueda en texto completo
 ordenada por citas, tope 40) devolvió 1.329 trabajos e incluyó 7; la ronda 08 (título y
 resumen, por relevancia, tope 100) devolvió 532 e incluyó 14; la ronda 09 (consultas

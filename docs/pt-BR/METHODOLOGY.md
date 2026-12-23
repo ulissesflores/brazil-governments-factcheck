@@ -94,8 +94,9 @@ dentro de uma mesma linha e foi substituído (ver `CHANGELOG.md`).
 
 ## 6. A regra de veredito
 
-Uma só regra, em `code/govfc/verdict.py`, aplicada de forma idêntica a todas as linhas e fixada antes de os
-resultados serem lidos. Seja *impresso* o número como impresso e *reproduzido* o número obtido
+Uma só regra, em `code/govfc/verdict.py`, aplicada de forma idêntica a todas as linhas. Nenhum registro data
+a regra antes dos resultados: o relatório exploratório
+da economia real já usa as mesmas duas tolerâncias, e o dos indicadores sociais usa uma mais larga. Seja *impresso* o número como impresso e *reproduzido* o número obtido
 sob a especificação primária.
 
 | Veredito | Condição |
@@ -254,7 +255,7 @@ de propensão, modelo estrutural ou de equilíbrio geral, entre outros, casados 
 Não há nota, soma nem veredito; a contagem por mandato reflete os anos decorridos e os episódios
 declarados, nunca a qualidade do governo nem o sentido dos resultados.
 
-Quatro rodadas estão publicadas com os seus números, e a escolha das consultas entre rodadas olhou só
+Cinco rodadas estão publicadas com os seus números, e a escolha das consultas entre rodadas olhou só
 para quantos trabalhos cada chamada devolveu, nunca para quais artigos apareceram: a rodada 07 (busca em
 texto completo ordenada por citações, teto 40) devolveu 1.329 trabalhos e incluiu 7; a rodada 08
 (título e resumo, por relevância, teto 100) devolveu 532 e incluiu 14; a rodada 09 (consultas

@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner-es-dark.svg">
-  <img alt="brazil-governments-factcheck: 57 números de un infográfico viral comprobados contra datos públicos: 29 no se reproducen con la serie primaria y 34,3% de los meses desde 1964 quedan fuera." src="assets/brand/banner-es-light.svg">
+  <img alt="Radiografía de Brasil por Gobierno: cerca de la mitad de los números de un infográfico viral no se reproduce con datos públicos bajo una regla fijada en código, y cerca de un tercio de los meses desde 1964 queda fuera." src="assets/brand/banner-es-light.svg">
 </picture>
 
 **57 números de un infográfico viral sobre gobiernos brasileños, comprobados contra datos públicos bajo una regla fijada en código, y un registro de lo que el infográfico dejó fuera. Sin nota de mérito.**
@@ -19,7 +19,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Hallazgo.** De los 57 números del infográfico, 29 no se reproducen con la serie pública primaria y la ventana fijadas en código para cada uno (12 de ellos quedan dentro de la tolerancia con otra serie o ventana que el repositorio también probó). 2 se reproducen con la precisión impresa; los demás se aproximan o no pudieron comprobarse. Las especificaciones se fijaron después de una pasada exploratoria: esto es una descripción, no una prueba prerregistrada. El infográfico también deja fuera cinco gobiernos, cerca de un tercio de los meses entre 1964 y 2026.
+> **Hallazgo.** De los 57 números del infográfico, 29 no se reproducen con la serie pública primaria y la ventana fijadas en código para cada uno (doce de ellos quedan dentro de la tolerancia con otra serie o ventana que el repositorio también probó). 2 se reproducen con la precisión impresa; los demás se aproximan o no pudieron comprobarse. Las especificaciones se fijaron después de una pasada exploratoria: esto es una descripción, no una prueba prerregistrada. El infográfico también deja fuera cinco gobiernos, cerca de un tercio de los meses entre 1964 y 2026.
 > Este repositorio no otorga nota de mérito a ningún gobierno. La intención no puede medirse a partir de datos.
 
 > [!NOTE]
@@ -27,7 +27,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/cards-es-dark.svg">
-  <img alt="29/57 de los números impresos no se reproducen con la serie pública primaria del código; 2/57 de los números impresos coinciden en la precisión impresa; otros 19 se aproximan; 34,3% de los meses entre 1964 y 2026-10-19 que el infográfico deja fuera (257,6 de 750,1); 10/27 episodios de política sin ningún estudio de cuartil 1 en la capa de literatura" src="assets/brand/cards-es-light.svg">
+  <img alt="Cuatro tarjetas de hallazgos: los números impresos que no se reproducen, los que se reproducen con la precisión impresa, la parte de los meses de los mandatos que el infográfico deja fuera y los episodios de política sin ningún estudio del cuartil superior." src="assets/brand/cards-es-light.svg">
 </picture>
 
 **Artículo y registro.** El método completo está en [`docs/es/METHODOLOGY.md`](docs/es/METHODOLOGY.md), también en inglés, portugués, italiano y hebreo (`docs/<lang>/METHODOLOGY.md`); el registro citable es el [depósito en Zenodo](https://doi.org/10.5281/zenodo.23604103). No hay un PDF de artículo aparte en este repositorio.
@@ -68,7 +68,7 @@ La salida esperada termina con:
 run_all: OK [Track 1 (sealed series, no network)]
 ```
 
-La Vía 1 no necesita red: reconstruye la capa curada y los resultados a partir de las series selladas, ejecuta las pruebas y verifica el sello y las cadenas de adquisición. La Vía 2 (`python3 run_all.py --full`) empieza descargando de nuevo los archivos grandes de terceros de las colecciones de primer nivel que se conservan solo como hash más URL, y vuelve a ejecutar los scripts de derivación de las colecciones de economía y social (las colecciones anidadas se comprueban solo por hash). Nueve manifests registran rutas de la máquina que hizo las descargas: para esos archivos, la verificación cubre la cadena de registros, no los archivos, y la Vía 2 no los restaura en el clon. Véase `REPRODUCIBILITY.md`.
+La Vía 1 no necesita red: reconstruye la capa curada y los resultados a partir de las series selladas, ejecuta las pruebas y verifica el sello y las cadenas de adquisición. La Vía 2 (`python3 run_all.py --full`) empieza descargando de nuevo los archivos grandes de terceros de las colecciones de primer nivel que se conservan solo como hash más URL, y vuelve a ejecutar los scripts de derivación de las colecciones de economía y social (las colecciones anidadas se comprueban solo por hash). Nueve manifests registran rutas de la máquina que hizo las descargas: para esos archivos, la verificación cubre la cadena de registros, no los archivos, y la vía completa no los restaura en el clon. Véase `REPRODUCIBILITY.md`.
 
 <p align="center">
 <picture>
@@ -81,7 +81,7 @@ La Vía 1 no necesita red: reconstruye la capa curada y los resultados a partir 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/chart-es-dark.svg">
-  <img alt="Los números impresos del infográfico por veredicto, bajo una regla fijada en código: Coinciden con la precisión impresa 2; Se aproximan 19; No se reproducen 29; No verificados 7" src="assets/brand/chart-es-light.svg">
+  <img alt="Gráfico de barras de los números impresos por veredicto: la barra mayor son los que no se reproducen y la menor los que se reproducen con la precisión impresa." src="assets/brand/chart-es-light.svg">
 </picture>
 
 De los demás números, 19 se aproximan y 7 no tienen serie ni observación para la ventana o el año impreso. Los cinco gobiernos omitidos suman el 34,3% de los meses (257,6 de 750,1). La radiografía descrita abajo tiene 103 indicadores.
@@ -96,11 +96,11 @@ Cada celda muestra arriba el número impreso y abajo el número reproducido, con
 
 Las reglas de las capas siguientes están en 15 enmiendas fechadas, nunca reescritas, en `data/raw/preregistro/`, salvo las de la capa de deuda externa, que no tiene ninguna; las propias enmiendas registran los puntos en que una decisión vino después de mirar los datos. Las reglas de las cuatro primeras capas están también en `docs/es/METHODOLOGY.md`, secciones 11 a 16; las de la capa de evidencia causal están en sus enmiendas.
 
-1. **Un índice compuesto de condiciones de vida** (39 ítems en 13 áreas, `output/indice.json`): cada ítem entra con una dirección de lectura establecida en un artículo de cuartil 1, salvo cuatro premisas económicas declaradas por el autor (más industria, menos consumo del gobierno, más apertura comercial, menos propiedad estatal), puntuado contra límites de referencia congelados 1995-2024, con pesos iguales declarados, escenarios publicados y 10.000 sorteos de pesos. Describe las condiciones durante cada mandato desde 1995, y tendencias de largo plazo, como la esperanza de vida, empujan hacia arriba los mandatos más recientes; no clasifica méritos.
+1. **Un índice compuesto de condiciones de vida** (39 ítems en 13 áreas, `output/indice.json`): cada ítem entra con una dirección de lectura establecida en un artículo de cuartil 1, salvo cuatro premisas económicas declaradas por el autor (más industria, menos consumo del gobierno, más apertura comercial, menos propiedad estatal), puntuado contra límites de referencia congelados 1995-2024, con pesos iguales declarados, escenarios publicados y 10.000 sorteos de pesos. Describe las condiciones durante cada mandato que cubre, y tendencias de largo plazo, como la esperanza de vida, empujan hacia arriba los mandatos más recientes; no clasifica méritos.
 2. **Un terminal de 103 indicadores en 19 dominios** (`output/terminal.json`, página `output/raio-x.html`), una base homogénea por celda, dos bases dibujadas como dos líneas y nunca empalmadas (las líneas derivadas de ingreso usan la encuesta comparable más reciente de cada año), y una lectura por mandato en tres capas separadas: el índice, Brasil menos América Latina en la misma fuente y la cuadrícula "inicio -> fin".
-3. **Una capa de literatura** (27 episodios, 5 rondas publicadas, 43 estudios, `output/literatura.json`): estudios de cuartil 1 sobre cada episodio cuyo resumen nombra un diseño de identificación (no todos miden la política del episodio, ver 5), hallados por un protocolo de búsqueda sellado antes de buscar, toda obra devuelta listada con su motivo de exclusión, sin nota y sin veredicto.
+3. **Una capa de literatura** (27 episodios, 5 rondas publicadas, 43 estudios, `output/literatura.json`): estudios de cuartil 1 sobre cada episodio cuyo resumen nombra un diseño de identificación (no todos miden la política del episodio, ver la capa de evidencia causal), hallados por un protocolo de búsqueda sellado antes de buscar, toda obra devuelta listada con su motivo de exclusión, sin nota y sin veredicto.
 4. **Deuda externa y el costo de la deuda pública** (`data/raw/externo-fase3/`): los dos conceptos de deuda externa bruta del Banco Central mostrados por separado, su razón de deuda neta discontinuada mostrada tal como se publicó y nunca prolongada, y los intereses nominales y el resultado nominal del sector público; no se extrapola ningún valor de 2026 de la razón de deuda neta discontinuada (los niveles de deuda neta que el Banco Central aún publica quedan aparte).
-5. **Una capa de evidencia causal** (`output/pesquisa-causal.json`, enmiendas 14 y 15): para cada uno de los 27 episodios de política, qué midió la literatura de forma causal, con qué fuerza de identificación (cuatro niveles), si el estudio mide la política del episodio y en qué dirección. Tres capas, nunca sumadas: revistas Q1 revisadas por pares (43 estudios), documentos de trabajo (24) y una búsqueda exploratoria posterior (11). Un mapa de quién tenía el poder de decidir, según la norma (124 líneas de acto o norma, cada una con fuente primaria o marcada como sin fuente), y el peso de tarjetas y viajes en el gasto primario por mandato. En la capa de revistas, 10 episodios no tienen estudio elegible encontrado, 10 tienen solo estudios que no miden la política y 7 tienen al menos uno que la mide (4 sin reserva). Dos modelos de IA (Grok y Gemini) codificaron cada estudio; en la capa de revistas, su concordancia (kappa de Cohen) es de 0,90 en la fuerza de identificación y de 0,50 en si el estudio mide la política. No mide competencia ni clasifica gobiernos.
+5. **Una capa de evidencia causal** (`output/pesquisa-causal.json`, enmiendas 14 y 15): para cada uno de los 27 episodios de política, qué midió la literatura de forma causal, con qué fuerza de identificación (cuatro niveles), si el estudio mide la política del episodio y en qué dirección. Tres capas, nunca sumadas: revistas Q1 revisadas por pares (43 estudios), documentos de trabajo (24) y una búsqueda exploratoria posterior (11). Un mapa de quién tenía el poder de decidir, según la norma (124 líneas de acto o norma, cada una con fuente primaria o marcada como sin fuente), y el peso de tarjetas y viajes en el gasto primario por mandato. En la capa de revistas, 10 episodios no tienen estudio elegible encontrado, 10 tienen solo estudios que no miden la política y 7 tienen al menos uno que la mide (4 sin reserva). Dos modelos de IA (Grok y Gemini) codificaron cada estudio; en la capa de revistas, su concordancia más allá del azar (kappa de Cohen) es de nueve décimos en la fuerza de identificación y de la mitad en si el estudio mide la política. No mide competencia ni clasifica gobiernos.
 
 ## Qué se afirma y qué no
 
