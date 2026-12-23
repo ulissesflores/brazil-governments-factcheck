@@ -32,8 +32,11 @@ identifiers:
     value: 10.5281/zenodo.23604103
     description: "Concept DOI (all versions); each release has its own version DOI on Zenodo."
   - type: doi
-    value: 10.5281/zenodo.23874109
+    value: 10.5281/zenodo.23935141
     description: "Version DOI of release 1.1.0 (causal-evidence layer, amendments 14 and 15)."
+  - type: doi
+    value: 10.5281/zenodo.23874109
+    description: "Version DOI of the release candidate 1.1.0-rc1."
   - type: doi
     value: 10.5281/zenodo.23748065
     description: "Version DOI of release 1.0.1 (external-debt erratum, literature round 11, amendments 12 and 13)."

@@ -151,7 +151,7 @@ Carlos Ulisses Flores. ORCID [0000-0002-6034-7765](https://orcid.org/0000-0002-6
 
 ## Citazione
 
-Citare il concept DOI 10.5281/zenodo.23604103 (risolve sempre alla versione più recente); un'esecuzione specifica si cita con il suo DOI di versione, mostrato nel record Zenodo di ogni release. Versioni: 1.1.0 (strato di evidenza causale, emendamenti 14 e 15) DOI di versione 10.5281/zenodo.23874109; 1.0.1 (errata sul debito estero, tornata 11, emendamenti 12 e 13) DOI di versione 10.5281/zenodo.23748065; 1.0.0 DOI di versione 10.5281/zenodo.23604137. Metadati: `CITATION.cff`, `codemeta.json`.
+Citare il concept DOI 10.5281/zenodo.23604103 (risolve sempre alla versione più recente); un'esecuzione specifica si cita con il suo DOI di versione, mostrato nel record Zenodo di ogni release. Versioni: 1.1.0 (strato di evidenza causale, emendamenti 14 e 15) DOI di versione https://doi.org/10.5281/zenodo.23935141 (versione candidata: 10.5281/zenodo.23874109); 1.0.1 (errata sul debito estero, tornata 11, emendamenti 12 e 13) DOI di versione 10.5281/zenodo.23748065; 1.0.0 DOI di versione 10.5281/zenodo.23604137. Metadati: `CITATION.cff`, `codemeta.json`.
 
 ```bibtex
 @misc{flores2026raiox,
